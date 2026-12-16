@@ -1,0 +1,578 @@
+[
+  {
+    "id": "markings_lights-001",
+    "section": "markings_lights",
+    "q": "You approach a pedestrian crossing between two junctions. Its traffic light shows only a flashing amber signal. A woman with a pram is walking towards the crossing. What must you do?",
+    "options": [
+      "Slow down and stop if needed, because the crossing now works as an unregulated one",
+      "Sound the horn and continue at the same speed",
+      "Continue, because flashing amber gives drivers priority",
+      "Stop only if the woman is already in the middle of the road"
+    ],
+    "answer": 0,
+    "explanation": "A flashing amber light means the place is unregulated or dangerous. At an unregulated pedestrian crossing you must drive slowly enough not to endanger a pedestrian who is on it or about to step on it, and stop if needed. Flashing amber never gives you priority.",
+    "ref": "RTA § 7(4); RTA § 35(4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-002",
+    "section": "markings_lights",
+    "q": "In a narrow street the traffic light is mounted horizontally, with the lights side by side. The left section is lit. What does it mean?",
+    "options": [
+      "Amber: get ready to go",
+      "Green: you may go",
+      "Red: you must stop"
+    ],
+    "answer": 2,
+    "explanation": "In a horizontal traffic light, red is on the left, amber in the centre and green on the right. So the left section is red and you must stop. Learn the order by position, not only by colour, because strong sun can make colours hard to see.",
+    "ref": "RTA § 7(1)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-003",
+    "section": "markings_lights",
+    "q": "You are in a normal lane at a junction and your round traffic light is red. Next to the bus lane there is a light with white signals. Its white vertical bar lights up and the buses start to move. What do you do?",
+    "options": [
+      "Go only if you are turning right",
+      "Go if the junction is empty",
+      "Go with the buses, because the white bar allows everyone to proceed",
+      "Stay stopped; the white signals are only for vehicles in the public transport lane"
+    ],
+    "answer": 3,
+    "explanation": "A traffic light with white signals (S-shape, horizontal bar, vertical bar) is for vehicles in the lane reserved for public transport. You are not in that lane, so your round red light applies. The vertical bar lets the buses go, not you.",
+    "ref": "RTA § 7(5)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-004",
+    "section": "markings_lights",
+    "q": "You drive a fully electric car in a lane reserved for public transport, which you are allowed to use. At the junction this lane has its own light with white signals. The top, S-shaped white signal is lit. What does it mean for you?",
+    "options": [
+      "Slow down: another signal will come on soon",
+      "Stop: this signal prohibits proceeding for vehicles in this lane",
+      "Go: the S-shaped signal allows turning",
+      "Ignore it: only buses follow white signals"
+    ],
+    "answer": 1,
+    "explanation": "Fully electric motor vehicles may drive in the public transport lane, and the public transport traffic light regulates all vehicles driven in that lane. The top S-shaped signal prohibits proceeding. The middle horizontal bar also prohibits and warns that another signal is coming; the bottom vertical bar allows you to go.",
+    "ref": "RTA § 37(2); RTA § 7(5)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-005",
+    "section": "markings_lights",
+    "q": "At a junction, the traffic light with a bicycle picture shows green. The ordinary round light for your car shows red. What must you do?",
+    "options": [
+      "Go slowly, giving way to cyclists",
+      "Stop: the bicycle light is only for cyclists and similar riders",
+      "Go, because one green light is enough"
+    ],
+    "answer": 1,
+    "explanation": "Cycle traffic lights regulate cycles, personal light electric vehicles, light mopeds and two-wheeled mopeds. A car driver follows the ordinary light, which is red. Cyclists may be crossing in front of you on their green, so starting would be dangerous.",
+    "ref": "RTA § 7(8)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-006",
+    "section": "markings_lights",
+    "q": "You turn right at a junction with traffic lights. From the pedestrian light at the crossing in the road you are turning into, you hear a continuous sound. What does this tell you?",
+    "options": [
+      "The traffic lights are broken and the junction is now unregulated",
+      "An emergency vehicle is coming",
+      "Pedestrians have green; expect blind pedestrians crossing and give way to them",
+      "Pedestrians have red, so the crossing is free for you"
+    ],
+    "answer": 2,
+    "explanation": "A continuous sound from a pedestrian light means the pedestrian green is lit; beeping with long gaps means red. The sound is there for blind people, so a blind pedestrian may be crossing. When turning you must give way to pedestrians crossing the road you turn into, and always to a blind pedestrian.",
+    "ref": "RTA § 7(9); RTA § 17(5) 2); RTA § 35(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-007",
+    "section": "markings_lights",
+    "q": "A pedestrian traffic light gives single beeps with long gaps between them. What does this sound mean?",
+    "options": [
+      "The red signal for pedestrians is lit",
+      "The green signal for pedestrians is about to end",
+      "The green signal for pedestrians is lit",
+      "A pedestrian has pressed the button to cross"
+    ],
+    "answer": 0,
+    "explanation": "Pedestrian lights may have a sound signal. Beeping with long intervals means red; a continuous sound means green. Knowing this helps you understand what blind pedestrians near the crossing will do.",
+    "ref": "RTA § 7(9)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-008",
+    "section": "markings_lights",
+    "q": "You drive towards a junction at 50 km/h. The light is green and the countdown timer next to it shows 2. You are still about 60 metres away. What is the safest action?",
+    "options": [
+      "Sound the horn to warn others that you are coming",
+      "Accelerate to get through before the light changes",
+      "Keep the same speed, because green means you may go",
+      "Release the accelerator and prepare to stop, because the signal will change very soon"
+    ],
+    "answer": 3,
+    "explanation": "A countdown timer shows how many seconds remain until another signal lights up. Two seconds on green means amber is coming before you reach the line. Use the timer to slow down early, not to race the light.",
+    "ref": "RTA § 7(10); RTA § 7(1) 3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-009",
+    "section": "markings_lights",
+    "q": "You are first in the queue at a red light. The countdown timer shows 1, and the crossing road looks empty. What is correct?",
+    "options": [
+      "Start moving now, because green comes in one second",
+      "Wait for green, then check that the junction is clear before moving",
+      "Roll slowly over the stop line so that you are ready"
+    ],
+    "answer": 1,
+    "explanation": "Red prohibits proceeding until green actually lights up. Even then you must give way to vehicles finishing their crossing and to pedestrians still on the road. Drivers who run the end of their amber are a common danger in the first seconds of green.",
+    "ref": "RTA § 7(1) 4); RTA § 58(2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-010",
+    "section": "markings_lights",
+    "q": "You are about 100 metres from a junction when the green light starts flashing. What should you do?",
+    "options": [
+      "Speed up so that you do not have to stop",
+      "Brake hard immediately",
+      "Ignore it, because flashing green is the same as steady green",
+      "Ease off and get ready to stop, because amber will come next"
+    ],
+    "answer": 3,
+    "explanation": "Flashing green still allows you to proceed, but it warns that amber is about to come on. From 100 metres you will probably reach the line on amber, so ease off now. Hard braking is not needed and may cause the car behind to hit you.",
+    "ref": "RTA § 7(1) 2); RTA § 50(7) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-011",
+    "section": "markings_lights",
+    "q": "On a straight street there is a pedestrian crossing with traffic lights but no junction. The light turns amber when your front wheels are already on the crossing. What must you do?",
+    "options": [
+      "Stop immediately on the crossing",
+      "Reverse back behind the stop line",
+      "Continue and leave the crossing"
+    ],
+    "answer": 2,
+    "explanation": "If amber lights up when you are already on a junction or on a pedestrian crossing, you must continue. Stopping on the crossing would block pedestrians, and reversing is dangerous.",
+    "ref": "RTA § 7(1) 3)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-012",
+    "section": "markings_lights",
+    "q": "This junction has a separate light for each direction, with arrow-shaped signals. You are in the left-turn lane. Your light shows a red arrow to the left, and the light for the straight lane shows green. What must you do?",
+    "options": [
+      "Wait until your left arrow turns green",
+      "Turn left if nobody is coming",
+      "Turn left, giving way to oncoming cars",
+      "Go straight from the left-turn lane instead"
+    ],
+    "answer": 0,
+    "explanation": "Arrow-shaped traffic lights work like round lights but only for the direction of the arrow. Your direction shows red, so you must wait. The green light for the straight lane is not for you.",
+    "ref": "RTA § 7(2)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-013",
+    "section": "markings_lights",
+    "q": "The green signal of the traffic light itself shows two arrows: straight and right. You want to turn left. What is correct?",
+    "options": [
+      "You may not turn left on this green signal",
+      "You may turn left if there is no sign forbidding it",
+      "You may turn left after giving way to oncoming traffic"
+    ],
+    "answer": 0,
+    "explanation": "A green signal may show arrows that indicate the permitted directions. If only straight and right are shown, left is not allowed. You do not need a separate sign to forbid it.",
+    "ref": "RTA § 7(3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-014",
+    "section": "markings_lights",
+    "q": "You turn onto a road signposted for variable-direction traffic, with lane lights above the lanes. Which lane must you take first?",
+    "options": [
+      "The leftmost lane, to be ready for left turns",
+      "The rightmost lane; move left only after checking that the lane lights allow your direction",
+      "The middle lane, because it is always open in both directions",
+      "Any lane that looks empty"
+    ],
+    "answer": 1,
+    "explanation": "On a road with variable-direction traffic, the direction of the middle lanes can change. When you turn onto such a road you must take the rightmost lane. Move left only when you are sure the lanes are open for your direction (green arrow down, not red X).",
+    "ref": "RTA § 45(14); RTA § 7(6)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-015",
+    "section": "markings_lights",
+    "q": "A level crossing has a traffic light with only a red and a green signal. The green signal is lit. What is correct?",
+    "options": [
+      "You must stop, because green is never used at level crossings",
+      "You may cross only when a white signal also flashes",
+      "You may cross, but still with extra care"
+    ],
+    "answer": 2,
+    "explanation": "Crossing lights may have only a red and a green signal, with the same meaning as normal round lights. Green allows you to go. At any level crossing you must still take extra care and give way if you see or hear a train.",
+    "ref": "RTA § 7(7); RTA § 19(1)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-016",
+    "section": "markings_lights",
+    "q": "In a town you drive past the exit of a fire station. The traffic light there shows two red lights flashing in turn. What must you do?",
+    "options": [
+      "Continue, because these lights are only for fire engines",
+      "Slow down, but continue if you see no fire engine",
+      "Stop only if you hear a siren",
+      "Stop before the light, because a fire engine may be coming out"
+    ],
+    "answer": 3,
+    "explanation": "Two flashing red lights are used at level crossings, movable bridges, berths and exits of emergency vehicles. Flashing red prohibits advancement. An emergency vehicle may come out fast and without warning, so wait until the lights stop.",
+    "ref": "RTA § 7(7)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-017",
+    "section": "markings_lights",
+    "q": "A pedestrian crossing in the middle of a street is controlled by traffic lights. Your light turns red. There is no stop line and no stop line sign. Where must you stop?",
+    "options": [
+      "On the crossing, if no pedestrian is on it yet",
+      "Anywhere, as long as you do not drive past the light",
+      "Right under the traffic light, wherever it is",
+      "Before the pedestrian crossing itself"
+    ],
+    "answer": 3,
+    "explanation": "At a regulated pedestrian crossing you stop before the stop line or stop line sign. If there is none, you stop before the crossing itself. Stopping on the crossing would block pedestrians who now have green.",
+    "ref": "RTA § 35(10)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-018",
+    "section": "markings_lights",
+    "q": "At a very wide junction you entered on green to go straight. Halfway across there is another traffic light with its own stop line, and it shows red. What must you do?",
+    "options": [
+      "Continue only if there is no traffic",
+      "Continue, because you entered the junction on green",
+      "Stop at that stop line and wait for green"
+    ],
+    "answer": 2,
+    "explanation": "Normally a driver who entered on green clears the junction, whatever other lights show. But if a light inside the junction has a stop line or stop line sign, you must follow it. Without a stop line you would continue.",
+    "ref": "RTA § 58(1)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-019",
+    "section": "markings_lights",
+    "q": "The traffic light for your direction shows a round red signal with the black outline of a left arrow on it. The round light next to it is green. You want to turn left. What does the red signal mean?",
+    "options": [
+      "Turning left is not allowed yet; the red signal is for the direction of the arrow",
+      "You may turn left after giving way to oncoming traffic",
+      "The junction is closed in all directions",
+      "Nothing; only a fully lit arrow is a real signal"
+    ],
+    "answer": 0,
+    "explanation": "In arrow traffic lights, the red and amber signals may be round and show only the outline of an arrow. They then work for the direction of that arrow, the same as a red arrow. You wait for the green left arrow.",
+    "ref": "RTA § 7(2)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-020",
+    "section": "markings_lights",
+    "q": "At night outside a town you see white posts with reflectors along both edges of the road. What are they?",
+    "options": [
+      "Signs that you are on a priority road",
+      "Vertical road markings that help you see the edge and course of the road",
+      "Markers for places where you may stop",
+      "Distance markers for checking your following distance"
+    ],
+    "answer": 1,
+    "explanation": "Road markings include vertical markings: black and white stripes at the road edge or a reflector on a white post. They help you adapt to the road and warn of dangers. At night they show where the road goes before your lights reach the bend.",
+    "ref": "RTA § 2 83)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-021",
+    "section": "markings_lights",
+    "q": "On a two-way road with three marked lanes, you have moved into the middle lane to overtake. An oncoming car also starts moving into the middle lane. What is the safest action?",
+    "options": [
+      "Move into the far-left lane to avoid it",
+      "Stop the overtaking and return to your right lane",
+      "Continue and flash your lights, because you were first",
+      "Speed up to finish more quickly"
+    ],
+    "answer": 1,
+    "explanation": "On a three-lane two-way road, the middle lane is shared by both directions for overtaking, so a head-on conflict is possible. If a danger appears during overtaking, you must abort it. The left lane is for oncoming traffic and is always forbidden for you.",
+    "ref": "RTA § 45(2); RTA § 51(4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-022",
+    "section": "markings_lights",
+    "q": "Outside town, snow covers the road and you cannot see the lane lines. The road has two lanes in your direction and you are entering a bend with poor visibility. A slower car drives in the right part of the road. May you overtake it?",
+    "options": [
+      "No; overtaking is prohibited here, even within your own side of the road",
+      "Yes, if you sound the horn first",
+      "Yes, because there are two lanes in your direction"
+    ],
+    "answer": 0,
+    "explanation": "On a road section of limited visibility where the lanes are not marked or the marking cannot be seen, overtaking in the lanes of your direction is prohibited. Without visible lines, the other driver may drift into your path in the bend.",
+    "ref": "RTA § 52(2) 1)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-023",
+    "section": "markings_lights",
+    "q": "You want to turn left into a yard, but the centre line of the road is continuous. What is correct?",
+    "options": [
+      "Cross it if you signal at least 3 seconds before",
+      "Cross it slowly, because turning into a yard is always allowed",
+      "Do not cross the line; drive on and find a legal place to turn or another route"
+    ],
+    "answer": 2,
+    "explanation": "A continuous line must not be crossed or driven over. Turning across it can surprise drivers who are overtaking or coming towards you. Continue to a place where turning is allowed.",
+    "ref": "Road markings (Vienna Convention, used in Estonia)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-024",
+    "section": "markings_lights",
+    "q": "A street has one ordinary lane in your direction and a bus lane on its right, separated by a broken line. A broken-down car blocks your lane. What may you do?",
+    "options": [
+      "Never use the bus lane; wait until the car is removed",
+      "Go around it in the oncoming lane even if it is not clear",
+      "Drive on in the bus lane to the next junction",
+      "Use the bus lane briefly to go around it, if no bus is disturbed, then leave it at once"
+    ],
+    "answer": 3,
+    "explanation": "A driver may use a public transport lane for rounding an obstacle when there are no other lanes in the direction of traffic and no regular bus is disturbed. After rounding, you must leave the bus lane immediately.",
+    "ref": "RTA § 37(3) 3)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-025",
+    "section": "markings_lights",
+    "q": "To reach a petrol station on the right, you must drive across a bus lane. Where may you cross it?",
+    "options": [
+      "Only at a junction with traffic lights",
+      "Nowhere; private cars may never enter a bus lane",
+      "Only where crossing is not prohibited by a traffic control device, such as a continuous line",
+      "Anywhere, because you only cross it"
+    ],
+    "answer": 2,
+    "explanation": "A lane reserved for public transport may be crossed only in places where a traffic control device does not prohibit it. A continuous line separating the bus lane means you must not cross there. Look for the broken section.",
+    "ref": "RTA § 37(3) 2)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-026",
+    "section": "markings_lights",
+    "q": "The traffic lights at a junction of two similar asphalt roads are switched off. There are no signs. A car approaches from your right. You both go straight. What must you do?",
+    "options": [
+      "Go first, because you arrived first",
+      "Give way to the car on your right",
+      "Go first, because the other car must wait for the lights"
+    ],
+    "answer": 1,
+    "explanation": "A junction is regulated only when lights or a traffic controller decide the order. With the lights off it is unregulated. With no signs and equal roads, the right-hand rule applies: give way to the vehicle on your right.",
+    "ref": "RTA § 2 68); RTA § 17(5) 5)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-027",
+    "section": "markings_lights",
+    "q": "Snow covers the road, so you cannot see the stop line. A stop line sign stands next to the traffic light, which shows red. Where must you stop?",
+    "options": [
+      "Before the stop line sign",
+      "At the edge of the crossing road",
+      "Right under the traffic light"
+    ],
+    "answer": 0,
+    "explanation": "When a light prohibits advancement, you stop before the stop line or the stop line sign. Only if neither exists may you drive up to the edge of the crossing carriageway. Pedestrians may be crossing near the sign.",
+    "ref": "RTA § 58(3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-028",
+    "section": "markings_lights",
+    "q": "You come from a country where turning right on red is sometimes allowed. In Estonia you wait at a red light with no green arrow. The road to the right is empty. May you turn right?",
+    "options": [
+      "Yes, if no pedestrians are near",
+      "Yes, after a full stop, if it is safe",
+      "No; red prohibits proceeding unless a green additional arrow is lit"
+    ],
+    "answer": 2,
+    "explanation": "Red prohibits proceeding. You may turn right on red only when a green additional arrow pointing right is lit, and then you give way to traffic from all other directions. Pedestrians and cyclists may appear suddenly at the crossing you would use.",
+    "ref": "RTA § 7(1) 4); RTA § 7(3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-029",
+    "section": "markings_lights",
+    "q": "You turn right at a light-controlled junction. At the end of the turn you cross a cycle track. There is no stop line for you. Cyclists and a moped rider are crossing on their green signal. What must you do?",
+    "options": [
+      "Give way to the cyclists only, not to the moped rider",
+      "Give way to all of them, then cross the cycle track",
+      "Cross first, because you also have green"
+    ],
+    "answer": 1,
+    "explanation": "At the end of a side turn you may cross a regulated cycle track crossing if there is no stop line, but you must give way to pedestrians, cyclists, e-scooter riders, light moped and moped riders crossing on their green. Your green does not make them wait.",
+    "ref": "RTA § 35(12)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-030",
+    "section": "markings_lights",
+    "q": "At a small junction there are traffic lights for cars but no pedestrian lights. Your round light turns green and you turn right. What should you expect?",
+    "options": [
+      "Pedestrians may be crossing the road you turn into, because the car lights also control them",
+      "Pedestrians must wait, because they have no light",
+      "Pedestrians may cross only when your light is red"
+    ],
+    "answer": 0,
+    "explanation": "Round traffic lights also regulate pedestrians when there are no pedestrian lights. So pedestrians walking in the same direction as you get the same green and may cross the road you turn into. When turning, you must give way to them.",
+    "ref": "RTA § 7(1); RTA § 17(5) 2)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-031",
+    "section": "markings_lights",
+    "q": "Your light is green. A pedestrian suddenly runs across the road in front of you against the red light. What must you do?",
+    "options": [
+      "Brake and do everything possible to avoid hitting the pedestrian",
+      "Sound the horn and keep your speed",
+      "Continue, because the pedestrian broke the rules"
+    ],
+    "answer": 0,
+    "explanation": "Your green light does not allow you to endanger anyone. Every road user must avoid creating danger, and drivers must not endanger pedestrians. Being right does not help if someone is injured.",
+    "ref": "RTA § 14(7); RTA § 35(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-032",
+    "section": "markings_lights",
+    "q": "Low sun shines straight onto the traffic light, and you cannot tell which signal is lit. What should you do?",
+    "options": [
+      "Speed up to get through quickly",
+      "Slow down, be ready to stop and watch other traffic until you can see the signal",
+      "Continue at the same speed, because the light is probably green"
+    ],
+    "answer": 1,
+    "explanation": "When visibility is poor, you must reduce speed and stop if needed. Guessing the signal can take you into the junction on red. Remember the order of signals (red top, green bottom) to help you read the light.",
+    "ref": "RTA § 50(3) 2); RTA § 7(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-033",
+    "section": "markings_lights",
+    "q": "You are in a lane marked with a left-turn arrow. You want to go straight, but the straight lane has a long queue. What is correct?",
+    "options": [
+      "Drive in the left-turn lane and push into the queue at the stop line",
+      "Use the left-turn lane and go straight from it, if it is safe",
+      "Do not use the left-turn lane to pass the queue; join the straight lane in good time"
+    ],
+    "answer": 2,
+    "explanation": "Lane arrows show which directions are allowed from each lane. You must choose the lane for your direction in good time. Using another lane to jump the queue and cutting in at the line causes conflicts and is not allowed by the arrows.",
+    "ref": "Road markings (Vienna Convention, used in Estonia); RTA § 48(1)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-034",
+    "section": "markings_lights",
+    "q": "You wait in a right-turn lane at a red light. A cycle lane runs on your right. The light turns green and a cyclist in the cycle lane next to you goes straight. What must you do?",
+    "options": [
+      "Turn quickly before the cyclist reaches the junction",
+      "Turn first, because the cyclist must stop for turning cars",
+      "Let the cyclist go first, then turn"
+    ],
+    "answer": 2,
+    "explanation": "When you turn right, your path crosses the cycle lane. Your actions must not endanger cyclists. Check the right mirror and blind spot, let the cyclist pass and then turn.",
+    "ref": "RTA § 35(1); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "markings_lights-035",
+    "section": "markings_lights",
+    "q": "At roadworks, traffic uses one lane in turns, controlled by a temporary traffic light. It shows red, and you cannot see any oncoming cars. What must you do?",
+    "options": [
+      "Drive through if you flash your headlights first",
+      "Wait for green, because oncoming cars may still be in the work zone",
+      "Drive through carefully, because the road is empty"
+    ],
+    "answer": 1,
+    "explanation": "Red prohibits proceeding, also at a temporary light. The work zone may be long or curved, so oncoming cars or workers may be hidden. Wait for green.",
+    "ref": "RTA § 7(1) 4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  }
+]

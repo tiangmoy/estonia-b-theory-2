@@ -1,0 +1,2487 @@
+[
+ {
+  "id": "safety-001",
+  "section": "safety",
+  "q": "You see a hazard ahead and decide to brake. What is your car doing during your reaction time, before your foot reaches the brake pedal?",
+  "options": [
+   "It keeps moving at the same speed",
+   "It stops moving forward",
+   "It already starts to slow down a little"
+  ],
+  "answer": 0,
+  "explanation": "During your reaction time nothing changes: the car keeps its full speed. The distance covered in this time is the reaction distance. Only when the brakes start to work does the car begin to slow down.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-002",
+  "section": "safety",
+  "q": "You drive at the same speed, first on dry asphalt and then on an icy road. Which part of your stopping distance becomes much longer on the ice?",
+  "options": [
+   "Only the reaction distance, because ice makes you nervous",
+   "Both stay the same if the car has ABS",
+   "The reaction distance; the braking distance stays about the same",
+   "The braking distance; the reaction distance stays about the same"
+  ],
+  "answer": 3,
+  "explanation": "Reaction distance depends on your speed and your reaction time, not on the road surface. Braking distance depends on grip, and on ice grip is very low, so braking distance becomes many times longer. ABS helps you steer but cannot create grip that is not there.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-003",
+  "section": "safety",
+  "q": "You lower your speed from 70 km/h to 50 km/h. Other conditions stay the same. About how long is your braking distance now?",
+  "options": [
+   "About the same, because the brakes are the same",
+   "About one tenth as long",
+   "About half as long",
+   "About 20 per cent shorter"
+  ],
+  "answer": 2,
+  "explanation": "Braking distance grows with the square of speed: (50/70)² is about 0.5. So a drop of only 20 km/h makes the braking distance about half as long. This is why a small speed reduction gives a big safety gain.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-004",
+  "section": "safety",
+  "q": "Two identical cars drive past the same place when a child runs onto the road. Car A drives at 50 km/h and stops just before the child. Car B drives at 60 km/h, and its driver reacts at the same moment. About how fast is car B going when it reaches the child?",
+  "options": [
+   "About 20 km/h",
+   "Car B stops only one or two metres later",
+   "About 10 km/h",
+   "About 40 km/h"
+  ],
+  "answer": 3,
+  "explanation": "Car B covers more distance during the reaction time, so it starts braking much closer to the child. When car A has stopped, car B is still going fast, often around 40 km/h. A collision at that speed can kill a child, even though the speed difference was only 10 km/h.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-005",
+  "section": "safety",
+  "q": "Your car is full: five people and a heavy load in the boot. How does this affect braking?",
+  "options": [
+   "Braking does not change, because the brakes are made for a full car",
+   "The braking distance becomes longer, so keep a bigger gap",
+   "The braking distance becomes shorter, because the tyres are pressed down harder"
+  ],
+  "answer": 1,
+  "explanation": "A heavier car has more energy to get rid of, so the brakes need more distance to stop it. A loaded car also reacts more slowly in bends. Drive a little slower and leave more space in front.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-006",
+  "section": "safety",
+  "q": "Compared with a level road, how does a long downhill section affect your braking distance?",
+  "options": [
+   "It becomes shorter, because the weight moves to the front wheels",
+   "It does not change, only the engine works differently",
+   "It becomes longer, because gravity pulls the car forward"
+  ],
+  "answer": 2,
+  "explanation": "On a downhill road gravity keeps pushing the car forward while you brake, so the car needs more distance to stop. Uphill the opposite is true. Choose a lower speed before the descent and keep a longer gap.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-007",
+  "section": "safety",
+  "q": "You look down at the radio, so your reaction takes 2 seconds instead of 1 second. Your speed is the same. What happens to your reaction distance?",
+  "options": [
+   "It becomes twice as long",
+   "It stays the same, only the braking distance changes",
+   "It becomes four times longer"
+  ],
+  "answer": 0,
+  "explanation": "Reaction distance is speed multiplied by reaction time. Double the reaction time and the car travels twice as far before braking even starts. Distraction adds metres to every stop.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-008",
+  "section": "safety",
+  "q": "A crash at 60 km/h is compared with a crash at 30 km/h. About how much more energy must the car and its occupants absorb at 60 km/h?",
+  "options": [
+   "About the same, because the car is the same",
+   "About eight times more",
+   "About twice as much",
+   "About four times more"
+  ],
+  "answer": 3,
+  "explanation": "Kinetic energy grows with the square of speed, so double the speed means about four times the energy. That is why injuries rise so steeply with speed. Seat belts and crumple zones are designed for much lower crash energies than many people think.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-009",
+  "section": "safety",
+  "q": "In autumn, wet fallen leaves cover the road in a bend. What should you expect?",
+  "options": [
+   "Leaves are only a problem for cyclists",
+   "Leaves give extra grip, like sand",
+   "The leaves can be almost as slippery as ice, so slow down before the bend"
+  ],
+  "answer": 2,
+  "explanation": "A layer of wet leaves separates the tyres from the asphalt and gives very little grip. Braking or steering on them can easily start a skid. Slow down before the leaves, not on them.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-010",
+  "section": "safety",
+  "q": "There is thick fog and you can only see about 40 metres ahead. What speed does the Act require you to choose?",
+  "options": [
+   "Any speed, if you follow the rear lights of the car ahead",
+   "A speed at which you can stop within the 40 metres you can see",
+   "At least 50 km/h, so that cars behind do not hit you",
+   "The speed limit on the sign, if you use fog lamps"
+  ],
+  "answer": 1,
+  "explanation": "The driver must choose a speed that allows stopping within the range of visibility and before any obstacle that can be expected on the road. In fog this often means a very low speed. Fog lamps help others see you, but they do not let you see further.",
+  "ref": "RTA § 50(3) 1), 2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-011",
+  "section": "safety",
+  "q": "You drive on a narrow road without a centre line. A bend ahead hides the road, and an oncoming car could appear. What is a safe rule of thumb for your speed?",
+  "options": [
+   "Drive at the speed limit and use the horn before the bend",
+   "Be able to stop within the whole distance you can see",
+   "Be able to stop within half of the distance you can see",
+   "Keep to the middle of the road so you can steer either way"
+  ],
+  "answer": 2,
+  "explanation": "On a narrow road an oncoming car needs the same free road as you. If both cars use the whole visible distance to stop, they meet in the middle. Being able to stop within half of what you can see leaves room for both.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-012",
+  "section": "safety",
+  "q": "Which combination makes aquaplaning most likely?",
+  "options": [
+   "Low speed, new tyres and light drizzle",
+   "Heavy car, winter tyres and a dry road",
+   "High speed, worn tyres and deep standing water"
+  ],
+  "answer": 2,
+  "explanation": "Aquaplaning happens when the tyres cannot push the water away fast enough and ride on a film of water. The risk grows with speed, with water depth and with shallow tread. Slow down when there is standing water on the road.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-013",
+  "section": "safety",
+  "q": "In heavy rain you see a large pool of water across your lane in a dip ahead. What is the safest way to handle it?",
+  "options": [
+   "Slow down before you reach the water, then drive through steadily",
+   "Steer quickly from side to side to keep grip",
+   "Speed up so the car crosses the water quickly",
+   "Brake hard while you are in the water"
+  ],
+  "answer": 0,
+  "explanation": "Reduce speed while the tyres still have grip, before the water. In the water, keep the wheel straight and avoid hard braking or sudden steering, which can cause a skid. Speeding up makes aquaplaning more likely.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-014",
+  "section": "safety",
+  "q": "On a clear autumn night the car display shows +2 °C. Can the road surface be icy?",
+  "options": [
+   "No, ice only forms when the air is below 0 °C",
+   "Yes, the road surface can be colder than the air, especially on bridges and in shaded places",
+   "Only if it is snowing at the same time"
+  ],
+  "answer": 1,
+  "explanation": "On clear nights the road loses heat quickly and can freeze even when the air a little higher up is above zero. Bridges, shaded places and areas near water freeze first. Treat temperatures near zero as a warning of possible ice.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-015",
+  "section": "safety",
+  "q": "When is ice usually the most slippery?",
+  "options": [
+   "When the ice is covered with dry, fresh snow",
+   "When it is very cold, around –20 °C",
+   "When the temperature is near 0 °C and a thin layer of water lies on the ice"
+  ],
+  "answer": 2,
+  "explanation": "At temperatures close to zero the top of the ice melts a little, and the water film works like a lubricant. Very cold, dry ice usually gives a bit more grip. Be most careful in thaw weather and light rain on frozen roads.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-016",
+  "section": "safety",
+  "q": "You drive in the wheel tracks on a snowy road. Between the tracks and at the edges there is deep slush. You need to move to the next lane. What is safest?",
+  "options": [
+   "Slow down, hold the wheel firmly and change lanes gently",
+   "Brake hard while crossing the slush ridge",
+   "Change lanes quickly so the car does not get stuck"
+  ],
+  "answer": 0,
+  "explanation": "Slush and snow ridges can pull the front wheels and make the car swerve. A low speed, a firm grip and a smooth, slow movement keep the car under control. Hard braking or quick steering on slush can start a skid.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-017",
+  "section": "safety",
+  "q": "A snow plough is working ahead of you on a two-lane road and you want to overtake it. Why is this especially risky?",
+  "options": [
+   "The plough driver must give way to you, so there is no risk",
+   "The road in front of it is not cleared, and its snow cloud can hide oncoming vehicles",
+   "Overtaking is risky only because the plough drives very fast"
+  ],
+  "answer": 1,
+  "explanation": "Behind the plough the road is already cleared and often sanded. In front of it there is deep snow or ice, and the cloud of snow can hide oncoming traffic. It is usually safer to stay well back and be patient.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-018",
+  "section": "safety",
+  "q": "Where are you most likely to feel a strong sudden side wind on a windy day?",
+  "options": [
+   "Only in towns between tall buildings",
+   "Only when driving slowly in a queue",
+   "When leaving a forest or a cutting, on bridges and when passing large vehicles"
+  ],
+  "answer": 2,
+  "explanation": "Gusts hit hardest where the car comes out of shelter into open space: out of a forest, onto a bridge, or past the end of a truck. Expect the car to be pushed sideways and hold the wheel firmly. Lower speed reduces the effect.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-019",
+  "section": "safety",
+  "q": "It is very windy. A cyclist is riding at the edge of the road ahead of you. What should you do when you pass?",
+  "options": [
+   "Leave much more side distance than usual, because a gust can push the cyclist sideways",
+   "Pass close and quickly, so the cyclist is exposed for a shorter time",
+   "Sound the horn so the cyclist holds the handlebar more firmly"
+  ],
+  "answer": 0,
+  "explanation": "Wind can suddenly push a cyclist, a motorcyclist or a light car sideways. The driver must keep a safe lateral distance, and in strong wind this means more space. If you cannot give enough space, wait.",
+  "ref": "RTA § 46(3)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-020",
+  "section": "safety",
+  "q": "There is thick fog. Why is the main beam usually not a good choice?",
+  "options": [
+   "The main beam makes the car use too much fuel in fog",
+   "The light reflects back from the fog and makes it harder to see",
+   "The main beam may never be used outside towns"
+  ],
+  "answer": 1,
+  "explanation": "In fog the water droplets reflect the strong light straight back into your eyes and create a bright wall. Dipped beam and front fog lamps light the road lower and usually give a better view. Reduce speed in any case.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-021",
+  "section": "safety",
+  "q": "You drove in fog outside a built-up area with the rear fog lamp on. Now the fog has cleared and you can see far. What must you do?",
+  "options": [
+   "Keep it on, because it makes the car more visible in daylight",
+   "Keep it on until you reach your destination",
+   "Switch off the rear fog lamp"
+  ],
+  "answer": 2,
+  "explanation": "The rear fog lamp may only be used outside built-up areas in poor visibility caused by fog, rain or snowfall, or when lifted snow, dust or mud hides your rear lamps. In good visibility it dazzles drivers behind and can make your brake lights harder to notice.",
+  "ref": "RTA § 42(3)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-022",
+  "section": "safety",
+  "q": "You drive towards the east early in the morning. The low sun is behind you. Which danger should you think about?",
+  "options": [
+   "Oncoming drivers and pedestrians are dazzled and may not see you",
+   "There is no danger, because the sun is not in your eyes",
+   "Your headlamps will not work in direct sunlight"
+  ],
+  "answer": 0,
+  "explanation": "When the sun is behind you, it is in the eyes of people coming towards you. An oncoming driver turning left or a pedestrian crossing may not see your car at all. Be ready to slow down at junctions and crossings.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-023",
+  "section": "safety",
+  "q": "The low sun shines through your windscreen, which is dirty on the inside and outside. What is true?",
+  "options": [
+   "Dirt only matters at night",
+   "Dirt and smears scatter the light and make the glare much worse",
+   "A dirty windscreen protects your eyes from the sun"
+  ],
+  "answer": 1,
+  "explanation": "Sunlight hitting dirt, film and scratches on the glass spreads across the whole windscreen and hides the road. The driver must make sure the windows are clean before driving. Clean the inside too, not only the outside.",
+  "ref": "RTA § 33(2) 3)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-024",
+  "section": "safety",
+  "q": "On a sunny winter day you drive from bright snowy fields into a dark forest road. What should you expect?",
+  "options": [
+   "The shade makes the road less slippery, so you can speed up",
+   "Your eyes adapt instantly, so there is no change",
+   "For a few seconds your eyes see poorly in the shade, so slow down before entering it"
+  ],
+  "answer": 2,
+  "explanation": "Eyes need time to adapt from bright light to darkness. In those seconds a pedestrian, an animal or ice in the shade can be hard to see. Shaded road sections are also where ice often remains.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-025",
+  "section": "safety",
+  "q": "On a cold, wet day your windows start to mist up on the inside while you drive. What should you do?",
+  "options": [
+   "Direct the heater or air conditioning to the windscreen and stop if you cannot see clearly",
+   "Keep driving and wipe a small spot with your hand",
+   "Switch on the wipers to clear the mist"
+  ],
+  "answer": 0,
+  "explanation": "Misted windows hide pedestrians, cars and the road edges. Use the demister, heater or air conditioning, which dries the air. If the view does not clear quickly, stop in a safe place until it does.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-026",
+  "section": "safety",
+  "q": "You want to drive away on an icy road, but the driven wheels spin. What should you do?",
+  "options": [
+   "Turn the steering wheel quickly from side to side",
+   "Press the accelerator very gently so the tyres can grip",
+   "Press the accelerator hard so the wheels dig in"
+  ],
+  "answer": 1,
+  "explanation": "Spinning wheels have almost no grip. A light, smooth touch on the accelerator lets the tyres get traction. Hard acceleration only polishes the ice and can make the car slide sideways.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-027",
+  "section": "safety",
+  "q": "At the start of a winter trip you are unsure how slippery the road is. What is a safe way to find out?",
+  "options": [
+   "Brake hard at high speed in the first bend",
+   "Look at the colour of the road; black means good grip",
+   "Brake gently at low speed on an empty straight section with nobody behind you"
+  ],
+  "answer": 2,
+  "explanation": "A short, gentle brake test at low speed, where nobody is close behind, shows how the car reacts. Do not test in bends or in traffic. A black road can still be covered with black ice.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-028",
+  "section": "safety",
+  "q": "A car has winter tyres on the front axle and worn summer tyres on the rear axle. Why is this dangerous on a winter road?",
+  "options": [
+   "The rear wheels have much less grip and the back of the car can slide out",
+   "It is not dangerous, as long as the driven wheels have winter tyres",
+   "It is only a problem for braking, not for steering"
+  ],
+  "answer": 0,
+  "explanation": "Different grip on the front and rear axle makes the car unpredictable, especially in bends and when braking. Use tyres of the same type and similar condition on all four wheels.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-029",
+  "section": "safety",
+  "q": "You have good winter tyres. How long is your braking distance on ice compared with dry asphalt?",
+  "options": [
+   "About the same as on dry asphalt",
+   "Still much longer than on dry asphalt",
+   "Shorter, because winter tyres grip ice better than asphalt"
+  ],
+  "answer": 1,
+  "explanation": "Winter tyres give much better grip on ice than summer tyres, but ice is still far more slippery than dry asphalt. Your braking distance remains many times longer, so slow down and keep big gaps.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-030",
+  "section": "safety",
+  "q": "After driving through a snowstorm you notice that your headlamps are covered with snow. What should you do?",
+  "options": [
+   "Switch on the main beam instead",
+   "Nothing; the lamps melt the snow by themselves",
+   "Stop in a safe place and clean the lamps"
+  ],
+  "answer": 2,
+  "explanation": "Snow, ice and dirt on the lamps greatly reduce how far you can see and how well others see you. LED lamps in particular do not give much heat to melt snow. The driver must keep the lamps clean.",
+  "ref": "RTA § 33(2) 3)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-031",
+  "section": "safety",
+  "q": "In winter, cars ahead throw salty dirty spray onto your windscreen. What helps you keep a clear view?",
+  "options": [
+   "Washer fluid that does not freeze, kept topped up, and a longer gap",
+   "Plain water in the washer tank",
+   "Driving closer behind the car ahead"
+  ],
+  "answer": 0,
+  "explanation": "In winter the windscreen gets dirty very fast. Plain water freezes and does not clean salt well. Keep the tank full of winter washer fluid and drop back to reduce the spray.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-032",
+  "section": "safety",
+  "q": "At night on an unlit road you meet an oncoming car with dipped beam. Where is a pedestrian walking at the right edge of your side hardest to see?",
+  "options": [
+   "Right next to your car's front wheel",
+   "Far ahead, at the end of your dipped beam",
+   "Behind the oncoming car, on its side of the road",
+   "Near the point where the two cars meet, against the oncoming lights"
+  ],
+  "answer": 3,
+  "explanation": "When two cars meet, the bright oncoming lights make it hard to see dark objects near them. A pedestrian on your side at that point can almost disappear. Slow down when meeting cars at night and look at the right edge of the road.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-033",
+  "section": "safety",
+  "q": "At night you switched to dipped beam for an oncoming car. When may you switch the main beam on again?",
+  "options": [
+   "As soon as the oncoming car is 50 metres away",
+   "Only when you have passed a street light",
+   "When the oncoming car has passed you and the main beam cannot dazzle anyone"
+  ],
+  "answer": 2,
+  "explanation": "Main beam must not be used when it may dazzle an oncoming driver. Once the oncoming car has passed, and no other vehicle is in front of you, you may use the main beam again.",
+  "ref": "RTA § 41(3) 2)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-034",
+  "section": "safety",
+  "q": "At night outside town another car is overtaking you. Which lights should you use?",
+  "options": [
+   "Dipped beam until the overtaking car is far enough ahead not to be lit by your main beam",
+   "Switch off the headlamps for a moment",
+   "Main beam, to help the overtaking driver see the road"
+  ],
+  "answer": 0,
+  "explanation": "Main beam must not be used when it lights up a vehicle driving in front, because it dazzles that driver in the mirrors. Keep dipped beam while the car passes you and until it is far ahead.",
+  "ref": "RTA § 41(3) 3)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-035",
+  "section": "safety",
+  "q": "At night you drive on a winding road with main beam. An oncoming car's lights appear around a bend. When should you dip your lights?",
+  "options": [
+   "Only when the car is straight in front of you",
+   "Early, as your beam sweeps across the road where the other driver is",
+   "Not at all, because in a bend the main beam does not dazzle"
+  ],
+  "answer": 1,
+  "explanation": "In bends your headlamps point to the side and can shine straight into the eyes of an oncoming driver before you see the car directly. Dip early. The rule is that main beam may not be used when it may dazzle an oncoming driver.",
+  "ref": "RTA § 41(3) 2)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-036",
+  "section": "safety",
+  "q": "At night you see two small lights shining near the edge of the road ahead, low above the ground. What could this be and what should you do?",
+  "options": [
+   "A cyclist's rear lamp; speed up and pass quickly",
+   "Road reflectors; no need to change speed",
+   "The eyes of an animal reflecting your lights; slow down and be ready to stop"
+  ],
+  "answer": 2,
+  "explanation": "Animal eyes reflect headlights and look like small shining points. The animal may run onto the road, and others may be close by. Reduce speed, keep to your lane and be ready to brake.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-037",
+  "section": "safety",
+  "q": "You have loaded heavy luggage in the boot. Oncoming drivers keep flashing their lights at you at night. What is the likely reason?",
+  "options": [
+   "Your headlamps point higher because of the load; adjust the headlamp levelling",
+   "Oncoming drivers always flash at cars with luggage",
+   "Your dipped beam is too weak; switch to main beam"
+  ],
+  "answer": 0,
+  "explanation": "A heavy load at the rear lifts the front of the car, so the dipped beam points higher and dazzles others. Use the headlamp levelling control or check the car's manual. The dipped beam should light the road, not the drivers' eyes.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-038",
+  "section": "safety",
+  "q": "Why is 90 km/h on an unlit rural road often too fast when you have only dipped beam?",
+  "options": [
+   "At night the speed limit is always 70 km/h",
+   "Your stopping distance can be longer than the part of the road you can see",
+   "Dipped beam lamps are not allowed above 70 km/h"
+  ],
+  "answer": 1,
+  "explanation": "The dipped beam lights only a limited stretch of road. At high speed the car needs more than that distance to stop, so you could hit an obstacle you see too late. The driver must be able to stop within the range of visibility.",
+  "ref": "RTA § 50(3) 1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-039",
+  "section": "safety",
+  "q": "At night you are driving close behind another car on a rural road and want to overtake it. How may you warn the driver in front?",
+  "options": [
+   "By switching on the rear fog lamp",
+   "By keeping the main beam on behind the car",
+   "By briefly blinking the main beam"
+  ],
+  "answer": 2,
+  "explanation": "When following closely, main-beam headlamps may be blinked for a short time to warn of your intention to overtake. Keeping the main beam on would dazzle the driver through the mirrors. A warning does not give you the right of way; you must still overtake safely.",
+  "ref": "RTA § 41(2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-040",
+  "section": "safety",
+  "q": "Your wiper blades leave streaks on the windscreen. Why is this especially dangerous at night?",
+  "options": [
+   "The streaks scatter the light from oncoming lamps and hide the road",
+   "The streaks reflect your own headlamps onto the road",
+   "It is not dangerous, because you see less at night anyway"
+  ],
+  "answer": 0,
+  "explanation": "At night every streak or smear catches the light of oncoming cars and street lamps and makes glare worse. Worn wiper blades should be replaced. A clear windscreen is part of seeing the road safely.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-041",
+  "section": "safety",
+  "q": "Is it a good idea to wear sunglasses or tinted glasses when driving at night?",
+  "options": [
+   "Yes, they protect your eyes from oncoming headlamps",
+   "No, they reduce the little light you have and make dark objects harder to see",
+   "Yes, but only on lit roads in towns"
+  ],
+  "answer": 1,
+  "explanation": "At night your eyes need all the available light. Tinted lenses make pedestrians, animals and road edges harder to see. To deal with glare, look towards the right edge of the road and slow down.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-042",
+  "section": "safety",
+  "q": "The car in front of you is driving very close behind the car ahead of it. What should you do?",
+  "options": [
+   "Overtake both cars at once to get away from them",
+   "Stay close, so the queue moves together",
+   "Make your own gap bigger, because that driver may have to brake suddenly"
+  ],
+  "answer": 2,
+  "explanation": "A driver who follows too closely will probably have to brake hard if anything happens ahead. You then need extra time to react. A bigger gap protects you from a chain collision.",
+  "ref": "RTA § 46(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-043",
+  "section": "safety",
+  "q": "Outside a built-up area in good conditions, you count the gap to the car ahead and reach the post at about two seconds. What is correct?",
+  "options": [
+   "You are too close; the gap must be at least three seconds",
+   "The gap is fine, if your car has ABS",
+   "The gap is fine; two seconds is enough everywhere"
+  ],
+  "answer": 0,
+  "explanation": "Under normal conditions the time gap must be at least two seconds in built-up areas and at least three seconds outside them. In rain, snow or darkness it should be longer still.",
+  "ref": "RTA § 46(2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-044",
+  "section": "safety",
+  "q": "On a motorway another car moves into the safe gap you left in front of you. What should you do?",
+  "options": [
+   "Flash your lights and sound the horn",
+   "Ease off the accelerator and let the gap grow again",
+   "Close up behind it to stop others from doing the same"
+  ],
+  "answer": 1,
+  "explanation": "A gap that is too short gives you no time to react. Drop back calmly until you have a safe distance again. Punishing the other driver only creates a new danger.",
+  "ref": "RTA § 46(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-045",
+  "section": "safety",
+  "q": "You follow a truck on a dry gravel road. What is the safest choice?",
+  "options": [
+   "Drive close behind it, where the dust is thinnest",
+   "Overtake at once, even if the dust hides oncoming traffic",
+   "Stay well back, because of dust and flying stones, and so you can see ahead"
+  ],
+  "answer": 2,
+  "explanation": "Trucks throw up dust and stones that can break your windscreen and hide the road. A long gap lets the dust settle and gives you a view. Never overtake into a cloud of dust where you cannot see oncoming cars.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-046",
+  "section": "safety",
+  "q": "You stop in a queue behind another car. How much space should you leave?",
+  "options": [
+   "Enough to see its rear tyres touching the road, so you can drive around it if needed",
+   "As little as possible, so the queue is shorter",
+   "At least one full car length is forbidden in a queue"
+  ],
+  "answer": 0,
+  "explanation": "A small space lets you steer around the car if it breaks down. It also helps if someone hits you from behind: your car is not pushed into the car ahead.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-047",
+  "section": "safety",
+  "q": "You overtake at 90 km/h. An oncoming car is also driving at 90 km/h. How quickly is the distance between you closing?",
+  "options": [
+   "At about 90 km/h",
+   "At about 180 km/h, which is about 50 metres every second",
+   "At about 25 metres every second"
+  ],
+  "answer": 1,
+  "explanation": "When two cars drive towards each other, their speeds add up. At 90 + 90 km/h the gap shrinks by about 50 metres every second. A gap that looks big can disappear in a few seconds.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-048",
+  "section": "safety",
+  "q": "The road ahead looks straight and empty for a long way, but there is a dip in it where the road goes down and up again. You want to overtake. What is the danger?",
+  "options": [
+   "There is no danger, because you can see the road far ahead",
+   "Only the risk of hitting the bottom of the dip",
+   "An oncoming car can be hidden in the dip"
+  ],
+  "answer": 2,
+  "explanation": "A dip can hide a whole car. The road only seems free. Overtaking using the oncoming lane is prohibited where visibility is limited, and you must be sure the lane is free over a sufficient distance.",
+  "ref": "RTA § 51(3) 4); § 52(1) 2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-049",
+  "section": "safety",
+  "q": "You are the fourth car in a queue behind a slow tractor on a two-lane road. What is the safest approach to overtaking?",
+  "options": [
+   "Overtake one vehicle at a time, only when there is a safe gap to return to",
+   "Drive close to the car in front so you can follow it when it overtakes",
+   "Overtake the whole queue in one go to save time"
+  ],
+  "answer": 0,
+  "explanation": "Before overtaking you must be sure you can return to your lane without disturbing the overtaken driver. Overtaking a whole queue takes a long time and may leave you with no gap. Often it is best to wait.",
+  "ref": "RTA § 51(3) 5), 6)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-050",
+  "section": "safety",
+  "q": "At night on a straight rural road you see the headlamps of an oncoming car far away. You want to overtake a van. Why is this risky?",
+  "options": [
+   "It is not risky, because the other driver will see you and slow down",
+   "At night it is very hard to judge the distance and speed of oncoming lights",
+   "Overtaking at night is always prohibited"
+  ],
+  "answer": 1,
+  "explanation": "In the dark you see only two lights, and they give very little information about how far away the car is or how fast it is coming. Drivers often think there is more time than there really is. If you are not sure, do not overtake.",
+  "ref": "RTA § 51(3) 3), 4)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-051",
+  "section": "safety",
+  "q": "The car in front of you pulls out to overtake a slow truck. You also want to overtake. What should you do?",
+  "options": [
+   "Follow it straight away, close behind",
+   "Sound the horn so the truck slows down for both of you",
+   "Wait, and check for yourself that the road is clear before you overtake"
+  ],
+  "answer": 2,
+  "explanation": "While you are behind the other car, you cannot see the oncoming lane. The road may be clear for one car but not for two. Make your own check and start overtaking only when you can see enough free road.",
+  "ref": "RTA § 51(3) 3), 4)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-052",
+  "section": "safety",
+  "q": "You approach a sharp bend. When should you do most of your braking?",
+  "options": [
+   "Before the bend, while the car is still going straight",
+   "At the exit of the bend",
+   "In the middle of the bend"
+  ],
+  "answer": 0,
+  "explanation": "Tyres have the most grip for braking when they are not also turning. Slow down before the bend, drive through it at a steady speed, and accelerate gently when the road straightens.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-053",
+  "section": "safety",
+  "q": "You see this sign. In the bend you notice that the road gets tighter and tighter. What should you have done?",
+  "options": [
+   "Chosen a speed for the tightest part of the bend, not for its start",
+   "Chosen a speed for the start, then braked hard in the bend",
+   "Kept your speed and steered harder",
+   "Moved to the left side of the road to straighten the bend"
+  ],
+  "answer": 0,
+  "explanation": "This is the bend to the right warning sign. Some bends tighten towards the end. If your speed is chosen for the start, you must brake or steer harder in the bend, which can cause a skid. When you cannot see the whole bend, slow down more.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": "bend_right_warning"
+ },
+ {
+  "id": "safety-054",
+  "section": "safety",
+  "q": "You drive through a left-hand bend on a two-lane road. Where should you keep your car?",
+  "options": [
+   "On the oncoming side, if you cannot see any car",
+   "Close to the centre line, to make the bend straighter",
+   "To the right in your own lane, without cutting the corner"
+  ],
+  "answer": 2,
+  "explanation": "Cutting a left-hand bend puts you in the path of oncoming traffic you cannot see yet. Keep to your lane. Oncoming drivers in a right-hand bend may also drift towards the centre.",
+  "ref": "RTA § 46(3)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-055",
+  "section": "safety",
+  "q": "You realise you entered a bend a little too fast. The road is dry. What is the best reaction?",
+  "options": [
+   "Ease off gently, look where you want to go and steer smoothly",
+   "Turn the wheel sharply and pull the handbrake",
+   "Brake as hard as you can in the bend"
+  ],
+  "answer": 0,
+  "explanation": "Sudden hard braking or sharp steering in a bend can make the tyres lose grip. Small, smooth inputs keep the car stable. Your hands tend to follow your eyes, so look at the exit of the bend.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-056",
+  "section": "safety",
+  "q": "You drive down a long, steep hill and keep pressing the brake pedal all the way. What can happen?",
+  "options": [
+   "The engine stops because of the brake heat",
+   "The brakes can overheat and lose power",
+   "The brakes work better when they are warm"
+  ],
+  "answer": 1,
+  "explanation": "Long continuous braking heats the brakes until they can lose much of their stopping power (brake fade). Choose a lower gear before the descent and let the engine help hold the speed. Brake firmly and briefly when needed.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-057",
+  "section": "safety",
+  "q": "You drive in the right lane of a motorway. A car is joining from an acceleration lane beside you. What is the best thing to do?",
+  "options": [
+   "Stay alongside it, because it must give way to you",
+   "Speed up so it has to join behind you",
+   "If it is safe, move left or adjust your speed so it can join"
+  ],
+  "answer": 2,
+  "explanation": "The joining driver must give way to traffic on the motorway. Still, good drivers help: if the left lane is free, move over, or ease off a little. This prevents the joining car from being trapped at the end of the lane.",
+  "ref": "RTA § 48(5)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-058",
+  "section": "safety",
+  "q": "Your car has broken down on a motorway. You managed to get it off the carriageway. Where should you and your passengers wait for help?",
+  "options": [
+   "Behind the safety barrier, away from the traffic",
+   "Inside the car with seat belts fastened",
+   "On the shoulder right next to the car"
+  ],
+  "answer": 0,
+  "explanation": "Cars standing on the shoulder are sometimes hit by other vehicles. People are safest away from the road, behind a barrier if there is one. Leave the car on the side away from traffic. Switch on the emergency lamps and wear a safety vest.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-059",
+  "section": "safety",
+  "q": "On the motorway you see that traffic ahead has suddenly stopped. What is the safest action?",
+  "options": [
+   "Brake at the last moment so the cars behind can keep moving",
+   "Brake early and switch on the emergency lamps briefly to warn drivers behind",
+   "Change lanes quickly without checking mirrors"
+  ],
+  "answer": 1,
+  "explanation": "The end of a traffic jam is a dangerous place: fast traffic meets stopped traffic. Braking early gives drivers behind more time, and briefly switching on emergency lamps warns them. Leave space in front so you have room to move.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-060",
+  "section": "safety",
+  "q": "After a long drive on the motorway you take an exit. The speed of 60 km/h feels very slow. What should you do?",
+  "options": [
+   "Trust your feeling and keep the speed that feels normal",
+   "Drive at the motorway speed until the first junction",
+   "Check the speedometer, because your feeling of speed is not reliable"
+  ],
+  "answer": 2,
+  "explanation": "After a long time at high speed, lower speeds feel slower than they really are. Drivers then enter bends and junctions too fast. Look at the speedometer and slow down in good time on the exit road.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-061",
+  "section": "safety",
+  "q": "At what time of day is the risk of a collision with moose and deer usually highest?",
+  "options": [
+   "At dusk and dawn",
+   "Only in the middle of the night",
+   "At midday"
+  ],
+  "answer": 0,
+  "explanation": "Moose and deer are most active at dusk and dawn. These are also hours when visibility is poor. Be extra careful on forest and field roads at these times, especially in spring and autumn.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-062",
+  "section": "safety",
+  "q": "Why is a collision with a moose especially dangerous for the people in a car?",
+  "options": [
+   "The moose is small and can get stuck under the car",
+   "The moose's long legs are hit, and its heavy body falls onto the windscreen and roof",
+   "Moose usually attack cars that stop near them"
+  ],
+  "answer": 1,
+  "explanation": "A moose is tall and very heavy. The bumper hits its legs, and the body hits the windscreen and roof at head height. This is why such crashes often cause serious injuries. Slowing down near warning signs saves lives.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-063",
+  "section": "safety",
+  "q": "A moose suddenly appears on the road in front of you and a collision seems almost impossible to avoid. What is generally the safest action?",
+  "options": [
+   "Swerve sharply to the left without braking",
+   "Speed up to pass before the moose moves",
+   "Brake hard and keep control; do not swerve into the oncoming lane or the ditch"
+  ],
+  "answer": 2,
+  "explanation": "Strong braking reduces the speed and energy of a possible crash. A sudden swerve can send you into oncoming traffic, trees or the ditch, which may be worse. Animals often move unpredictably, so do not count on them getting out of the way.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-064",
+  "section": "safety",
+  "q": "At 90 km/h a hare runs across the road in front of you. A car is coming towards you. What should you do?",
+  "options": [
+   "Keep in your lane and brake only if it is safe; do not swerve",
+   "Brake as hard as possible, even with a car close behind",
+   "Swerve sharply to avoid the hare"
+  ],
+  "answer": 0,
+  "explanation": "Hitting a small animal is unpleasant but rarely dangerous for the car's occupants. A sharp swerve or an emergency stop can cause a much more serious crash. Your safety and that of other people come first.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-065",
+  "section": "safety",
+  "q": "A deer stands at the roadside ahead and looks at your car. What should you expect?",
+  "options": [
+   "It will always run back into the forest",
+   "It may jump suddenly in any direction, even in front of your car",
+   "It will stay still until you have passed"
+  ],
+  "answer": 1,
+  "explanation": "Deer and moose behave unpredictably, especially when lights or noise frighten them. One that seems calm can jump onto the road at the last moment. Slow down a lot and be ready to stop until you are past.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-066",
+  "section": "safety",
+  "q": "In a slippery bend the front wheels slide and the car goes straighter than you are steering. What should you do?",
+  "options": [
+   "Turn the steering wheel even more",
+   "Ease off the accelerator and slightly reduce the steering so the front tyres can grip again",
+   "Accelerate to push the car round the bend",
+   "Brake hard and keep the wheel turned"
+  ],
+  "answer": 1,
+  "explanation": "This is understeer: the front tyres have lost grip. More steering does not help, because the tyres are already sliding. Easing off moves weight to the front, and less steering lets the tyres grip again so the car can turn.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-067",
+  "section": "safety",
+  "q": "You brake hard and the brake pedal vibrates and makes a noise. Your car has ABS. What should you do?",
+  "options": [
+   "Keep pressing the pedal firmly; this is ABS working",
+   "Release the pedal, because the brakes are broken",
+   "Pump the pedal quickly up and down"
+  ],
+  "answer": 0,
+  "explanation": "ABS releases and applies the brakes many times per second so the wheels do not lock. The pulsing and noise are normal. Keep the pedal pressed and steer where you want to go.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-068",
+  "section": "safety",
+  "q": "You brake hard with ABS on loose gravel or fresh snow. What is true?",
+  "options": [
+   "ABS works only on dry asphalt",
+   "The braking distance can be even longer than without ABS, but you can still steer",
+   "ABS always gives the shortest possible braking distance"
+  ],
+  "answer": 1,
+  "explanation": "On loose surfaces locked wheels can build a wedge of gravel or snow in front of them. ABS prevents locking, so it may need more distance there. Its main benefit is that you keep steering control.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-069",
+  "section": "safety",
+  "q": "You drive on a slippery bend and the ESP warning light on the dashboard flashes. What does this mean?",
+  "options": [
+   "You can safely drive faster, because ESP is protecting you",
+   "The system is broken and must be repaired at once",
+   "The system is stopping a skid; you are near the limit of grip and should slow down"
+  ],
+  "answer": 2,
+  "explanation": "A flashing ESP light means the system is braking single wheels to keep the car on course. It is a warning that the car was starting to slide. ESP cannot change the laws of physics, so reduce speed.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-070",
+  "section": "safety",
+  "q": "What is the most common cause of a skid?",
+  "options": [
+   "Speed too high for the conditions, together with harsh braking, steering or acceleration",
+   "Tyres that are too new",
+   "Driving too slowly on a dry road"
+  ],
+  "answer": 0,
+  "explanation": "Skids usually start when the driver asks for more grip than the road can give. This happens with too much speed or sudden actions. Smooth driving at a suitable speed prevents most skids.",
+  "ref": "RTA § 50(3) 1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-071",
+  "section": "safety",
+  "q": "Your tyres have very shallow tread. How does this affect safety on a wet road?",
+  "options": [
+   "Tread only matters on snow, not in rain",
+   "Water cannot drain away, so aquaplaning starts at lower speeds and braking is longer",
+   "Grip is better, because more rubber touches the road"
+  ],
+  "answer": 1,
+  "explanation": "Tread grooves carry water away from under the tyre. Worn tyres cannot do this, so the tyre rides up on the water sooner and brakes poorly. Check tread depth regularly and replace worn tyres in good time.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-072",
+  "section": "safety",
+  "q": "Your tyre pressure is much too low. Which statement is true?",
+  "options": [
+   "The car grips better, because the tyre is softer",
+   "Low pressure only increases fuel use",
+   "Handling and braking get worse and the tyre can overheat"
+  ],
+  "answer": 2,
+  "explanation": "An underinflated tyre bends too much: the car feels slow to steer, braking gets worse, aquaplaning comes sooner and the tyre heats up and can fail. Check the pressure when tyres are cold, using the values from the car's manufacturer.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-073",
+  "section": "safety",
+  "q": "Before a trip you notice a bulge on the side wall of a tyre. What should you do?",
+  "options": [
+   "Replace the tyre before driving, because it can burst",
+   "Drive carefully; bulges disappear when the tyre warms up",
+   "Add more air to press the bulge flat"
+  ],
+  "answer": 0,
+  "explanation": "A bulge shows that the inside structure of the tyre is damaged. It can burst suddenly, especially at speed. The driver must make sure the vehicle is roadworthy before driving.",
+  "ref": "RTA § 33(2) 2)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-074",
+  "section": "safety",
+  "q": "At high speed a front tyre suddenly bursts. The car pulls to one side. What should you do?",
+  "options": [
+   "Brake as hard as possible at once",
+   "Hold the wheel firmly, ease off the accelerator and slow down gradually",
+   "Steer sharply in the opposite direction"
+  ],
+  "answer": 1,
+  "explanation": "A burst tyre makes the car pull strongly. Hard braking can make you lose control. Hold the wheel firmly with both hands, keep straight, let the car slow down and then stop in a safe place.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-075",
+  "section": "safety",
+  "q": "It is getting dark and starts to rain. Your car has daytime running lamps on. What should you do?",
+  "options": [
+   "Switch on the rear fog lamp instead of the headlamps",
+   "Nothing; daytime running lamps are enough at any time",
+   "Switch on the dipped beam, because daytime running lamps are for daytime and often leave the rear lamps off"
+  ],
+  "answer": 2,
+  "explanation": "Daytime running lamps may replace the dipped beam only in the daytime, and they may be lit without the rear position lamps. In dusk and rain a car with dark rear lamps is very hard to see from behind. Use dipped beam, which also lights the rear lamps.",
+  "ref": "RTA § 40(1), (2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-076",
+  "section": "safety",
+  "q": "A blood test shows that a driver has 0.30 mg of alcohol per gram of blood. He walks and speaks normally. How does the Act treat this?",
+  "options": [
+   "He is over the maximum permitted alcohol level, even though he is not legally 'intoxicated'",
+   "He is legally intoxicated, because any amount over 0.20 mg counts as intoxication",
+   "It is allowed, because the limit for car drivers is 0.50 mg per gram of blood",
+   "He is within the limit, because he shows no signs of alcohol"
+  ],
+  "answer": 0,
+  "explanation": "For a car driver the blood alcohol content must stay below 0.20 mg per gram of blood. 0.30 mg is over this limit, so driving is prohibited. Legal 'intoxication' is a separate, higher level (0.50 mg with visible signs, or 1.50 mg in any case), but being over 0.20 mg is already an offence.",
+  "ref": "RTA § 69(2), § 69(3)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-077",
+  "section": "safety",
+  "q": "A friend offers you a lift home from a party. You know he has been drinking. What is the safest choice?",
+  "options": [
+   "Accept, but sit in the back seat and wear a seat belt",
+   "Accept, but ask him to drive slowly on small roads",
+   "Refuse the lift and find another way home, such as a taxi or a sober driver",
+   "Accept if he says he feels fine and the trip is short"
+  ],
+  "answer": 2,
+  "explanation": "The Act's traffic education goals say road users should disapprove of driving over the alcohol limit and of travelling with a driver in such a state. A slow speed or a back seat does not make an impaired driver safe. Choose another way home.",
+  "ref": "RTA § 4(1) 3)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-078",
+  "section": "safety",
+  "q": "You are taking an allergy medicine that can make people drowsy. In the evening you drink one glass of wine. What should you expect?",
+  "options": [
+   "Only the alcohol matters, so one glass is always safe",
+   "The medicine and alcohol together can affect your driving much more than either one alone",
+   "A small amount of alcohol has no effect when you take medicine",
+   "The wine cancels out the drowsiness of the medicine"
+  ],
+  "answer": 1,
+  "explanation": "Many medicines strengthen the effect of alcohol. Together they can cause strong drowsiness and slow reactions, even if the alcohol amount is small. Read the leaflet, ask a pharmacist, and do not drive if you are in doubt.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-079",
+  "section": "safety",
+  "q": "A friend says: 'I smoked cannabis an hour ago, but there is no alcohol in my blood, so I can drive.' What does the Act say?",
+  "options": [
+   "He may drive, because the Act only sets limits for alcohol",
+   "He may drive if he has not also taken medicines",
+   "He may drive if a passenger with a licence sits next to him",
+   "Driving under the effect of a substance that reduces the ability to drive is prohibited"
+  ],
+  "answer": 3,
+  "explanation": "The Act prohibits driving a motor vehicle under the effects of a substance that decreases or paralyses the ability to drive. The ban is not only about alcohol. Drugs slow reactions and change perception, so the friend must not drive.",
+  "ref": "RTA § 70(2) 5), § 33(11) 2)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-080",
+  "section": "safety",
+  "q": "According to the Act, who decides whether a driver is in a state of health hazardous to traffic safety?",
+  "options": [
+   "A medical doctor",
+   "The car's insurance company",
+   "The driver, by checking how they feel",
+   "Any passenger in the car"
+  ],
+  "answer": 0,
+  "explanation": "The Act says that a state of health hazardous to traffic safety is determined by a medical doctor. If the police have doubts, they can take the driver to a health service provider. The driver must still check before every trip that their health allows driving.",
+  "ref": "RTA § 70(4)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-081",
+  "section": "safety",
+  "q": "You wake up with a high fever and feel weak, but you have an important meeting. What does the Act require from you before driving?",
+  "options": [
+   "To switch on the hazard lamps while you drive",
+   "To make sure that your health condition allows you to drive",
+   "To drive only on roads with a lower speed limit",
+   "Nothing, because illness is not mentioned in the Act"
+  ],
+  "answer": 1,
+  "explanation": "Before driving, the driver must make sure that their health condition allows driving a vehicle. A fever and weakness slow your reactions and reduce attention. Use public transport, a taxi or ask someone else to drive.",
+  "ref": "RTA § 33(2) 1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-082",
+  "section": "safety",
+  "q": "At what time of day are drivers most likely to fall asleep at the wheel, because of the body clock?",
+  "options": [
+   "Around midday, when the sun is highest",
+   "Only on long trips, never at a particular time",
+   "In the early morning hours, roughly between midnight and 6 a.m.",
+   "In the early evening rush hour"
+  ],
+  "answer": 2,
+  "explanation": "The human body clock makes people naturally sleepy at night, especially in the early morning hours, and to a smaller degree in the early afternoon. Fatigue crashes are most common at these times. Avoid driving at night if you have not slept enough.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-083",
+  "section": "safety",
+  "q": "You plan a long drive starting very early tomorrow. What is the best way to prepare against fatigue?",
+  "options": [
+   "Drink several energy drinks before leaving",
+   "Turn the heating up high to stay comfortable",
+   "Plan to drive without stopping to arrive sooner",
+   "Sleep well the night before and plan regular breaks during the trip"
+  ],
+  "answer": 3,
+  "explanation": "The only real cure for tiredness is sleep. A good night's sleep and planned breaks keep you alert. Energy drinks and comfort do not remove the need for sleep, and warm air even makes you sleepier.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-084",
+  "section": "safety",
+  "q": "You are driving at 100 km/h and have a microsleep of 2 seconds. About how far does the car travel without anyone controlling it?",
+  "options": [
+   "About 100 metres",
+   "About 55 metres",
+   "About 10 metres",
+   "About 25 metres"
+  ],
+  "answer": 1,
+  "explanation": "At 100 km/h a car travels about 28 metres every second (100 ÷ 3.6). In 2 seconds that is about 55 metres. During a microsleep you do not see, steer or brake, so stop and rest as soon as you notice signs of tiredness.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-085",
+  "section": "safety",
+  "q": "You are tired and drink a strong energy drink so you can keep driving. What is the danger?",
+  "options": [
+   "It helps only for a short time, and the tiredness can come back suddenly",
+   "The drink makes you over the alcohol limit",
+   "There is no danger, because caffeine fully removes tiredness",
+   "It makes your reactions faster than normal for many hours"
+  ],
+  "answer": 0,
+  "explanation": "Caffeine can hide tiredness for a short time, but it does not replace sleep. When the effect wears off, the fatigue may return suddenly and strongly, with a risk of microsleep. The safe solution is to stop and rest or sleep.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-086",
+  "section": "safety",
+  "q": "Just before you leave, you get very upsetting news on the phone. You feel shocked and angry. What is the safest decision?",
+  "options": [
+   "Drive, but play loud music to stop thinking about it",
+   "Drive at once, because driving will help you calm down",
+   "Wait until you are calm, or let someone else drive",
+   "Drive fast to get to your destination sooner"
+  ],
+  "answer": 2,
+  "explanation": "Strong emotions take your attention away from the road and make you take bigger risks. A driver in shock may miss hazards and react late. Give yourself time to calm down before you drive, or let someone else drive.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-087",
+  "section": "safety",
+  "q": "At a red light, the driver of the car behind you gets out and comes to your window shouting angrily. What is the safest thing to do?",
+  "options": [
+   "Get out and explain calmly who was right",
+   "Drive through the red light to get away from him",
+   "Shout back so that he understands you are not afraid",
+   "Keep your doors locked and window closed, stay calm and do not respond"
+  ],
+  "answer": 3,
+  "explanation": "Arguing with an angry driver can make the situation more dangerous. Stay in the car, keep it locked, avoid eye contact and do not answer. If you feel threatened, call 112. Never break traffic rules to escape unless it is truly necessary to avoid danger.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-088",
+  "section": "safety",
+  "q": "You are late for work and feel stressed. Which statement is true about driving faster to save time?",
+  "options": [
+   "You can usually save half of the travel time",
+   "On a normal city trip you save very little time, but the risk of a crash grows a lot",
+   "Stress makes your reactions quicker, so higher speed is fine",
+   "Driving faster is safer because you spend less time on the road"
+  ],
+  "answer": 1,
+  "explanation": "In town, traffic lights, junctions and other traffic mean that driving faster saves only a few minutes. At the same time, stopping distance and crash forces grow quickly with speed. Stress also reduces your attention. It is better to accept being late.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-089",
+  "section": "safety",
+  "q": "Traffic is moving at walking pace in a traffic jam. Your phone is not connected to a hands-free device. May you hold it in your hand to read a message?",
+  "options": [
+   "Yes, because at walking pace the vehicle is not really driving",
+   "Yes, if you read for no longer than two seconds",
+   "Yes, if the car in front is more than 2 metres away",
+   "No, holding a phone in hand is prohibited while the vehicle is moving, even slowly"
+  ],
+  "answer": 3,
+  "explanation": "The Act prohibits using a telephone without a hands-free device and holding a telephone in hand while the vehicle is moving. There is no exception for slow traffic. Even in a jam, cars in front can stop suddenly and pedestrians or motorcyclists may pass between cars.",
+  "ref": "RTA § 33(11) 1)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-090",
+  "section": "safety",
+  "q": "Your navigation app is in a phone holder. While driving, you realise that you need to type in a new address. What should you do?",
+  "options": [
+   "Type it quickly while driving straight",
+   "Type it only when the road is empty",
+   "Stop at a safe place first, then enter the new address",
+   "Type it with one hand and steer with the other"
+  ],
+  "answer": 2,
+  "explanation": "Typing on a screen takes your eyes, hands and mind away from driving. The Act prohibits activities that may impede the ability to drive or understand the traffic situation. Enter the address before you start, or stop safely to change it.",
+  "ref": "RTA § 33(11) 1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-091",
+  "section": "safety",
+  "q": "You want to drink hot coffee and eat a sandwich during a trip. What is the safest way?",
+  "options": [
+   "Stop for a break and eat and drink while the car is parked",
+   "Hold the cup between your knees while driving",
+   "Eat while driving on a straight road",
+   "Eat while driving, but only in a 50 km/h zone"
+  ],
+  "answer": 0,
+  "explanation": "Eating and drinking while driving take at least one hand off the wheel and your attention off the road. Hot coffee can also burn you and cause a sudden reaction. A short break also helps against fatigue.",
+  "ref": "RTA § 33(11) 1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-092",
+  "section": "safety",
+  "q": "While you are driving, your small child in the back seat drops a toy and starts to cry. What should you do?",
+  "options": [
+   "Reach back quickly to pick up the toy",
+   "Turn around to calm the child while slowing down",
+   "Ask the child to unfasten the belt and pick up the toy",
+   "Keep driving calmly and stop at a safe place before helping the child"
+  ],
+  "answer": 3,
+  "explanation": "Reaching or turning back takes your eyes off the road and can make you steer to the side. A crying child is not a danger, but losing control of the car is. Find a safe place to stop and then help the child.",
+  "ref": "RTA § 33(11) 1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-093",
+  "section": "safety",
+  "q": "There is a crash on the other side of the road. Many drivers slow down to look at it. What is the risk?",
+  "options": [
+   "Drivers looking at the crash may not notice that the traffic in front has slowed, causing rear-end collisions",
+   "The risk is only that the police will fine you",
+   "There is no risk, because the crash is on the other side",
+   "The only risk is that traffic becomes slower"
+  ],
+  "answer": 0,
+  "explanation": "Looking at an accident takes your eyes away from the road ahead. When many drivers do this, traffic slows unevenly and new rear-end crashes often happen. Keep your attention on your own lane and the vehicles in front.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-094",
+  "section": "safety",
+  "q": "A ball rolled onto a residential street in front of you and you stopped. The ball has now rolled past and nobody is visible. What should you do?",
+  "options": [
+   "Reverse and take another street",
+   "Drive on at normal speed, because nobody is on the road",
+   "Move off very slowly and be ready to stop, because a child may still run out after the ball",
+   "Sound the horn and drive on quickly"
+  ],
+  "answer": 2,
+  "explanation": "Children often run after a ball without looking at traffic, sometimes a few seconds later. The child may be hidden behind parked cars. The Act reminds drivers that children cannot fully assess traffic, so continue slowly with your foot ready on the brake.",
+  "ref": "RTA § 36(1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-095",
+  "section": "safety",
+  "q": "An ice-cream van has stopped at the side of a residential street on a summer afternoon. What hazard should you expect?",
+  "options": [
+   "Adults may stop their cars in the middle of the road",
+   "Children may run across the road to or from the van without looking",
+   "There is no special hazard if the van has its lights on",
+   "The van will soon drive off very fast"
+  ],
+  "answer": 1,
+  "explanation": "An ice-cream van attracts children. They may run out from behind the van or from the other side of the street, thinking only about the ice cream. Slow down a lot and be ready to stop.",
+  "ref": "RTA § 36(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-096",
+  "section": "safety",
+  "q": "You drive along a street with parked cars. In one parked car you see a person sitting in the driver's seat. What should you do?",
+  "options": [
+   "Expect the door to open or the car to pull out; slow down and leave extra space when passing",
+   "Nothing, because parked cars do not move",
+   "Sound the horn as you pass",
+   "Pass as close as possible so that the door cannot open"
+  ],
+  "answer": 0,
+  "explanation": "A person in the driver's seat may open the door or start driving without seeing you. If possible, pass at a distance greater than a door's width and at a lower speed. This gives you time and space to react.",
+  "ref": "RTA § 29(2)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-097",
+  "section": "safety",
+  "q": "A parked car ahead has exhaust smoke coming out and its front wheels are turned towards the road. What is the most likely situation?",
+  "options": [
+   "The car is parked badly and will stay there",
+   "The car is about to pull out into your lane",
+   "The car has broken down and needs help",
+   "The driver is waiting for you to pass and will not move"
+  ],
+  "answer": 1,
+  "explanation": "Exhaust smoke shows that the engine is running, and turned wheels show the driver plans to leave. The driver may not see you or may misjudge your speed. Ease off the accelerator and be ready to brake or give space.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-098",
+  "section": "safety",
+  "q": "In town the car in front slows down next to a row of parked cars, without using any indicator. What should you expect?",
+  "options": [
+   "It is a slow driver, so overtake at once",
+   "It will speed up again in a moment",
+   "It may stop suddenly or turn into a parking space, so keep back and be ready to stop",
+   "It is broken down, so pass it on the right"
+  ],
+  "answer": 2,
+  "explanation": "A driver looking for a parking space often slows down, stops suddenly or reverses without signalling. Keep a larger gap and do not try to squeeze past. Anticipating the other driver's plan helps you avoid a collision.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-099",
+  "section": "safety",
+  "q": "A pedestrian is walking along the pavement towards the kerb while looking at a phone and wearing headphones. What should you do?",
+  "options": [
+   "Keep your speed, because pedestrians must look before crossing",
+   "Use the horn many times to warn him",
+   "Speed up to pass before he reaches the kerb",
+   "Slow down and be ready to stop, because he may step onto the road without noticing you"
+  ],
+  "answer": 3,
+  "explanation": "A distracted pedestrian may not see or hear your car. Even if the pedestrian would be breaking a rule, the driver must avoid endangering less protected road users. Slowing down early gives you time to stop.",
+  "ref": "RTA § 33(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-100",
+  "section": "safety",
+  "q": "A dog without a lead is running on the pavement next to the road. What should you do?",
+  "options": [
+   "Move to the far left of the road at the same speed",
+   "Keep your speed, because animals avoid cars",
+   "Slow down and be ready to stop, because the dog may suddenly run onto the road",
+   "Sound the horn continuously until you have passed"
+  ],
+  "answer": 2,
+  "explanation": "Animals are unpredictable and may run into the road, for example towards another dog or a person across the street. A loose dog can also be followed by its owner running after it. Reducing speed is the best protection.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-101",
+  "section": "safety",
+  "q": "You are driving slowly through a busy supermarket car park. Which is the most important danger to watch for?",
+  "options": [
+   "Cars driving at high speed along the main road",
+   "Cars reversing out of spaces and pedestrians with trolleys appearing between cars",
+   "Trains crossing the car park",
+   "Cyclists riding on the motorway nearby"
+  ],
+  "answer": 1,
+  "explanation": "In car parks, drivers reverse with limited view and pedestrians, including children, walk between parked cars. Watch for reversing lamps, moving wheels and people's feet. Drive slowly so you can stop immediately.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-102",
+  "section": "safety",
+  "q": "The car in front of you has an 'L' or learner sign and drives hesitantly. What should you do?",
+  "options": [
+   "Follow closely to show that they are too slow",
+   "Overtake immediately, even before a junction",
+   "Use the horn to help the learner drive faster",
+   "Keep a larger distance and be patient, because the driver may brake or stall unexpectedly"
+  ],
+  "answer": 3,
+  "explanation": "Inexperienced drivers may brake suddenly, stall at junctions or choose an unusual position. Leaving more space gives you time to react. Pressure from behind makes a learner more nervous and more likely to make mistakes.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-103",
+  "section": "safety",
+  "q": "On a country road you see fresh mud on the road surface near a field entrance. What should you expect?",
+  "options": [
+   "A tractor or other farm vehicle may come out or be working ahead",
+   "The road is safe, because mud gives better grip",
+   "The road ahead is closed for roadworks",
+   "A railway crossing is close by"
+  ],
+  "answer": 0,
+  "explanation": "Mud on the road is a clue that farm vehicles use that entrance. A slow, wide tractor may pull out or be just ahead around a bend. Mud can also reduce grip. Slow down and be ready to stop.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-104",
+  "section": "safety",
+  "q": "When driving in town, where should you mainly look to notice hazards early?",
+  "options": [
+   "Well ahead along the road and to the sides, checking mirrors regularly",
+   "Mostly at the speedometer",
+   "At the rear bumper of the car directly in front",
+   "Only at the traffic lights at the next junction"
+  ],
+  "answer": 0,
+  "explanation": "Good drivers scan far ahead, to the sides and in the mirrors. Looking only at the car in front gives you very little warning. Seeing a hazard early means you can slow down smoothly instead of braking hard.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-105",
+  "section": "safety",
+  "q": "You are waiting to turn left from a main road into a side road. Which road user is the easiest to miss in oncoming traffic?",
+  "options": [
+   "A truck, because it is loud",
+   "A motorcyclist, because a narrow vehicle is hard to see and its speed is hard to judge",
+   "A car with dipped headlamps on",
+   "A bus, because it is very long"
+  ],
+  "answer": 1,
+  "explanation": "Motorcycles are narrow and can be hidden behind other vehicles or roadside objects. Drivers also often misjudge how fast they are coming. Look carefully, and look twice, before turning across their path.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-106",
+  "section": "safety",
+  "q": "A car is approaching a junction from a side road where it must give way to you. It is not slowing down. What is the defensive action?",
+  "options": [
+   "Accelerate to pass the junction before it arrives",
+   "Keep your speed, because you have priority",
+   "Take your foot off the accelerator and cover the brake, ready to stop",
+   "Sound the horn and continue, because it must stop"
+  ],
+  "answer": 2,
+  "explanation": "Having priority does not protect you if the other driver does not stop. Covering the brake shortens your reaction time. If the other driver makes a mistake, you can still avoid a collision.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-107",
+  "section": "safety",
+  "q": "A pedestrian at the kerb looks at you. Can you be sure that he has seen you and will wait?",
+  "options": [
+   "Yes, if it is daytime",
+   "Yes, if you have your headlamps on",
+   "Yes, eye contact always means he will wait",
+   "No, eye contact does not guarantee that he has understood your speed or will wait"
+  ],
+  "answer": 3,
+  "explanation": "People can look at a car without really noticing it or judging its speed. Some may think you are stopping for them. Keep your speed low and be ready to stop until you are sure what the pedestrian will do.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-108",
+  "section": "safety",
+  "q": "You are about to pull away from the kerb. You have checked the mirrors and switched on the indicator. What else should you do just before moving?",
+  "options": [
+   "Look over your shoulder into the blind spot",
+   "Nothing else, because the mirrors show everything",
+   "Sound the horn to warn others",
+   "Switch on the hazard lamps"
+  ],
+  "answer": 0,
+  "explanation": "Mirrors do not show everything beside and behind the car. A cyclist or another car may be in your blind spot. Before pulling out, the driver must make sure that it is safe and does not endanger anyone.",
+  "ref": "RTA § 33(2) 8)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-109",
+  "section": "safety",
+  "q": "How should you adjust the side mirrors to reduce the blind spots?",
+  "options": [
+   "So that half of the mirror shows the side of your car",
+   "So that you see the rear seat passengers",
+   "So that you see only a very small part of the side of your own car",
+   "So that you see mostly the road surface"
+  ],
+  "answer": 2,
+  "explanation": "If a side mirror shows a large part of your own car, it shows less of the road beside you. Turning it a little outward makes the blind spot smaller. The driver must check that mirrors are in the right position before driving.",
+  "ref": "RTA § 33(2) 4)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-110",
+  "section": "safety",
+  "q": "Your car's left door mirror has a convex (slightly curved) glass. What does this mean for you?",
+  "options": [
+   "Vehicles in it look closer than they really are",
+   "It shows the exact distance to other vehicles",
+   "It removes the blind spot completely",
+   "Vehicles in it look further away than they really are"
+  ],
+  "answer": 3,
+  "explanation": "A convex mirror gives a wider view, but objects look smaller and therefore further away. A car that seems far away may be close and fast. Combine mirror checks with a shoulder check before changing lanes.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-111",
+  "section": "safety",
+  "q": "You are turning at a junction. The thick front pillar of your car (beside the windscreen) can hide something. What can it hide?",
+  "options": [
+   "Only small objects like road signs",
+   "A whole pedestrian, cyclist or even a car",
+   "Only vehicles that are behind you",
+   "Nothing, because modern pillars are transparent"
+  ],
+  "answer": 1,
+  "explanation": "The front pillars create blind spots big enough to hide a pedestrian or cyclist, especially when both of you are moving at a steady angle. Move your head forward and back to look around the pillar before and during the turn.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-112",
+  "section": "safety",
+  "q": "Your car has a reversing camera and parking sensors. Which statement is true?",
+  "options": [
+   "They help, but you must still look around, because they do not show everything",
+   "With a camera you do not need to use the mirrors",
+   "The sensors stop the car automatically in every case",
+   "You can reverse safely by watching only the screen"
+  ],
+  "answer": 0,
+  "explanation": "Cameras have a limited angle and may be dirty, and sensors may not detect low or thin objects or a small child moving fast. The driver must make sure that a manoeuvre is safe. Look around and use the mirrors as well.",
+  "ref": "RTA § 33(2) 8)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-113",
+  "section": "safety",
+  "q": "On a road with two lanes in your direction, you are driving next to the rear corner of another car for a long time. Why is this dangerous?",
+  "options": [
+   "It is dangerous only at night",
+   "You may be in its blind spot, so the driver may change lanes into you",
+   "It is dangerous only if the other car is a truck",
+   "It is not dangerous if both cars drive at the same speed"
+  ],
+  "answer": 1,
+  "explanation": "The area beside a vehicle's rear corner is a typical blind spot. If you stay there, the other driver may not see you when changing lanes. Either drop back or pass, so that the other driver can see you in the mirror.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-114",
+  "section": "safety",
+  "q": "You are stopped behind a large truck at traffic lights in town. A cyclist is waiting beside the truck's right front corner. The truck signals right. What is the danger?",
+  "options": [
+   "There is no danger, because the cyclist is in front of you",
+   "The truck will reverse into your car",
+   "The cyclist will overtake you on the left",
+   "The truck driver may not see the cyclist and may hit him while turning"
+  ],
+  "answer": 3,
+  "explanation": "Large vehicles have big blind spots, especially at the right front corner. A cyclist there may be invisible to the truck driver. Be ready to stop, keep back, and do not move into the space the truck needs to turn.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-115",
+  "section": "safety",
+  "q": "An elderly cyclist ahead of you looks back over his shoulder several times and wobbles a little. What should you expect?",
+  "options": [
+   "He wants you to sound the horn",
+   "He will speed up and leave the road",
+   "He may turn or move out without a clear signal, so give extra space and be ready to stop",
+   "He is checking that you are overtaking correctly"
+  ],
+  "answer": 2,
+  "explanation": "Looking back repeatedly often means a cyclist plans to turn or change position. An elderly rider may also find it hard to signal while keeping balance. Slow down, give extra space and wait until his intention is clear.",
+  "ref": "RTA § 33(1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-116",
+  "section": "safety",
+  "q": "A cyclist ahead of you is approaching a car parked at the edge of the road. What should you expect?",
+  "options": [
+   "The cyclist will move out into your lane to pass the parked car",
+   "The cyclist will ride onto the pavement",
+   "The cyclist will pass the parked car on the right",
+   "The cyclist will stop behind the parked car"
+  ],
+  "answer": 0,
+  "explanation": "Cyclists must go around obstacles such as parked cars, so they move towards the middle of the lane. They may also swerve to avoid an opening door. Slow down and let the cyclist pass the obstacle before you overtake.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-117",
+  "section": "safety",
+  "q": "At night you are turning right in town. A pavement next to the road is often used by people on e-scooters. Why do you need extra care?",
+  "options": [
+   "E-scooters always have very bright lights, so they are easy to see",
+   "E-scooters are small, quiet and can be fast, so a rider may appear on the crossing suddenly",
+   "E-scooters must always stop for cars at night",
+   "E-scooters cannot be used at night"
+  ],
+  "answer": 1,
+  "explanation": "An e-scooter rider is a small target, especially in the dark, and can move much faster than a pedestrian. Drivers often look for slow pedestrians and miss a fast scooter. Scan the pavement carefully and turn slowly.",
+  "ref": "RTA § 33(1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-118",
+  "section": "safety",
+  "q": "A child on a bicycle is riding on the pavement towards a driveway you are about to cross. What should you assume?",
+  "options": [
+   "The child will stop because cars are bigger",
+   "The child must give way, so you can continue",
+   "The child may not stop or look, so slow down and be ready to give way",
+   "The child will turn back when he sees you"
+  ],
+  "answer": 2,
+  "explanation": "Children often ride without checking for cars and may not understand who should give way. A driver must be mindful of less protected road users and avoid endangering them. Slow down early, so you can stop.",
+  "ref": "RTA § 33(1), § 36(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-119",
+  "section": "safety",
+  "q": "You see an elderly woman with a walking stick waiting at the edge of the road where there is no crossing. What is the best reaction?",
+  "options": [
+   "Sound the horn so that she stays on the pavement",
+   "Flash your headlamps to tell her to wait",
+   "Speed up so that she can cross after you",
+   "Slow down and be ready to stop, because she may need much more time to cross"
+  ],
+  "answer": 3,
+  "explanation": "Elderly people may walk slowly, have weaker eyesight or hearing, and may misjudge your speed. If she starts to cross, she will need a long time. Being slow and prepared avoids a sudden emergency.",
+  "ref": "RTA § 33(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-120",
+  "section": "safety",
+  "q": "How should the lap part of a seat belt be worn?",
+  "options": [
+   "Low across the hips, not across the stomach",
+   "Loose, so that it does not press on the body",
+   "Under the arm",
+   "High across the stomach"
+  ],
+  "answer": 0,
+  "explanation": "In a crash, the lap belt should hold the strong hip bones. A belt across the stomach can cause serious internal injuries. The shoulder part should go over the middle of the shoulder and chest, not the neck.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-121",
+  "section": "safety",
+  "q": "A passenger in your car is pregnant. What is correct about the seat belt?",
+  "options": [
+   "She should wear the belt behind her back",
+   "She must wear it, with the lap part below the bump and the shoulder part between the breasts",
+   "She should wear only the lap part across the bump",
+   "She does not need to wear a belt because she is pregnant"
+  ],
+  "answer": 1,
+  "explanation": "The Act does not exempt pregnant passengers from wearing a seat belt. Worn correctly, the belt protects both mother and baby. The lap part goes low under the bump and the shoulder part goes over the shoulder and between the breasts.",
+  "ref": "RTA § 30(1), § 30(2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-122",
+  "section": "safety",
+  "q": "It is winter and you are wearing a thick padded jacket. Why may this reduce the protection of your seat belt?",
+  "options": [
+   "The belt becomes too short to fasten",
+   "The jacket makes the belt lock while driving",
+   "There is no effect, because the jacket absorbs the crash",
+   "The belt cannot fit tightly to the body, so you move further forward in a crash"
+  ],
+  "answer": 3,
+  "explanation": "A seat belt works best when it is tight against the body. A thick jacket creates slack, so the body moves further before the belt holds it. Open or remove bulky jackets, and especially avoid them for children in child seats.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-123",
+  "section": "safety",
+  "q": "What is the main purpose of a correctly adjusted head restraint?",
+  "options": [
+   "To support the head when you sleep",
+   "To make long trips more comfortable",
+   "To reduce neck injuries (whiplash), especially when you are hit from behind",
+   "To stop passengers from looking backwards"
+  ],
+  "answer": 2,
+  "explanation": "In a rear-end collision the body is pushed forward and the head moves back. A head restraint that supports the nape limits this movement and reduces neck injury. The Act requires head restraints to be adjusted to support the nape.",
+  "ref": "RTA § 30(3), § 33(2) 7)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-124",
+  "section": "safety",
+  "q": "Your car has front airbags. Which statement is true?",
+  "options": [
+   "Airbags protect only in rear-end collisions",
+   "With airbags, a seat belt is not needed",
+   "Airbags work best if you sit very close to the steering wheel",
+   "Airbags add protection only together with a fastened seat belt"
+  ],
+  "answer": 3,
+  "explanation": "Airbags are a supplementary system: they are designed for occupants who are held in position by a seat belt. Without a belt, you can hit the airbag while it is inflating, which can cause serious injury. Sit at a reasonable distance from the wheel.",
+  "ref": "Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-125",
+  "section": "safety",
+  "q": "Your front passenger likes to put her feet on the dashboard during long trips. Why is this dangerous?",
+  "options": [
+   "It is dangerous only if the car has no airbag",
+   "It makes the seat belt lock all the time",
+   "If the airbag opens, her legs can be pushed into her body and face with great force",
+   "It is only bad for the dashboard surface"
+  ],
+  "answer": 2,
+  "explanation": "The front airbag opens out of the dashboard extremely fast. Legs on top of it are pushed back violently and can cause severe injuries. The belt also does not work properly when the passenger slides down in the seat. Keep feet on the floor.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-126",
+  "section": "safety",
+  "q": "A four-year-old child sits in a child seat in the back. The harness straps are loose and twisted. What does the Act require?",
+  "options": [
+   "The safety device must be secured as the manufacturer requires and must suit the child's height and weight",
+   "Only that the child wears an adult seat belt as well",
+   "Only that the child seat is fixed to the car",
+   "Nothing, because the child is in the back seat"
+  ],
+  "answer": 0,
+  "explanation": "A child who is not tall enough for the seat belt must use a safety device that is secured according to the manufacturer's requirements and fits the child's height and weight. Loose or twisted straps let the child move too far in a crash. Tighten and straighten them before driving.",
+  "ref": "RTA § 36(6)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-127",
+  "section": "safety",
+  "q": "Your car was in a serious collision. The child seat was in the car, though no child was sitting in it. What is the safest choice?",
+  "options": [
+   "Repair any cracks with strong tape",
+   "Replace the child seat, because it may have hidden damage",
+   "Keep using it if it looks undamaged",
+   "Keep using it, because no child was in it"
+  ],
+  "answer": 1,
+  "explanation": "A child seat can be weakened in a crash even if no damage is visible and even when it was empty. Child seat manufacturers usually advise replacing seats after a serious crash. A weakened seat may fail in the next collision.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-128",
+  "section": "safety",
+  "q": "You carry heavy luggage in the boot of a hatchback, and nobody sits in the back. What simple step helps keep the luggage from pushing the rear seat forward in a crash?",
+  "options": [
+   "Fold the rear seats down and put the luggage on top",
+   "Lower the head restraints of the front seats",
+   "Fasten the rear seat belts across the empty seats so that the backrests are held",
+   "Leave the boot cover open"
+  ],
+  "answer": 2,
+  "explanation": "In a crash, heavy luggage presses on the rear seat backrests. Buckled rear belts give the backrests extra support, so the load is less likely to break through into the cabin. Heavy items should also be placed low and against the seat backs.",
+  "ref": "RTA § 34(6)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-129",
+  "section": "safety",
+  "q": "You put a heavy toolbox and some bottles on the rear shelf behind the back seats. What is the danger?",
+  "options": [
+   "They make the car's rear lamps brighter",
+   "There is no danger, because the shelf is designed for loads",
+   "They only make the car use more fuel",
+   "In a crash or hard braking they fly forward and can hit people in the car"
+  ],
+  "answer": 3,
+  "explanation": "Loose objects keep moving when the car stops suddenly. In a crash, even a small object can hit with a force many times its weight. Put heavy things in the boot and secure loose items.",
+  "ref": "RTA § 34(6)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-130",
+  "section": "safety",
+  "q": "You are taking your dog on a trip. It is free to move around inside the car. Why is this a problem?",
+  "options": [
+   "The dog can distract you or block you, and in a crash it becomes a dangerous projectile",
+   "It is only a problem on the motorway",
+   "It is a problem only if the dog barks",
+   "It is not a problem if the dog is small"
+  ],
+  "answer": 0,
+  "explanation": "A loose animal can climb onto the driver, block the view or distract you. In a crash it is thrown forward and can be badly hurt and injure people. Use a suitable harness, cage or partition. Load must not interfere with driving.",
+  "ref": "RTA § 34(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-131",
+  "section": "safety",
+  "q": "You have packed the car so full that the rear window is completely blocked. What does the Act say?",
+  "options": [
+   "It is allowed if the boot lid closes",
+   "Goods must not obstruct the driver's view, so you must reload",
+   "It is allowed if a passenger watches behind you",
+   "It is allowed if you drive slowly"
+  ],
+  "answer": 1,
+  "explanation": "Passengers and goods may only be carried in a way that does not interfere with driving or obstruct the driver's view. Even with side mirrors, a blocked rear window reduces your view. Reload or remove some items.",
+  "ref": "RTA § 34(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-132",
+  "section": "safety",
+  "q": "You carry a load on a roof rack. What changes in the way the car behaves?",
+  "options": [
+   "Nothing changes if the load is light",
+   "The braking distance becomes shorter",
+   "The car leans more in bends and is more affected by side wind, so drive more gently",
+   "The car holds the road better in bends"
+  ],
+  "answer": 2,
+  "explanation": "A roof load raises the car's centre of gravity and increases air resistance. The car leans more, reacts more to crosswinds and may be less stable in sudden manoeuvres. Fasten the load well, check it after a short drive and drive more gently.",
+  "ref": "RTA § 34(6)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-133",
+  "section": "safety",
+  "q": "You press the brake pedal and it goes down to the floor with almost no braking. What should you do?",
+  "options": [
+   "Pump the pedal, change to a lower gear and use the parking brake gradually",
+   "Switch off the engine and remove the key",
+   "Pull the parking brake as hard as possible at once",
+   "Turn sharply off the road"
+  ],
+  "answer": 0,
+  "explanation": "Pumping may build up some pressure. A lower gear uses the engine to slow the car. The parking brake should be applied gradually, because pulling it hard can lock the wheels. Removing the key may lock the steering.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-134",
+  "section": "safety",
+  "q": "While driving you see smoke coming from under the bonnet. What is the correct order of actions?",
+  "options": [
+   "Drive to the nearest garage as fast as possible",
+   "Stop safely, switch off the engine, get everyone out and away, then call 112",
+   "Keep driving with the windows open to let the smoke out",
+   "Stop and open the bonnet wide to look"
+  ],
+  "answer": 1,
+  "explanation": "A car fire can spread quickly. Stop, switch off the engine to cut fuel and electrical supply, and get all people out and away from the car and traffic. Opening the bonnet fully lets in air and makes the fire stronger. Call 112.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-135",
+  "section": "safety",
+  "q": "At night your car is stuck on a level crossing and cannot be moved. You see a train coming. What must you hold in your hand while signalling to the train?",
+  "options": [
+   "The warning triangle",
+   "A piece of white paper",
+   "Your driving licence",
+   "A lit source of light, a reflector or a similar object"
+  ],
+  "answer": 3,
+  "explanation": "The driver must go towards the train and give a stop signal by making circles with the arms. At night the Act requires a lit source of light, a reflector or a similar object to be held in the hand, so that the train driver can see the signal.",
+  "ref": "RTA § 61(2)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-136",
+  "section": "safety",
+  "q": "Your accelerator pedal gets stuck and the car keeps speeding up. What should you do?",
+  "options": [
+   "Switch off the ignition and remove the key at once",
+   "Turn sharply into a ditch",
+   "Brake firmly, press the clutch or shift to neutral, and stop safely",
+   "Try to lift the pedal with your hand while driving"
+  ],
+  "answer": 2,
+  "explanation": "Cutting the drive from the engine (clutch or neutral) and braking firmly will slow the car even if the engine is racing. Removing the key could lock the steering. When stopped safely, switch off the engine.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-137",
+  "section": "safety",
+  "q": "While driving, the bonnet suddenly flies up and blocks your view ahead. What should you do?",
+  "options": [
+   "Brake as hard as possible immediately",
+   "Stop in the middle of the lane and get out",
+   "Keep your speed and steer from memory",
+   "Look through the gap under the bonnet or out of the side window, slow down and stop safely"
+  ],
+  "answer": 3,
+  "explanation": "Often you can still see a little through the gap at the base of the bonnet or past it from the side window. Switch on the hazard lamps, slow down smoothly and move to the side of the road. Very hard braking without view may cause a rear-end crash.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-138",
+  "section": "safety",
+  "q": "What number should you call in Estonia when someone is injured in a road accident?",
+  "options": [
+   "112",
+   "1188",
+   "999",
+   "911"
+  ],
+  "answer": 0,
+  "explanation": "112 is the emergency number for ambulance, fire and rescue in Estonia, and it also connects to the police. Stay on the line and answer the operator's questions, and do not hang up until the operator says so.",
+  "ref": "First aid basics",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-139",
+  "section": "safety",
+  "q": "You stop to help at an accident on a busy road. Where should you put your own car?",
+  "options": [
+   "In the middle of the road to stop all traffic",
+   "In a safe place off the carriageway, with hazard lamps on, where it does not block emergency vehicles",
+   "Right next to the crashed cars in the same lane",
+   "On the opposite lane to help traffic pass"
+  ],
+  "answer": 1,
+  "explanation": "Your own car must not create a second accident or block the ambulance and fire service. Stop safely, switch on the hazard lamps, and put on a safety vest when stepping onto the road in poor visibility or at night. Then help and call 112.",
+  "ref": "RTA § 33(7)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-140",
+  "section": "safety",
+  "q": "You need to walk back along the road to place the warning triangle. What is the safest way to do this?",
+  "options": [
+   "Walk in the middle of the lane so drivers see you",
+   "Walk off the carriageway if possible, facing the traffic, holding the triangle in front of you",
+   "Walk with your back to the traffic so you can see the car",
+   "Drive the car back slowly while a passenger holds the triangle"
+  ],
+  "answer": 1,
+  "explanation": "Walking on the verge or behind a barrier keeps you away from moving traffic. Facing the traffic lets you see danger coming, and holding the triangle in front of you makes you easier to notice. Wear a safety vest in poor visibility or at night.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-141",
+  "section": "safety",
+  "q": "An accident has just happened and leaking fuel is on the road. People are standing near the cars. What is most important?",
+  "options": [
+   "Wash the fuel away with water",
+   "Ask everyone to stand close to help",
+   "Start the cars to move them out of the fuel",
+   "No smoking or open flames, and keep people away from the vehicles"
+  ],
+  "answer": 3,
+  "explanation": "Spilled fuel can catch fire easily. Keep people away, do not smoke and avoid sparks. Tell the 112 operator about the fuel leak so that the rescue service can bring the right equipment.",
+  "ref": "First aid basics",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-142",
+  "section": "safety",
+  "q": "You are waiting at a red light, first in the queue. In your mirror you see a car coming fast and it does not seem to be slowing down. What can you do?",
+  "options": [
+   "Check that it is safe and be ready to move forward or aside if there is space, and keep your foot on the brake",
+   "Release the brake completely so the car rolls forward",
+   "Close your eyes and wait",
+   "Drive through the red light at once without looking"
+  ],
+  "answer": 0,
+  "explanation": "Watching your mirrors while stopped gives you early warning. If you have left space in front and it is safe, you may be able to move forward a little. Keep the brake pressed so you are not pushed into the junction. Never enter the junction into crossing traffic.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-143",
+  "section": "safety",
+  "q": "Your light has just turned green. What should you do before driving into the junction?",
+  "options": [
+   "Sound the horn to warn the other drivers",
+   "Go immediately, because green gives you full safety",
+   "Check that the junction is clear, because a driver from the side may still be running the red light",
+   "Wait until the car behind you sounds its horn"
+  ],
+  "answer": 2,
+  "explanation": "Some drivers try to get through as the light changes and enter the junction late. A quick look left and right before going can prevent a side impact. Green light means you may go, but only when it is safe.",
+  "ref": "RTA § 33(2) 8)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-144",
+  "section": "safety",
+  "q": "You are driving in town and see a person in a wheelchair, a bus pulling out and a car waiting to turn, all at the same time. What is the best approach?",
+  "options": [
+   "Accelerate to pass all of them quickly",
+   "Slow down early to gain time to watch all of them and react",
+   "Use the horn to make them all wait",
+   "Keep your speed and watch only the bus"
+  ],
+  "answer": 1,
+  "explanation": "When there are several hazards at once, lowering your speed gives you more time to see and decide. Each road user may do something unexpected. Speeding up only reduces the time you have to react.",
+  "ref": "RTA § 33(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-145",
+  "section": "safety",
+  "q": "On an unfamiliar trip, how can your front-seat passenger help you drive more safely?",
+  "options": [
+   "By telling you to drive faster when the road is empty",
+   "By pointing out every shop and building you pass",
+   "By holding the steering wheel while you check the map",
+   "By reading the navigation directions and handling your phone for you"
+  ],
+  "answer": 3,
+  "explanation": "A passenger must not distract the driver while the vehicle is moving. But a passenger can take tasks away from you, such as navigation or answering the phone. Then you can keep your eyes and mind on the road.",
+  "ref": "RTA § 28",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-146",
+  "section": "safety",
+  "q": "Your 9-year-old daughter says she is 'too big' for her booster seat. She is still too short for the adult belt to fit correctly. What does the Act say?",
+  "options": [
+   "She may sit without a belt in the back seat",
+   "She may use the lap part of the belt only",
+   "She must still use a suitable child safety device, because the rule depends on height, not age",
+   "She may use only the adult belt, because she is over seven"
+  ],
+  "answer": 2,
+  "explanation": "When a child is not tall enough to wear the seat belt as the vehicle or belt manufacturer requires, a safety device suited to the child's height and weight must be used. An adult belt on a short child can cross the neck and stomach and cause serious injury.",
+  "ref": "RTA § 36(6)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-147",
+  "section": "safety",
+  "q": "While you are driving slowly, the engine suddenly stops. What should you expect from the steering and brakes?",
+  "options": [
+   "They still work, but you need much more force on the wheel and the brake pedal",
+   "They stop working completely",
+   "Only the steering works; the brakes are locked",
+   "They become lighter and easier to use"
+  ],
+  "answer": 0,
+  "explanation": "Power steering and the brake servo usually need the engine running. When it stops, the systems still work mechanically, but they feel very heavy. Hold the wheel firmly, press the brake hard, switch on the hazard lamps and stop in a safe place.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-148",
+  "section": "safety",
+  "q": "On a country road the car in front has had its left indicator flashing for several kilometres. What is the safest assumption?",
+  "options": [
+   "The indicator is broken and can be ignored",
+   "The driver will certainly not turn, so overtake now",
+   "The driver may turn left at any moment, or may have forgotten the signal, so do not overtake yet",
+   "The driver is inviting you to overtake on the left"
+  ],
+  "answer": 2,
+  "explanation": "A long-flashing indicator is unclear: the driver may suddenly turn, or may have forgotten to switch it off. If you overtake and the car turns left, you will crash. Keep your distance until the driver's intention is clear.",
+  "ref": "Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-149",
+  "section": "safety",
+  "q": "On a narrow two-way road an oncoming car drifts over the centre line towards your lane. What is the safest reaction?",
+  "options": [
+   "Keep your position and speed, because it is your lane",
+   "Brake hard and stop in the middle of your lane",
+   "Swerve into the oncoming lane to go around it",
+   "Slow down, move towards the right edge and warn the driver with the horn or lights"
+  ],
+  "answer": 3,
+  "explanation": "The oncoming driver may be tired, distracted or impaired. Reducing speed and moving right gives the most space. A warning signal is allowed in danger. Swerving left is dangerous, because the other driver may correct back into their own lane at the same moment.",
+  "ref": "RTA § 39(3)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "safety-150",
+  "section": "safety",
+  "q": "At night the car in front of you is weaving inside its lane and braking for no clear reason. What should you do?",
+  "options": [
+   "Overtake it as fast as possible on the next straight",
+   "Keep well back, do not overtake unless it is clearly safe, and report it to 112 when you can safely do so",
+   "Follow closely with main beam on to wake the driver up",
+   "Sound the horn continuously until it stops"
+  ],
+  "answer": 1,
+  "explanation": "Weaving and sudden braking suggest a tired, drunk or ill driver. The driver may react unpredictably, so a large gap is your best protection. A passenger can call 112, or you can call after stopping safely or with a hands-free device. Overtaking is risky if the car may swerve.",
+  "ref": "Safe driving practice",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ }
+]

@@ -1,0 +1,808 @@
+[
+  {
+    "id": "junctions-001",
+    "section": "junctions",
+    "q": "Four cars arrive at the same moment at an unregulated junction of equal roads, one from each direction. All want to go straight, so each has a car on its right. What is correct?",
+    "options": [
+      "The biggest vehicle always goes first",
+      "The fastest car goes first",
+      "Everyone may go at once, because they all go straight",
+      "The drivers must agree by clear signs that one of them goes first, and all must stay careful"
+    ],
+    "answer": 3,
+    "explanation": "Here the right-hand rule cannot decide, because every driver must give way to someone. The Act requires drivers to be polite and not to create danger, so one driver must clearly let another go first. Never start just because you think the others will wait.",
+    "ref": "RTA § 17(5) 5); RTA § 16(1)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-002",
+    "section": "junctions",
+    "q": "At a junction of equal roads you want to turn left. The oncoming car wants to turn right. You will both drive into the same road. Who goes first?",
+    "options": [
+      "You, because you signalled first",
+      "The oncoming car",
+      "You, because the oncoming car will be on your left"
+    ],
+    "answer": 1,
+    "explanation": "A driver turning left must give way to oncoming traffic, whatever the oncoming driver is doing: going straight or turning right. Here both of you enter the same road, so you wait until the oncoming car has turned.",
+    "ref": "RTA § 17(5) 3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-003",
+    "section": "junctions",
+    "q": "At a junction of equal roads you want to turn right. An oncoming car wants to turn left into the same road. Who goes first?",
+    "options": [
+      "You; the driver turning left must give way to oncoming traffic",
+      "Neither; you must both stop and agree",
+      "The oncoming car, because it is already in the junction"
+    ],
+    "answer": 0,
+    "explanation": "The driver turning left gives way to oncoming traffic. You are oncoming traffic for that driver, so you go first. Still watch the other car in case it does not wait.",
+    "ref": "RTA § 17(5) 3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-004",
+    "section": "junctions",
+    "q": "At a T-junction of two similar asphalt roads with no signs, you drive straight along the through road. A car waits on the road that ends at the junction, on your right. It wants to turn left across your path. Who goes first?",
+    "options": [
+      "You, because the through road always has priority",
+      "You, because the other car is turning left",
+      "The car on your right; the right-hand rule also applies at a T-junction"
+    ],
+    "answer": 2,
+    "explanation": "The Act gives no priority to a road just because it continues straight. If the roads are equal and there are no signs, the right-hand rule applies: the car on your right goes first. The left-turn rule is only about oncoming traffic, and this car is not oncoming.",
+    "ref": "RTA § 17(5) 5)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-005",
+    "section": "junctions",
+    "q": "You drive straight through an unregulated junction with no signs. An oncoming tram turns left across your path. Who goes first?",
+    "options": [
+      "You, because the tram comes from your left",
+      "You, because a vehicle turning left must give way to oncoming traffic",
+      "The tram"
+    ],
+    "answer": 2,
+    "explanation": "The left-turn rule and the right-hand rule are duties of trackless vehicles. Where the paths of a car and a tram cross, the car must give way to the tram, unless signs or lights say otherwise. So the turning tram goes first.",
+    "ref": "RTA § 17(5) 8)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-006",
+    "section": "junctions",
+    "q": "You drive along a street with tram tracks in the middle, level with the road. An oncoming car is waiting on the tram track to turn left, and a tram is coming up behind it. What must you do?",
+    "options": [
+      "Sound the horn to tell the car to reverse",
+      "Let the turning car finish its turn so that it can free the tram track",
+      "Keep going, because the turning car must give way to you"
+    ],
+    "answer": 1,
+    "explanation": "A car on the tram track must free it if it obstructs a tram. The Act also tells drivers coming from the opposite direction to make it possible for the left-turning car to free the track. So you let it turn.",
+    "ref": "RTA § 45(9)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-007",
+    "section": "junctions",
+    "q": "Before a junction your lane has a long queue. The tram track for oncoming trams, next to you, is empty. May you drive along it to reach the junction faster?",
+    "options": [
+      "No; driving on the oncoming tram track is prohibited",
+      "Yes, but only in daytime",
+      "Yes, if no tram is visible"
+    ],
+    "answer": 0,
+    "explanation": "A trackless vehicle must not drive on the oncoming tramway track. A tram cannot steer away and needs a long distance to stop, so a head-on meeting would be very dangerous.",
+    "ref": "RTA § 45(10)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-008",
+    "section": "junctions",
+    "q": "You wait at this sign and want to turn right. On the main road a cyclist is riding towards the junction from your left, close to the right edge. No cars are coming. What must you do?",
+    "options": [
+      "Turn now, because a bicycle is not a car",
+      "Give way to the cyclist and turn only after it has passed",
+      "Turn now and keep close to the cyclist"
+    ],
+    "answer": 1,
+    "explanation": "This is the 'Give way' sign. You must give way to every driver on the priority road, and a cyclist is the driver of a vehicle. If you pull out in front of the cyclist, they must brake or swerve, and that is exactly what giving way forbids.",
+    "ref": "RTA § 57(1); RTA § 2 1); RTA § 2 19)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": "give_way"
+  },
+  {
+    "id": "junctions-009",
+    "section": "junctions",
+    "q": "You are on a side road with this sign and want to go straight across the main road. The side road opposite you also has this sign, and a car there wants to turn left. The main road is empty. Who goes first?",
+    "options": [
+      "The car that stopped first",
+      "The other car, because left turns go first at give-way signs",
+      "You; between you two, the driver turning left gives way to oncoming traffic"
+    ],
+    "answer": 2,
+    "explanation": "This is the 'Give way' sign. Both of you give way to the main road, but between yourselves you are equal, so the normal rules apply. The driver turning left must give way to oncoming traffic, so you go first.",
+    "ref": "RTA § 57(1); RTA § 17(5) 3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": "give_way"
+  },
+  {
+    "id": "junctions-010",
+    "section": "junctions",
+    "q": "The priority road turns left at a junction, as shown by an extra plate under the priority road sign. You follow the priority road to the left. An oncoming car comes from the road straight ahead of you, which is not the priority road, and goes straight. Who goes first?",
+    "options": [
+      "You, because you are on the priority road",
+      "The oncoming car, because you are turning left",
+      "Neither; the right-hand rule decides"
+    ],
+    "answer": 0,
+    "explanation": "A driver on a non-priority road must give way to drivers on the priority road, whatever their direction. Following the priority road to the left keeps your priority. The left-turn rule applies only between drivers on equal roads.",
+    "ref": "RTA § 57(1)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-011",
+    "section": "junctions",
+    "q": "You have stopped at the line at this sign. Parked vans hide your view of the priority road. What should you do next?",
+    "options": [
+      "Wait until the vans leave",
+      "Drive out quickly, so that you are in danger for a shorter time",
+      "Move forward slowly until you can see, ready to stop again"
+    ],
+    "answer": 2,
+    "explanation": "This is the 'Stop' sign. After the full stop, you still must give way to everyone on the priority road. If you cannot see, edge forward slowly so that drivers on the main road can see your car and you can stop at once.",
+    "ref": "RTA § 56(1); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": "stop"
+  },
+  {
+    "id": "junctions-012",
+    "section": "junctions",
+    "q": "You wait at this sign. A car on the priority road coming from your left is signalling right, as if it will turn into your road. What should you do?",
+    "options": [
+      "Wait until it really starts turning; the signal may be a mistake",
+      "Pull out as soon as it slows down a little",
+      "Pull out at once, because it will turn"
+    ],
+    "answer": 0,
+    "explanation": "This is the 'Give way' sign. You must give way to the car on the priority road. Drivers sometimes forget to switch off the indicator or turn later, so trust what the car does, not its signal.",
+    "ref": "RTA § 57(1); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": "give_way"
+  },
+  {
+    "id": "junctions-013",
+    "section": "junctions",
+    "q": "You pass this sign. At the next junction there are no other signs and both roads are similar asphalt roads. A car comes from your right. What must you do?",
+    "options": [
+      "Go first, because you were on the priority road",
+      "Give way to it, using the right-hand rule",
+      "Go first if you are going straight"
+    ],
+    "answer": 1,
+    "explanation": "This is the 'End of priority road' sign. After it, your priority is gone. At a junction of equal roads with no signs, you give way to the vehicle on your right.",
+    "ref": "RTA § 17(5) 5)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": "end_priority_road"
+  },
+  {
+    "id": "junctions-014",
+    "section": "junctions",
+    "q": "You drive on a priority road. A driver on a side road with a give-way sign starts to pull out in front of you. What must you do?",
+    "options": [
+      "Speed up to pass before the car is fully out",
+      "Slow down or stop to avoid a collision, even though you have priority",
+      "Keep going and sound the horn, because you have priority"
+    ],
+    "answer": 1,
+    "explanation": "Having priority does not allow you to cause a crash. All road users must be careful and prevent danger. Brake early and be ready to stop.",
+    "ref": "RTA § 14(2); RTA § 14(7)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-015",
+    "section": "junctions",
+    "q": "At the entrance to a roundabout there is only this sign, with no 'Give way' sign. You are driving on the roundabout. A car is entering it from the road on your right. Who goes first?",
+    "options": [
+      "The entering car; without a give-way sign, the right-hand rule applies",
+      "You, because cars on a roundabout always have priority",
+      "The faster car"
+    ],
+    "answer": 0,
+    "explanation": "This is the 'Roundabout' sign. It shows the direction of travel, but it does not give priority. If there is no 'Give way' sign at the entrances, the normal right-hand rule decides, and a car entering from your right goes first.",
+    "ref": "RTA § 17(5) 5)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": "roundabout_mandatory"
+  },
+  {
+    "id": "junctions-016",
+    "section": "junctions",
+    "q": "You are about to enter a roundabout. Pedestrians are walking on the pedestrian crossing across your entry road. What must you do?",
+    "options": [
+      "Drive on, because you need to watch the cars on the roundabout",
+      "Drive slowly between the pedestrians",
+      "Stop and let them cross before you enter"
+    ],
+    "answer": 2,
+    "explanation": "Drivers must give way to pedestrians crossing on a pedestrian crossing. At roundabouts drivers often look only left for cars and miss pedestrians in front of them. First check the crossing, then the roundabout.",
+    "ref": "RTA § 17(5) 2¹)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-017",
+    "section": "junctions",
+    "q": "On a roundabout a cyclist rides ahead of you near the outer edge. You want to take the next exit. What is the safest action?",
+    "options": [
+      "Stay behind the cyclist and exit after it, not cutting across its path",
+      "Overtake it and turn right just in front of it",
+      "Sound the horn so that it moves to the centre"
+    ],
+    "answer": 0,
+    "explanation": "Your actions must not endanger cyclists. If you overtake and then turn right in front of the cyclist, you cut across its path. Staying behind for a few seconds is the safe choice.",
+    "ref": "RTA § 35(1); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-018",
+    "section": "junctions",
+    "q": "A long truck is going around a small roundabout and uses more than one lane. What should you do?",
+    "options": [
+      "Drive next to it on the outside",
+      "Pass it on the inside, because it is slow",
+      "Stay behind it and do not drive next to it"
+    ],
+    "answer": 2,
+    "explanation": "Because of its turning radius, a long vehicle may leave its normal position when turning, if it does not endanger others. Its trailer cuts the corner, so a car next to it can be hit or squeezed. Wait behind it.",
+    "ref": "RTA § 48(3); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-019",
+    "section": "junctions",
+    "q": "You are on a roundabout and you miss your exit. What should you do?",
+    "options": [
+      "Turn sharply across the lanes into the exit",
+      "Drive around the roundabout again to your exit",
+      "Stop and reverse to the exit"
+    ],
+    "answer": 1,
+    "explanation": "Reversing or cutting across lanes on a roundabout surprises other drivers and causes crashes. Going around once more costs only a few seconds.",
+    "ref": "Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-020",
+    "section": "junctions",
+    "q": "You are on a roundabout. An ambulance with blue lights and siren comes up behind you. What is the best action?",
+    "options": [
+      "Do not brake suddenly; continue to a safe place, such as your exit, and let it pass",
+      "Stop at once in your lane",
+      "Speed up and stay ahead of it"
+    ],
+    "answer": 0,
+    "explanation": "You must give way to a vehicle with a flashing blue light and stop if needed. But stopping suddenly in the middle of a roundabout can block it and cause a crash. Move calmly to a place where it can pass you.",
+    "ref": "RTA § 17(2); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-021",
+    "section": "junctions",
+    "q": "You turn right into a side street. A person on an e-scooter is riding across that street from the pavement. What must you do?",
+    "options": [
+      "Go first, because e-scooters must give way to cars",
+      "Go first, because the rider is not on a pedestrian crossing",
+      "Give way to the e-scooter rider"
+    ],
+    "answer": 2,
+    "explanation": "When you turn, you must give way to pedestrians, cyclists and riders of personal light electric vehicles (such as e-scooters) crossing the carriageway you are turning onto. This does not depend on a marked crossing.",
+    "ref": "RTA § 17(5) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-022",
+    "section": "junctions",
+    "q": "You turn left into a side street. A small self-driving delivery robot is crossing the street you are entering. What must you do?",
+    "options": [
+      "Sound the horn so that it stops",
+      "Give way to the robot",
+      "Go first, because it is not a person"
+    ],
+    "answer": 1,
+    "explanation": "Self-driving delivery robots are named in the same rule as pedestrians and cyclists: when you turn, you give way to them if they cross the carriageway you turn onto.",
+    "ref": "RTA § 17(5) 2)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-023",
+    "section": "junctions",
+    "q": "At an equal junction you wait to turn left. A cyclist comes towards you on the oncoming side and goes straight. What must you do?",
+    "options": [
+      "Give way to the cyclist, as to any oncoming vehicle",
+      "Turn first, because cyclists must give way to cars",
+      "Turn first, because the cyclist is slower"
+    ],
+    "answer": 0,
+    "explanation": "When turning left, you give way to all oncoming road users, including cyclists. Cyclists are easy to miss and their speed is hard to judge, so look carefully before you turn.",
+    "ref": "RTA § 17(5) 3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-024",
+    "section": "junctions",
+    "q": "You wait to turn left. An oncoming bus stands in the junction, also waiting to turn left, and it hides the lane next to it. What should you do?",
+    "options": [
+      "Turn quickly while the bus blocks the oncoming traffic",
+      "Follow the car in front without looking",
+      "Wait until you can see that nothing, such as a motorcycle, is coming past the bus"
+    ],
+    "answer": 2,
+    "explanation": "You must give way to oncoming traffic, and the bus can hide a motorcycle or car in the next lane. Approach and turn only when you can see the lane is clear.",
+    "ref": "RTA § 17(5) 3); RTA § 56(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-025",
+    "section": "junctions",
+    "q": "You drive on the priority road and turn left into a side road. There is no oncoming traffic. A car is waiting on that side road, and pedestrians are crossing it. What is correct?",
+    "options": [
+      "The pedestrians must wait, because you are on the priority road",
+      "The car must wait for you, but you must give way to the pedestrians",
+      "You must give way to the waiting car, then to the pedestrians"
+    ],
+    "answer": 1,
+    "explanation": "The car on the non-priority road must give way to you. But whenever you turn, you must give way to pedestrians crossing the road you turn into. Priority over cars is not priority over pedestrians.",
+    "ref": "RTA § 57(1); RTA § 17(5) 2)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-026",
+    "section": "junctions",
+    "q": "At traffic lights you drove into the junction on green to turn left, and you wait for oncoming cars. The light turns red, but oncoming cars are still passing. What must you do?",
+    "options": [
+      "Let the oncoming cars pass, then finish your turn and clear the junction",
+      "Stay in the junction until your light is green again",
+      "Reverse back behind the stop line"
+    ],
+    "answer": 0,
+    "explanation": "A driver who entered on green must clear the junction in the planned direction. You still give way to oncoming traffic, so you wait until it has passed. Then leave the junction before crossing traffic starts.",
+    "ref": "RTA § 58(1); RTA § 17(5) 3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-027",
+    "section": "junctions",
+    "q": "You wait to turn left. An oncoming driver flashes the headlights at you. What does this mean under the law?",
+    "options": [
+      "The driver gives you the right of way",
+      "Only that the driver wants your attention; check yourself that it is safe",
+      "You must turn at once"
+    ],
+    "answer": 1,
+    "explanation": "Drivers may flash their lamps only to attract attention, and a warning does not change the right of way. The driver may mean something else, and another vehicle may be coming. Turn only when you see it is safe.",
+    "ref": "RTA § 39(4); RTA § 39(5)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-028",
+    "section": "junctions",
+    "q": "Your light is green. A fire engine with blue lights and siren comes from the crossing road, where the light is red. What must you do?",
+    "options": [
+      "Continue, but sound the horn",
+      "Continue, because you have green",
+      "Give way to it and stop if needed"
+    ],
+    "answer": 2,
+    "explanation": "You must give way to a vehicle with a flashing blue light, and stop if necessary. A green light does not change this duty.",
+    "ref": "RTA § 17(2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-029",
+    "section": "junctions",
+    "q": "A police car approaches a junction with flashing blue lights but no siren. What must you do?",
+    "options": [
+      "Nothing special, because without a siren it is not on an emergency call",
+      "Give way only if it also flashes its headlights",
+      "Give way to it, the same as with a siren"
+    ],
+    "answer": 2,
+    "explanation": "The duty to give way applies to a vehicle with a flashing blue light with or without a special sound signal. Blue lights alone are enough.",
+    "ref": "RTA § 17(2)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-030",
+    "section": "junctions",
+    "q": "A funeral procession is driving through a junction where you have priority. What must you do?",
+    "options": [
+      "Sound the horn so that it moves faster",
+      "Not cut into the procession or obstruct it",
+      "Drive through the gaps, because you have priority"
+    ],
+    "answer": 1,
+    "explanation": "Road users must not obstruct a funeral or other procession, a group of children with adults, or a column escorted by a traffic controller. Wait until the procession has passed.",
+    "ref": "RTA § 16(4)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-031",
+    "section": "junctions",
+    "q": "You are waiting to turn left. An oncoming ambulance with blue lights is coming. What must you do?",
+    "options": [
+      "Wait and let it pass",
+      "Turn quickly before it arrives",
+      "Turn, because emergency vehicles slow down at junctions"
+    ],
+    "answer": 0,
+    "explanation": "You must give way to an emergency vehicle with blue lights, and also to oncoming traffic when you turn left. An ambulance can arrive much faster than you expect.",
+    "ref": "RTA § 17(2); RTA § 17(5) 3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-032",
+    "section": "junctions",
+    "q": "An ambulance with blue lights has just passed through the junction in front of you. You still hear a siren. What should you do?",
+    "options": [
+      "Wait and look, because another emergency vehicle may follow",
+      "Drive on at once, because the ambulance has passed",
+      "Follow close behind the ambulance"
+    ],
+    "answer": 0,
+    "explanation": "Emergency vehicles often travel together. If you still hear a siren, another one may be coming. Move on only when you are sure, and give way to it if it comes.",
+    "ref": "RTA § 17(2); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-033",
+    "section": "junctions",
+    "q": "A road maintenance vehicle with a flashing yellow lamp is working at a junction. A car without such a lamp is escorting it. What must you do?",
+    "options": [
+      "Give way only to the maintenance vehicle",
+      "Give way to neither if you are on the priority road",
+      "Give way to both the maintenance vehicle and the escorting car"
+    ],
+    "answer": 2,
+    "explanation": "You must give way to a vehicle with a flashing yellow light working on the road and also to a vehicle escorting it. Stop if necessary.",
+    "ref": "RTA § 17(2)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-034",
+    "section": "junctions",
+    "q": "You drive on a gravel road. Just before a junction with an asphalt road, the last 30 metres of your road are paved. There are no signs. Who has priority?",
+    "options": [
+      "You, because your road is now paved too",
+      "Drivers on the asphalt road; your road still counts as a gravel road",
+      "The right-hand rule decides, because both roads are paved at the junction"
+    ],
+    "answer": 1,
+    "explanation": "A gravel road or earth-track that has a short paved section before a junction with a paved road is not considered a paved road. So you are still on the non-priority road and must give way.",
+    "ref": "RTA § 2 51); RTA § 57(1)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-035",
+    "section": "junctions",
+    "q": "At an unmarked junction you must give way to cars on the crossing road. Where should you stop?",
+    "options": [
+      "With the front of your car slightly in the crossing road, to see better",
+      "Before the crossing road, so that your car does not stick out into it",
+      "In the middle of the junction"
+    ],
+    "answer": 1,
+    "explanation": "A driver approaching a junction must drive so that, if they stop, they do not disturb traffic at the junction. Giving way also means others must not be forced to brake or steer around you.",
+    "ref": "RTA § 18(2); RTA § 2 1)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-036",
+    "section": "junctions",
+    "q": "You approach a junction in town. Parked cars near the corner hide the crossing road. What is correct?",
+    "options": [
+      "Keep your speed; if you have priority, others will stop",
+      "Speed up to get through before anyone comes",
+      "Approach slowly, ready to stop for vehicles with priority"
+    ],
+    "answer": 2,
+    "explanation": "At junctions you must take extra care and drive at a speed that lets you stop for vehicles with the right of way. When you cannot see, you cannot know who is coming.",
+    "ref": "RTA § 56(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-037",
+    "section": "junctions",
+    "q": "You want to make a U-turn just after a junction, where the road bends and you cannot see far. Is this allowed?",
+    "options": [
+      "No, a U-turn is not allowed in a place of limited visibility",
+      "Yes, if you do it quickly",
+      "Yes, if you signal early"
+    ],
+    "answer": 0,
+    "explanation": "A U-turn is prohibited on a pedestrian crossing, on a level crossing and in places of limited visibility. Drivers coming round the bend would not see your car in time.",
+    "ref": "RTA § 49(3) 3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-038",
+    "section": "junctions",
+    "q": "At a T-junction of equal roads, you are on the road that ends and want to turn left. Car A comes from your left and goes straight. Car B comes from your right and goes straight. In what order do you go?",
+    "options": [
+      "A, then B, then you",
+      "You, then B, then A",
+      "B, then A, then you",
+      "B, then you, then A"
+    ],
+    "answer": 3,
+    "explanation": "Use the right-hand rule pair by pair. B is on your right, so you give way to B. You are on A's right, so A gives way to you. B has nobody to give way to and goes first, then you, then A.",
+    "ref": "RTA § 17(5) 5)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-039",
+    "section": "junctions",
+    "q": "At a crossroads of equal roads you go straight. Car A comes from your right and turns left. Car B comes from the opposite direction and turns right. Who must you give way to?",
+    "options": [
+      "Only car B",
+      "Both cars",
+      "Neither car",
+      "Only car A"
+    ],
+    "answer": 3,
+    "explanation": "Car A is on your right and its path crosses yours, so you give way to it. Car B turns right into the road on your left and stays on its own side, so its path does not cross yours. Look at where the paths cross, not only at where cars come from.",
+    "ref": "RTA § 17(5) 5)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-040",
+    "section": "junctions",
+    "q": "You are on the road with this sign and want to turn left. The oncoming car on the same road turns right into the road you are turning into. Car C waits at a give-way sign on that side road. In what order do you go?",
+    "options": [
+      "The oncoming car, car C, then you",
+      "Car C, the oncoming car, then you",
+      "You, the oncoming car, then car C",
+      "The oncoming car, you, then car C"
+    ],
+    "answer": 3,
+    "explanation": "This is the 'Priority road' sign. Car C on the non-priority road gives way to both of you. Between you and the oncoming car, you turn left, so you give way to oncoming traffic. So the order is the oncoming car, you, then C.",
+    "ref": "RTA § 57(1); RTA § 17(5) 3)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": "priority_road"
+  },
+  {
+    "id": "junctions-041",
+    "section": "junctions",
+    "q": "You are on a side road with this sign and want to turn left onto the main road. Opposite you, a car on the other side road (also with this sign) wants to go straight across. A car on the main road comes from your right and goes straight. In what order do you go?",
+    "options": [
+      "Opposite car, main-road car, then you",
+      "You, main-road car, then opposite car",
+      "Main-road car, you, then opposite car",
+      "Main-road car, opposite car, then you"
+    ],
+    "answer": 3,
+    "explanation": "This is the 'Give way' sign. The car on the main road goes first. Between the two side-road drivers, you turn left, so you give way to the oncoming driver going straight. You go last.",
+    "ref": "RTA § 57(1); RTA § 17(5) 3)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": "give_way"
+  },
+  {
+    "id": "junctions-042",
+    "section": "junctions",
+    "q": "At an unregulated junction, when do you use the right-hand rule?",
+    "options": [
+      "Always, even when there are priority signs",
+      "Only outside built-up areas",
+      "Only when both cars are turning",
+      "When the roads are equal and no signs, controller, lights or other rule decide the order"
+    ],
+    "answer": 3,
+    "explanation": "The right-hand rule is the last step. First check for a traffic controller, then lights, then signs, then the type of road (for example paved before gravel). Only if none of these decides do you give way to the vehicle on your right.",
+    "ref": "RTA § 17(5) 5)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-043",
+    "section": "junctions",
+    "q": "On a frosty morning you approach a junction where you must give way. The road may be icy. What is the safest way to approach?",
+    "options": [
+      "Brake hard at the last moment",
+      "Slow down early and gently, so that you can stop before the junction",
+      "Keep your speed and hope there is no traffic"
+    ],
+    "answer": 1,
+    "explanation": "You must approach a junction at a speed at which you can stop for drivers with the right of way. On ice the stopping distance is much longer, so start braking earlier and more gently.",
+    "ref": "RTA § 56(1); RTA § 50(3) 1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-044",
+    "section": "junctions",
+    "q": "You wait at this sign. A car is coming on the main road. You could pull out, but the driver would then have to brake hard. What is correct?",
+    "options": [
+      "Wait; giving way means not forcing others to change speed or direction suddenly",
+      "Pull out, because the driver will see you",
+      "Pull out quickly and then accelerate hard"
+    ],
+    "answer": 0,
+    "explanation": "This is the 'Give way' sign. Under the Act, giving way means you must not start or continue moving if this could force others to change direction or speed abruptly. If they must brake hard, you did not give way.",
+    "ref": "RTA § 2 1); RTA § 57(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": "give_way"
+  },
+  {
+    "id": "junctions-045",
+    "section": "junctions",
+    "q": "A traffic controller at a junction waves you on. At the same moment a child runs onto the road in front of you. What must you do?",
+    "options": [
+      "Continue, because the controller's direction must always be followed",
+      "Sound the horn and continue slowly past the child",
+      "Stop and let the child pass; a controller's direction never requires you to endanger someone"
+    ],
+    "answer": 2,
+    "explanation": "You must follow a traffic controller even against lights or signs, but not when this would endanger people's life or health. A permission to go is not a duty to hit someone.",
+    "ref": "RTA § 16(3); RTA § 36(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-046",
+    "section": "junctions",
+    "q": "At an equal junction a car comes from your right. You sound your horn and want to go first. Does the horn give you the right of way?",
+    "options": [
+      "No, a warning never gives the right of way",
+      "Yes, if you sound it first",
+      "Yes, outside built-up areas"
+    ],
+    "answer": 0,
+    "explanation": "Giving a warning signal does not give a driver the right of way. In a built-up area the horn may be used only in danger. The car on your right still goes first.",
+    "ref": "RTA § 39(5); RTA § 39(3)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "junctions-047",
+    "section": "junctions",
+    "q": "You drive on a priority road. An ambulance with blue lights comes out of a side road that has a give-way sign. What must you do?",
+    "options": [
+      "Continue, but slow down a little",
+      "Continue, because the ambulance must give way to you",
+      "Give way to the ambulance and stop if needed"
+    ],
+    "answer": 2,
+    "explanation": "The duty to give way to a vehicle with a flashing blue light is stronger than the priority road. Stop if necessary to let it out.",
+    "ref": "RTA § 17(2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-048",
+    "section": "junctions",
+    "q": "At an equal junction you go straight. A cyclist comes from your right on the road and also goes straight. What must you do?",
+    "options": [
+      "Go first, because the cyclist is slower",
+      "Give way to the cyclist, because the right-hand rule also covers cyclists",
+      "Go first, because cars have priority over cycles"
+    ],
+    "answer": 1,
+    "explanation": "A cycle is a vehicle and its rider is a driver. The right-hand rule applies to the driver of any vehicle coming from your right, so the cyclist goes first.",
+    "ref": "RTA § 17(5) 5); RTA § 2 19)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-049",
+    "section": "junctions",
+    "q": "Your light turns green. A car on the crossing road is driving fast towards its red light and does not seem to slow down. What should you do?",
+    "options": [
+      "Move off and sound the horn",
+      "Wait, and move only when you are sure it stops or has passed",
+      "Move off at once, because you have green"
+    ],
+    "answer": 1,
+    "explanation": "Green allows you to go, but you must still avoid danger. Drivers sometimes run a late amber or red. A few seconds of waiting can prevent a side impact.",
+    "ref": "RTA § 14(2); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "junctions-050",
+    "section": "junctions",
+    "q": "You wait at a give-way sign behind another car. You both watch the main road. What is the danger when you move off?",
+    "options": [
+      "The car behind you may overtake you",
+      "There is no danger, because the car in front has already checked",
+      "The car in front may stop again, so look ahead before you move"
+    ],
+    "answer": 2,
+    "explanation": "Drivers waiting at a junction often look left and right and move off without looking ahead. The car in front may start and then stop suddenly. Check that it has really gone before you accelerate.",
+    "ref": "Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  }
+]

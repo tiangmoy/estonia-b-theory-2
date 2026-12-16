@@ -1,0 +1,132 @@
+{
+  "key": "speed_lanes",
+  "title": "Speed, lanes & overtaking — the safety view",
+  "emoji": "🛣️",
+  "intro": "The speed on a sign is the most you may drive, not the speed you should drive. This section is about choosing a safe speed, staying in the right place on the road, and overtaking only when every condition is met. On the exam, many of these questions are safety questions, where you may make only one mistake.",
+  "topics": [
+    {
+      "heading": "The lowest limit wins",
+      "points": [
+        "Several limits can apply at once: the sign, the general limit, your licence status, towing and the design speed of your vehicle or trailer.",
+        "Always obey the lowest of them. Example: 90 km/h road + trailer built for 80 km/h = 80 km/h.",
+        "Road owners may lower limits. Municipalities may raise built-up limits up to 90 km/h, and the Transport Administration may raise rural limits up to 120 km/h.",
+        "Driving practice, provisional licence or limited right to drive: never over 90 km/h."
+      ],
+      "tip": "Ask yourself 'Which number is the smallest?' — that one is your limit."
+    },
+    {
+      "heading": "Choosing a safe speed",
+      "points": [
+        "Consider your driving experience, the road, weather, traffic, your car and your load.",
+        "You must be able to stop within the distance you can see, and before any obstacle you could reasonably expect.",
+        "Slow down so you do not throw water, mud, gravel or dust at people and houses.",
+        "Do not drive unreasonably slowly and hold up traffic. Do not brake hard without a safety reason."
+      ],
+      "tip": "New driver + bad weather = choose a speed well below the sign."
+    },
+    {
+      "heading": "Slow down and be ready to stop",
+      "points": [
+        "Near children, a children's bus with hazard lights on, and blind or disabled pedestrians.",
+        "Near a tram that is standing at a stop, or about to stop there, in your direction.",
+        "Near an emergency or road service vehicle with a flashing lamp. People may be on the road.",
+        "You may round a standing emergency vehicle or working maintenance vehicle across a continuous line, but only if you endanger nobody."
+      ]
+    },
+    {
+      "heading": "Your place on the road",
+      "points": [
+        "With marked lanes, stay inside your lane.",
+        "Two-way road with 3 lanes: the middle lane is shared by both directions. Use it only when it is free far enough ahead.",
+        "Never drive on the oncoming tram track. You may use the tram track in your direction only if you do not obstruct trams.",
+        "On a road with variable direction traffic, start in the rightmost lane.",
+        "Do not drive onto green areas without the landowner's permission. Use the shoulder only in the cases the Act allows, such as a turn your long vehicle cannot make otherwise."
+      ]
+    },
+    {
+      "heading": "Distance in time, not metres",
+      "points": [
+        "At least 2 s in a built-up area and 3 s outside it, in normal conditions. In bad conditions, keep more.",
+        "Measure it: count from a fixed point such as a post or sign.",
+        "At 90 km/h you cover 25 m per second, so 3 s ≈ 75 m.",
+        "If you drive slower than the limit on a rural road with one lane each way, leave a gap so overtaking cars can get back in."
+      ],
+      "tip": "90 km/h ÷ 3.6 = 25 m/s. Multiply by the seconds to get the distance."
+    },
+    {
+      "heading": "The overtaking checklist",
+      "points": [
+        "Nobody behind you has started to overtake. The car in front is not signalling left.",
+        "The lane is free far enough ahead, and the speed difference lets you finish quickly without going over the limit.",
+        "You can return without forcing the overtaken car to brake. Wait until you see it in your interior mirror.",
+        "No overtaking on decel or accel lanes, the shoulder, or bus stop lay-bys. The only exception is passing a car that is turning left on its right.",
+        "With limited visibility and no visible lane markings, do not overtake even in lanes going your way."
+      ],
+      "tip": "If you have to ask 'Will I make it?', the answer is no."
+    },
+    {
+      "heading": "Helping others overtake",
+      "points": [
+        "When being overtaken: keep right, do not speed up, and ease off if the other car needs to get back in.",
+        "If a driver aborts an overtaking, the drivers behind must let them back into the lane.",
+        "Unregulated pedestrian crossing: no overtaking and no moving past cars in the next lane."
+      ]
+    },
+    {
+      "heading": "Passing (meeting), reversing and U-turns",
+      "points": [
+        "On a signposted steep downhill road with an obstacle, the driver going downhill gives way.",
+        "When a car on the oncoming tram track waits to turn left with a tram behind it, let it clear the tracks.",
+        "Reverse only where you endanger nobody. Check behind the car for small children first.",
+        "Missed a house on a fast road? Drive on and turn around in a safe place. Do not reverse along the road.",
+        "Before a U-turn, move to the left lane or left edge in good time."
+      ]
+    }
+  ],
+  "commonMistakes": [
+    "Thinking the sign limit is always allowed, even with a slow trailer or in snow.",
+    "Using car lengths instead of seconds for following distance.",
+    "Overtaking a car that is only a little slower, which keeps you in the oncoming lane for a long time.",
+    "Cutting back in too early after overtaking.",
+    "Driving past slow cars in the next lane at an unregulated pedestrian crossing because 'I didn't change lanes'.",
+    "Braking hard or reversing on the road after missing a turn."
+  ],
+  "numbers": [
+    {
+      "label": "Max speed when the trailer's design speed is lower than the limit",
+      "value": "the trailer's design speed"
+    },
+    {
+      "label": "Highest built-up area limit a municipality may set",
+      "value": "90 km/h"
+    },
+    {
+      "label": "Highest rural limit the Transport Administration may set",
+      "value": "120 km/h"
+    },
+    {
+      "label": "Driving practice / provisional licence / limited right to drive",
+      "value": "max 90 km/h"
+    },
+    {
+      "label": "Signal before stopping, turning or changing lanes",
+      "value": "≥ 3 s"
+    },
+    {
+      "label": "Following distance: built-up / outside built-up area",
+      "value": "≥ 2 s / ≥ 3 s"
+    },
+    {
+      "label": "Distance covered at 90 km/h",
+      "value": "25 m per second"
+    },
+    {
+      "label": "Side gap when overtaking a cyclist (unless under 30 km/h)",
+      "value": "≥ 1.5 m"
+    },
+    {
+      "label": "Slow vehicle that must keep to the rightmost lane",
+      "value": "max speed 40 km/h"
+    }
+  ]
+}

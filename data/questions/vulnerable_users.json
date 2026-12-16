@@ -1,0 +1,682 @@
+[
+  {
+    "id": "vulnerable_users-001",
+    "section": "vulnerable_users",
+    "q": "You are reversing out of your driveway onto a quiet street. A woman with a pram is walking along the pavement behind your car. What must you do?",
+    "options": [
+      "Continue slowly, because she can see your reversing lights",
+      "Stop and let her pass, because a reversing driver must give way",
+      "Sound the horn and continue reversing carefully",
+      "Continue, because pedestrians must give way to cars leaving a driveway"
+    ],
+    "answer": 1,
+    "explanation": "A driver who is reversing must give way to all other road users, and the Act names pedestrians separately. Reversing lights and the horn are only warnings and never give you the right of way. A pram is low and easy to miss, so check all around before and during reversing.",
+    "ref": "RTA § 35(2) 1), § 17(5) 6)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-002",
+    "section": "vulnerable_users",
+    "q": "On a two-way street you approach an unregulated pedestrian crossing. A man has just stepped onto the crossing from the opposite kerb and is walking across the oncoming lane. What must you do?",
+    "options": [
+      "Continue, because he is still in the other lane",
+      "Continue, but sound the horn so that he waits in the middle",
+      "Slow down and stop if needed, so that he can cross in front of you",
+      "Stop only when he has reached your lane"
+    ],
+    "answer": 2,
+    "explanation": "The duty applies to every pedestrian who has stepped or is about to step onto an unregulated crossing, not only to pedestrians in your own lane. In a few seconds he will be in front of you. Drive slowly enough to stop smoothly and let him cross the whole road.",
+    "ref": "RTA § 35(4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-003",
+    "section": "vulnerable_users",
+    "q": "A pedestrian is walking at the edge of a dark rural road and wears a proper reflector. According to the Act, from at least what distance must a reflector be visible in your dipped-beam headlamps?",
+    "options": [
+      "150 metres",
+      "50 metres",
+      "300 metres",
+      "500 metres"
+    ],
+    "answer": 0,
+    "explanation": "The Act defines a reflector as visible at least 150 m away in dipped-beam light and at least 300 m away in main-beam light. 300 m is the main-beam figure, which is the usual trap. A pedestrian without a reflector is seen much later, so on dark roads keep a speed that lets you stop in time.",
+    "ref": "RTA § 2 11)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-004",
+    "section": "vulnerable_users",
+    "q": "At dusk, a person in a wheelchair is travelling along the right edge of the carriageway because there is no pavement. Which statement is correct?",
+    "options": [
+      "A wheelchair user must never use the carriageway",
+      "This is allowed, but the wheelchair must have a white lamp at the rear",
+      "This is allowed only at the left edge, facing the traffic",
+      "This is allowed, and in the dark the wheelchair must have a reflector or a red lamp at the rear left"
+    ],
+    "answer": 3,
+    "explanation": "A disabled person in a wheelchair may travel close to the right edge of the carriageway, in the direction of traffic. At night or in poor visibility the wheelchair must have a reflector or a red lamp on the rear left side. For a driver this means a slow, low road user who is hard to see, so slow down and pass with a wide gap.",
+    "ref": "RTA § 22(9)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-005",
+    "section": "vulnerable_users",
+    "q": "At an unregulated pedestrian crossing, a teenager is pushing his bicycle across the road. What must you do?",
+    "options": [
+      "Give way to him, because a person walking a bicycle is a pedestrian",
+      "Continue, because cyclists have no right of way on a pedestrian crossing",
+      "Give way only if he is younger than 13",
+      "Continue, but keep 1.5 metres of space from him"
+    ],
+    "answer": 0,
+    "explanation": "Under the Act, a person walking a cycle is a pedestrian. So the normal rule for pedestrians on a pedestrian crossing applies, and you must give way. Only a cyclist who rides across a crossing loses the right of way (in most situations).",
+    "ref": "RTA § 2 13), § 17(5) 2¹), § 35(4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-006",
+    "section": "vulnerable_users",
+    "q": "On a residential street, a child of about seven is standing on the pavement on the other side of the road and waving to a friend on your side. What is the safest action?",
+    "options": [
+      "Keep your speed, because the child is on the pavement and safe",
+      "Sound the horn so that the child stays where they are",
+      "Slow down and be ready to stop, because the child may suddenly run across",
+      "Speed up so that you pass before the child moves"
+    ],
+    "answer": 2,
+    "explanation": "The Act reminds drivers that children cannot yet fully judge traffic. A child who wants to reach a friend may run across without looking. When a child is on or near the road, you must drive slowly enough to stop. The horn can frighten a child and make the reaction worse.",
+    "ref": "RTA § 36(1), § 50(4) 1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-007",
+    "section": "vulnerable_users",
+    "q": "A city bus has stopped at a bus stop on your side of the road, and passengers are getting off. You want to drive past it. Which danger should you expect most?",
+    "options": [
+      "The bus may suddenly reverse towards you",
+      "A passenger may walk onto the road from in front of the bus",
+      "Passengers may open the bus doors on the road side",
+      "None, because passengers must wait until the bus leaves"
+    ],
+    "answer": 1,
+    "explanation": "Pedestrians must not step onto the carriageway from behind a standing vehicle without checking, but many people still do, especially when they hurry. You cannot see them behind the bus. Pass slowly, with extra space, and be ready to stop.",
+    "ref": "RTA § 26(2), § 33(1); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-008",
+    "section": "vulnerable_users",
+    "q": "How can you recognise a bus that is carrying a group of children and has stopped to let them get off?",
+    "options": [
+      "It has a yellow flashing lamp on its roof",
+      "It shows a children's sign only in its rear window",
+      "It always stops in a lay-by marked with a yellow line",
+      "It shows a children's sign at the front and rear, and its emergency lamps are on"
+    ],
+    "answer": 3,
+    "explanation": "A bus carrying children must display the children's sign at the front and at the rear, and it must have its emergency (hazard) lamps on during a stop. When you see this, children may appear from in front of or behind the bus, so slow right down.",
+    "ref": "RTA § 36(4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-009",
+    "section": "vulnerable_users",
+    "q": "On a rural road without a pavement, a group of children is walking two abreast near the edge of the road with an adult. What does the Act require from the accompanying adult?",
+    "options": [
+      "To walk at the back of the group carrying a red flag",
+      "To stop every car with a hand signal",
+      "Nothing special, because it is daytime",
+      "To ensure the group's safety and wear a safety waistcoat (reflective vest)"
+    ],
+    "answer": 3,
+    "explanation": "A group of children may walk at most two abreast, and on rural roads only in daylight. The person accompanying them must ensure their safety and wear a safety waistcoat. As a driver, slow down and pass the group with a wide gap.",
+    "ref": "RTA § 22(7)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-010",
+    "section": "vulnerable_users",
+    "q": "A group of nursery children holding hands is crossing the exit road of a shopping-centre car park with two adults. There is a gap in the line of children. What should you do?",
+    "options": [
+      "Drive slowly through the gap",
+      "Wait until the whole group has crossed",
+      "Sound the horn so that the adults hurry the children",
+      "Drive through the gap unless an adult signals you to stop"
+    ],
+    "answer": 1,
+    "explanation": "The Act forbids road users to obstruct a group of children accompanied by adults. A child may run back to the group at any moment. Wait until every child has crossed, even if nobody signals to you.",
+    "ref": "RTA § 16(4), § 36(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-011",
+    "section": "vulnerable_users",
+    "q": "Late in the evening you see a man walking unsteadily along the edge of the carriageway. He seems ill or drunk. What should you do?",
+    "options": [
+      "Slow down, pass with a wide gap and be ready to stop",
+      "Flash your headlamps and keep your speed",
+      "Sound the horn and pass close to the edge line",
+      "Keep your speed, because he must stay off the carriageway"
+    ],
+    "answer": 0,
+    "explanation": "Drivers must take special care with people who show signs of illness. If a pedestrian's movement is clearly disturbed, you must drive slowly and stop if needed. He may suddenly step or fall towards your path.",
+    "ref": "RTA § 35(1), § 50(4) 4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-012",
+    "section": "vulnerable_users",
+    "q": "You are standing in a traffic jam in town. Your passenger suddenly wants to get out on the right and walk the rest of the way. What is correct?",
+    "options": [
+      "Getting out is never allowed in a traffic jam",
+      "The passenger may open the door quickly, because the car is not moving",
+      "First check for cyclists or e-scooters passing the queue on the right, and open the door only if it is safe",
+      "The passenger may only get out on the left side"
+    ],
+    "answer": 2,
+    "explanation": "Passengers may get out only when the vehicle is standing, and opening a door must not endanger or obstruct anyone. Cyclists and e-scooter riders may legally pass standing cars on the right, so a door opened without looking can knock one down.",
+    "ref": "RTA § 29(1), § 29(2), § 32(9)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-013",
+    "section": "vulnerable_users",
+    "q": "You drive in town on a one-way street with two lanes. A cyclist is riding at the right edge of the right lane. You want to pass the cyclist without moving into the left lane. What is the rule?",
+    "options": [
+      "In town, 1 metre of space is always enough",
+      "The 1.5-metre rule applies only outside built-up areas",
+      "Keep at least 1.5 metres of space, or drive slower than 30 km/h without endangering the cyclist",
+      "If the cyclist is in a cycle lane, any distance is allowed"
+    ],
+    "answer": 2,
+    "explanation": "The 1.5-metre rule applies when overtaking a cyclist inside your own lanes too, and also in towns. A smaller gap is allowed only below 30 km/h, or when the cyclist uses a cycle track. A cycle lane is only a marked strip of the carriageway, so it is not an exception.",
+    "ref": "RTA § 52(2) 4), § 55(3)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-014",
+    "section": "vulnerable_users",
+    "q": "On a country road, the cyclist in front of you stretches out his left arm to the side. What should you do?",
+    "options": [
+      "Overtake quickly before he turns",
+      "Sound the horn to show that you are behind him",
+      "Overtake on the left, keeping 1.5 metres of space",
+      "Expect him to move left to turn, and do not start overtaking"
+    ],
+    "answer": 3,
+    "explanation": "A straight left arm means a left turn. Cyclists ride at the right edge, except when turning left, so he will soon move towards the centre. You must not start overtaking when the road user in front has signalled a left turn.",
+    "ref": "RTA § 32(1) 4), § 51(3) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-015",
+    "section": "vulnerable_users",
+    "q": "A cyclist is riding slowly in front of you just before an unregulated pedestrian crossing. There is a continuous centre line, but the oncoming lane is clear. May you overtake the cyclist on the crossing?",
+    "options": [
+      "Yes, because a cyclist may be overtaken across a continuous line",
+      "No, overtaking on an unregulated pedestrian crossing is prohibited, even if it is a cyclist",
+      "Yes, if you can keep 1.5 metres of space",
+      "Yes, if no pedestrian is visible at the moment"
+    ],
+    "answer": 1,
+    "explanation": "The Act lets you cross the no-overtaking line to pass a cyclist, but only if the other overtaking bans are respected. One of these bans is overtaking on an unregulated pedestrian crossing. A pedestrian hidden by the cyclist could step out in front of you.",
+    "ref": "RTA § 52(1) 5), § 55(2)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-016",
+    "section": "vulnerable_users",
+    "q": "Which of these cyclists may ride on the pavement under the Act, even when riding on the carriageway is easy?",
+    "options": [
+      "An adult carrying a two-year-old child in a child seat on the bicycle",
+      "A 16-year-old cyclist going to school",
+      "An adult cyclist carrying a heavy shopping bag",
+      "Any cyclist outside rush hour"
+    ],
+    "answer": 0,
+    "explanation": "Some cyclists may always use the pavement. These include a cyclist carrying a child under three in a special seat or trailer, children under 13, and cyclists with a mobility disability. Expect them when you drive across a pavement into or out of a yard.",
+    "ref": "RTA § 32(3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-017",
+    "section": "vulnerable_users",
+    "q": "You are leaving a supermarket car park. The exit road crosses a cycle track before it joins the street. A cyclist is coming along the cycle track, and there are no signs. Who must give way?",
+    "options": [
+      "You must give way to the cyclist",
+      "The cyclist, because a cycle track always gives way to the carriageway",
+      "Whoever comes from the right",
+      "The cyclist, because you are already moving"
+    ],
+    "answer": 0,
+    "explanation": "A driver coming out of a car park must give way to road users on the road, and that includes the cycle track. The rule that cyclists give way where a cycle track meets a carriageway does not apply at car park exits. That exception is the trap here.",
+    "ref": "RTA § 17(3), § 32²(1)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-018",
+    "section": "vulnerable_users",
+    "q": "At night, a teenager is riding an e-scooter that cannot be fitted with lamps. He holds a small torch instead. Where may he ride?",
+    "options": [
+      "Anywhere, because he has a light source",
+      "Only on the carriageway, close to its right edge",
+      "Nowhere, because e-scooters are banned at night",
+      "On a pavement, footpath or cycle track, but not on the carriageway"
+    ],
+    "answer": 3,
+    "explanation": "If a personal light electric vehicle cannot be fitted with the required lamps, the rider must use a light source on footpaths, pavements and cycle tracks. Riding on the carriageway in the dark without a white front lamp and a red rear lamp is prohibited.",
+    "ref": "RTA § 31(4), § 87(3)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-019",
+    "section": "vulnerable_users",
+    "q": "Two teenagers are riding together on one e-scooter that is designed for one person. What does the Act say?",
+    "options": [
+      "It is allowed if both of them wear helmets",
+      "It is allowed, but only on pavements",
+      "This is prohibited, because the vehicle is not designed to carry a passenger",
+      "It is allowed if the rider is over 16"
+    ],
+    "answer": 2,
+    "explanation": "Riders of e-scooters and cycles may not carry a passenger when the vehicle is not designed for one. Two people on one e-scooter brake badly and wobble, so as a driver keep well away from them.",
+    "ref": "RTA § 31(1) 4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-020",
+    "section": "vulnerable_users",
+    "q": "You drive out of a yard and must cross a pavement before you reach the street. Which fast road users may legally be riding on that pavement?",
+    "options": [
+      "Moped riders",
+      "E-scooter riders (personal light electric vehicles)",
+      "Light moped riders of any age",
+      "Motorcyclists"
+    ],
+    "answer": 1,
+    "explanation": "Personal light electric vehicles such as e-scooters may ride on pavements and footpaths at up to 25 km/h. Leaving a yard, you must give way to road users on the road, including the pavement. Stop before the pavement and look both ways.",
+    "ref": "RTA § 32(4), § 15(1) 11), § 17(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-021",
+    "section": "vulnerable_users",
+    "q": "A 14-year-old girl is riding a light moped. What does the Act say?",
+    "options": [
+      "It is not allowed, because the minimum age is 16",
+      "This is allowed if she holds the right to ride a cycle",
+      "It is allowed without any licence or training",
+      "It is allowed only on cycle tracks with an adult"
+    ],
+    "answer": 1,
+    "explanation": "A light moped may be ridden from the age of 14. Riders aged 14 or 15 must hold the right to ride a cycle (a cyclist's licence). Because she is under 16, she must also wear a strapped cycle helmet.",
+    "ref": "RTA § 148(2), § 31(3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-022",
+    "section": "vulnerable_users",
+    "q": "A moped rider reaches a pedestrian crossing and wants to get to the other side of the street. What does the Act say?",
+    "options": [
+      "He may ride across at walking speed",
+      "He may ride across and has priority over cars",
+      "He must not ride across the pedestrian crossing on his moped",
+      "He may ride across only if the crossing has traffic lights"
+    ],
+    "answer": 2,
+    "explanation": "Cyclists, e-scooter riders and light moped riders may ride across a pedestrian crossing at walking speed. A moped rider is not allowed to do this. He must cross like other vehicles, or get off and walk.",
+    "ref": "RTA § 32¹(4)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-023",
+    "section": "vulnerable_users",
+    "q": "You are about to turn right across a cycle track. Which road user may legally come along that cycle track at up to 45 km/h?",
+    "options": [
+      "A light moped",
+      "An e-scooter",
+      "A cyclist pulling a child trailer",
+      "A two-wheeled moped"
+    ],
+    "answer": 3,
+    "explanation": "Two-wheeled mopeds may use cycle lanes and cycle tracks, and their speed limit is 45 km/h. Light mopeds and e-scooters are limited to 25 km/h. Something on a cycle track may be much faster than a bicycle, so look far back before turning.",
+    "ref": "RTA § 32(6), § 15(1) 9), 11)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-024",
+    "section": "vulnerable_users",
+    "q": "Which statement about children cycling on the carriageway is correct?",
+    "options": [
+      "Children aged 10 to 15 may ride alone on the carriageway only with the right to ride a cycle",
+      "Any child may ride on the carriageway if wearing a helmet",
+      "Children under 16 may never ride on the carriageway",
+      "An 8-year-old may ride alone on the carriageway if the road is quiet"
+    ],
+    "answer": 0,
+    "explanation": "A child aged 10 or over may ride alone on the carriageway, and from 10 to 15 must hold the right to ride a cycle. A child of at least 8 may ride there only under the direct supervision of a guardian or another adult. A young child cycling alone on the road is a clear warning sign for drivers.",
+    "ref": "RTA § 148(1)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-025",
+    "section": "vulnerable_users",
+    "q": "At night you approach a junction. A bicycle is crossing in front of you from a side street. What equipment that every bicycle must have helps you see it from the side?",
+    "options": [
+      "A red rear reflector",
+      "A working bell",
+      "Yellow or white reflectors on the wheels",
+      "A white front lamp only"
+    ],
+    "answer": 2,
+    "explanation": "A cycle must have a white front lamp, a red rear lamp and yellow or white reflectors on both sides of at least one wheel. The wheel reflectors are what you see when the bike crosses your path. Front and rear lamps point along the road, not to the side.",
+    "ref": "RTA § 87(1) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-026",
+    "section": "vulnerable_users",
+    "q": "You are behind a cyclist who is pulling a low child trailer. You want to overtake. What is the safest approach?",
+    "options": [
+      "Pass close, because a trailer makes the bicycle very stable",
+      "Sound the horn so that the cyclist moves onto the shoulder",
+      "Keep 1.5 m from the bicycle; the trailer does not matter",
+      "Remember the trailer is lower and wider than the bike, and keep at least 1.5 m from its outer edge"
+    ],
+    "answer": 3,
+    "explanation": "A bicycle may tow a cycle trailer of up to 50 kg, and child trailers are common. They are low and often wider than the bicycle, so they are easy to underestimate. The 1.5-metre overtaking gap must be kept to every part of the cycle and its trailer.",
+    "ref": "RTA § 52(2) 4), § 87(4); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-027",
+    "section": "vulnerable_users",
+    "q": "In the dark you see a single light near the right edge of a country road. As you get closer, you see that it is a horse rider. Which lighting rule applies to the rider?",
+    "options": [
+      "Lights on the rider's left side: white or yellow to the front and red to the rear, or amber both ways",
+      "A red light on the right side only",
+      "No lights, if the horse has reflectors on its legs",
+      "A flashing blue light on the rider's helmet"
+    ],
+    "answer": 0,
+    "explanation": "At night or in poor visibility a rider on the carriageway must show lights on the side away from the road edge (the left side): white or selective-yellow to the front and red to the rear, or amber in both directions. One device may show these lights. Horses can be frightened by fast cars, so slow down early.",
+    "ref": "RTA § 71(4)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-028",
+    "section": "vulnerable_users",
+    "q": "You come up behind a horse-drawn cart that is more than one metre wide. What marking must it have at the rear?",
+    "options": [
+      "A white registration plate",
+      "A slow-moving vehicle sign and two red reflectors near the outer edges",
+      "A yellow flashing lamp",
+      "A warning triangle on the left side"
+    ],
+    "answer": 1,
+    "explanation": "An animal-drawn vehicle wider than one metre must have a slow-moving vehicle sign at the rear and two red reflectors near its outer edges. At night it also needs a white light to the front and a red light to the rear. Expect it to be very slow, and overtake only when it is fully safe.",
+    "ref": "RTA § 86(2), § 86(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-029",
+    "section": "vulnerable_users",
+    "q": "A farmer is leading a herd of cows across a country road in daylight. What should you do?",
+    "options": [
+      "Sound the horn so that the cows move faster",
+      "Slow down, stop if needed and wait until all the animals have crossed",
+      "Drive slowly through the herd",
+      "Keep your speed, because the farmer must stop the cows for you"
+    ],
+    "answer": 1,
+    "explanation": "Cattle may be driven across a road only in daylight, with enough people to keep the animals together. Animals are unpredictable and may panic at noise. Stop at a distance and wait patiently.",
+    "ref": "RTA § 71(5); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-030",
+    "section": "vulnerable_users",
+    "q": "An elderly man is slowly crossing a wide street about 30 metres from a pedestrian crossing. He is not on the crossing. What should you do?",
+    "options": [
+      "Keep your speed, because he is breaking the rules",
+      "Sound the horn and drive around him quickly",
+      "Slow down and let him finish crossing without endangering him",
+      "Flash your headlamps to tell him to go back"
+    ],
+    "answer": 2,
+    "explanation": "Within 100 m of a crossing, he should have used it, but his mistake does not allow you to endanger him. Drivers must be mindful of less protected road users and pay special attention to elderly people. Let him reach the other side safely.",
+    "ref": "RTA § 33(1), § 35(1), § 24(2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-031",
+    "section": "vulnerable_users",
+    "q": "A driver with a mobility disability shows the special parking card. In a built-up area where a no-parking sign applies, under which condition may the car be parked on the pavement?",
+    "options": [
+      "Half on the pavement, leaving at least 0.7 m free",
+      "Anywhere on the pavement for up to 15 minutes",
+      "Only if the hazard warning lamps are switched on",
+      "The car must be completely on the pavement, leaving at least 1.5 m free for pedestrians"
+    ],
+    "answer": 3,
+    "explanation": "With the parking card for people with a mobility disability, the car may stand or park where signs prohibit it, but only completely on the pavement and leaving a strip of at least 1.5 m for pedestrians. This permission does not apply where a road marking prohibits stopping.",
+    "ref": "RTA § 68(3) 1)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-032",
+    "section": "vulnerable_users",
+    "q": "You see this sign at the entrance to a street. You want to drive through the area as a shortcut to the next street. Is that allowed?",
+    "options": [
+      "No, a motor vehicle may enter this area only to stand or park there",
+      "Yes, if you drive no faster than 20 km/h",
+      "Yes, outside school hours",
+      "Yes, if no children are playing on the road"
+    ],
+    "answer": 0,
+    "explanation": "The sign marks the start of a calm traffic area (residential zone). Motor vehicles may enter it only to stand or park, not to drive through. Pedestrians and playing children may use the whole road there.",
+    "ref": "RTA § 64(4)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": "residential_zone"
+  },
+  {
+    "id": "vulnerable_users-033",
+    "section": "vulnerable_users",
+    "q": "You are driving slowly in an area that starts with this sign. Two pedestrians are walking in the middle of the road just ahead of you. How fast may you drive close to them?",
+    "options": [
+      "Up to 20 km/h",
+      "Up to 30 km/h",
+      "At the pedestrians' walking speed",
+      "Up to 10 km/h"
+    ],
+    "answer": 2,
+    "explanation": "This is the calm traffic area sign. The general limit there is 20 km/h, but close to a pedestrian you may only move at the pedestrian's speed. You must not endanger or obstruct them, and must stop if necessary.",
+    "ref": "RTA § 15(1) 6), § 64(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": "residential_zone"
+  },
+  {
+    "id": "vulnerable_users-034",
+    "section": "vulnerable_users",
+    "q": "You drive along a street with cars parked at the kerb. Ahead, a delivery van is parked, and a pedestrian could step out from behind it. What should you do?",
+    "options": [
+      "Reduce speed and keep extra space from the van",
+      "Keep your speed, because pedestrians must not step out from behind vehicles",
+      "Sound the horn continuously while passing",
+      "Speed up so that you pass the van quickly"
+    ],
+    "answer": 0,
+    "explanation": "Pedestrians are forbidden to step out from behind a standing vehicle without checking, but you cannot rely on that. The driver must avoid endangering less protected road users. Lower speed and more space give you time to stop.",
+    "ref": "RTA § 26(2), § 33(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-035",
+    "section": "vulnerable_users",
+    "q": "At a pedestrian crossing with traffic lights, your light turns red. There is no stop line and no stop line sign. Where must you stop?",
+    "options": [
+      "Next to the traffic light post, even if it is beyond the crossing",
+      "Anywhere, as long as pedestrians can still walk around your car",
+      "At the far edge of the crossing",
+      "Before the pedestrian crossing"
+    ],
+    "answer": 3,
+    "explanation": "When you must stop at a regulated pedestrian crossing, you stop before the stop line or the stop line sign. If there is none, you stop before the crossing itself. Stopping on the crossing blocks and endangers pedestrians.",
+    "ref": "RTA § 35(10)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-036",
+    "section": "vulnerable_users",
+    "q": "Three children sit in the back seat of your car. The two outer seats have child seats, so a child seat cannot be fitted in the middle. The child in the middle is four years old. What is the minimum requirement for that child?",
+    "options": [
+      "The child may sit without a belt on short trips",
+      "The child must at least wear the lap part of the adult seat belt",
+      "The child must sit on an adult's lap",
+      "The child must move to the front seat without a child seat"
+    ],
+    "answer": 1,
+    "explanation": "If a safety device cannot be installed in the middle rear seat because of the devices for two other children, a child of at least three must be restrained in the middle seat with at least the adult lap belt. Carrying a child on a lap in a car is not allowed.",
+    "ref": "RTA § 36(8), § 36(7)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-037",
+    "section": "vulnerable_users",
+    "q": "In the early evening a man pushes a large handcart along the carriageway because the narrow pavement is full of people. Which statement is correct?",
+    "options": [
+      "He must never use the carriageway with a handcart",
+      "He must walk on the left, facing traffic, with a red flag",
+      "He becomes a driver and needs a licence",
+      "He may do this if it is not dangerous; a cart wider than 1 m needs a white front and a red rear lamp in the dark"
+    ],
+    "answer": 3,
+    "explanation": "A pedestrian with a handcart or bulky object may use the carriageway if the pavement would be inconvenient for others and it is not dangerous. In the dark, a cart wider than one metre needs a white lamp at the front and a red lamp at the rear on its left side. Slow down and pass him with plenty of space.",
+    "ref": "RTA § 27(1), § 27(2)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-038",
+    "section": "vulnerable_users",
+    "q": "In town, an organised group of adult walkers (not children) is walking at the right edge of the carriageway. What is the largest number of people walking side by side that the Act allows?",
+    "options": [
+      "Four",
+      "Two",
+      "Six",
+      "Any number, if the leader carries a flag"
+    ],
+    "answer": 0,
+    "explanation": "An organised group of adults may walk near the right edge of the carriageway, at most four abreast. On a cycle and pedestrian track it is two abreast, and a group of children is always limited to two. The group leader must keep it safe with flags, reflectors or lamps.",
+    "ref": "RTA § 22(6)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-039",
+    "section": "vulnerable_users",
+    "q": "An elderly woman is waiting at a bus stop on the other side of the road. Her bus is coming from behind you. What should you be prepared for?",
+    "options": [
+      "She will wait, because elderly people always use crossings",
+      "She may hurry across the road to catch her bus without looking carefully",
+      "The bus will stop to let you pass first",
+      "Nothing, because she is on the other side of the road"
+    ],
+    "answer": 1,
+    "explanation": "Drivers must pay special attention to elderly people. People who are afraid of missing a bus often cross suddenly. Slow down and be ready to stop.",
+    "ref": "RTA § 35(1); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vulnerable_users-040",
+    "section": "vulnerable_users",
+    "q": "A 15-year-old boy is riding an e-scooter on a cycle track without a helmet. What does the Act say?",
+    "options": [
+      "A helmet is required only on the carriageway",
+      "A helmet is required only for riders under 12",
+      "He must wear a strapped cycle helmet, because he is under 16",
+      "Helmets are only recommended for e-scooter riders"
+    ],
+    "answer": 2,
+    "explanation": "Riders of cycles, personal light electric vehicles and light mopeds who are under 16 must wear a strapped cycle helmet when riding on a road. A cycle track is part of the road, not only the carriageway. Young riders without helmets are very vulnerable, so give them extra space.",
+    "ref": "RTA § 31(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  }
+]

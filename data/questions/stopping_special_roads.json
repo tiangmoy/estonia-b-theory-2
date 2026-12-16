@@ -1,0 +1,597 @@
+[
+  {
+    "id": "stopping_special_roads-001",
+    "section": "stopping_special_roads",
+    "q": "In a town you drive on a one-way street. There are free spaces along the left kerb. May you park there?",
+    "options": [
+      "No, you may only park on the right side",
+      "Only for standing, not for parking",
+      "Yes, if you leave at least 0.7 m for pedestrians",
+      "Only with a special permit"
+    ],
+    "answer": 2,
+    "explanation": "In a built-up area you may stand or park at the left edge of a one-way road in the same way as at the right edge. If there is no pavement, you must leave at least a 0.7 m strip for pedestrians.",
+    "ref": "RTA § 20(2)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-002",
+    "section": "stopping_special_roads",
+    "q": "In a town, a two-way street has one lane in each direction separated by a broken line. There is no tram track. May you park at the left kerb (on the side of oncoming traffic)?",
+    "options": [
+      "Yes, this is allowed on such a street",
+      "No, never on the left side of a two-way street",
+      "Only if the street is wider than 9 metres",
+      "Only at night"
+    ],
+    "answer": 0,
+    "explanation": "In a built-up area you may park at the left edge of a two-way road that has no tram track in the middle and one lane in each direction separated by a broken line. This is also allowed if there is no broken line and the carriageway is less than 9 m wide. Take care when you cross the oncoming lane to get there and to leave.",
+    "ref": "RTA § 20(2)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-003",
+    "section": "stopping_special_roads",
+    "q": "You park on the carriageway next to the kerb in a town. Nothing is in the way. How close to the edge of the carriageway must your car be?",
+    "options": [
+      "No further than 0.7 metres from the edge",
+      "No further than 1 metre from the edge",
+      "At any distance, as long as the car is straight",
+      "No further than 0.2 metres from the edge"
+    ],
+    "answer": 3,
+    "explanation": "On a carriageway in a built-up area the car must be parallel to the edge and, if nothing is in the way, no further than 0.2 m from it. Parking far from the kerb narrows the road and pushes cyclists towards traffic. The 0.7 m figure is the free strip for pedestrians.",
+    "ref": "RTA § 20(3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-004",
+    "section": "stopping_special_roads",
+    "q": "You drive a category B camper van that is 7 metres long. In a town there is a lay-by where cars park at an angle, and a sign allows parking partly on the pavement. Where may you park?",
+    "options": [
+      "In both places",
+      "Neither; these options are only for vehicles under 6 metres",
+      "Only at the angled lay-by",
+      "Only partly on the pavement"
+    ],
+    "answer": 1,
+    "explanation": "Parking at an angle, in a car park next to the pavement, or on the pavement is allowed only for mopeds, motorcycles, category B vehicles under 6 metres without a trailer, and D1 vehicles without a trailer. Other motor vehicles may not park in these places in any way. A long vehicle would stick out into traffic or block the pavement.",
+    "ref": "RTA § 20(4), (5)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-005",
+    "section": "stopping_special_roads",
+    "q": "You want to stop for a few minutes on a quiet street. The only free space is in front of a garage door. What is correct?",
+    "options": [
+      "It is allowed if you stay in the car",
+      "Do not stop there, because you would block the garage",
+      "It is allowed for up to 5 minutes",
+      "It is allowed if you switch on hazard lights"
+    ],
+    "answer": 1,
+    "explanation": "You must not stand or park so that you block vehicles going into or out of yards, garages or areas next to the road. Even a short stop can stop someone from leaving, for example in an emergency.",
+    "ref": "RTA § 20(1)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-006",
+    "section": "stopping_special_roads",
+    "q": "A wide street has a dividing strip between the two directions. You want to stop at the left edge, next to the dividing strip, to let a passenger out. Is this allowed?",
+    "options": [
+      "Yes, always for a short stop",
+      "Yes, if you use hazard lights",
+      "Only at night",
+      "Only where a traffic control device allows it"
+    ],
+    "answer": 3,
+    "explanation": "You may not stand or park at the edge of a carriageway next to the dividing strip, except where and how a traffic control device shows. A passenger getting out there would step into the middle of the road, between traffic.",
+    "ref": "RTA § 21(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-007",
+    "section": "stopping_special_roads",
+    "q": "In a town you want to stand next to a tram track to let a passenger out. How far must your car be from the tram track?",
+    "options": [
+      "At least 1 metre",
+      "At least 0.5 metres",
+      "At least 3 metres",
+      "At least 5 metres"
+    ],
+    "answer": 0,
+    "explanation": "Standing on a tramway track or closer than one metre to it is prohibited. A tram cannot steer around your car. If you stop too close, the tram may hit you or your passenger.",
+    "ref": "RTA § 21(2) 3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-008",
+    "section": "stopping_special_roads",
+    "q": "In a town you stand at the left kerb of a two-way street, where this is allowed. A pedestrian crossing is just behind you, as seen in your direction of travel. What is the rule?",
+    "options": [
+      "On the left side, the distance after the crossing does not matter",
+      "You only need 1 metre after the crossing",
+      "You must also be at least 5 metres after the crossing on this side",
+      "You must be at least 15 metres away"
+    ],
+    "answer": 2,
+    "explanation": "Standing is prohibited closer than 5 m before a pedestrian crossing. On the left side of a two-way road, it is also prohibited closer than 5 m after the crossing. For oncoming drivers your car is in front of the crossing, so it would hide pedestrians from them.",
+    "ref": "RTA § 21(2) 6)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-009",
+    "section": "stopping_special_roads",
+    "q": "Traffic is moving slowly through an intersection. Your passenger asks to get out right there, in the middle of the intersection. What is correct?",
+    "options": [
+      "Yes, because traffic is slow",
+      "Yes, if the passenger gets out quickly",
+      "Yes, if you switch on hazard lights",
+      "No, standing at an intersection is prohibited"
+    ],
+    "answer": 3,
+    "explanation": "Standing at an intersection is not allowed, except in places where parking is allowed. Cars and cyclists turn in many directions there, and a passenger who gets out could be hit. Drive on and stop at a safe, legal place.",
+    "ref": "RTA § 21(2) 15)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-010",
+    "section": "stopping_special_roads",
+    "q": "You need to deliver a parcel. A deceleration lane before a turn would be a handy place to stop and unload. Is this allowed?",
+    "options": [
+      "Yes, if it takes less than five minutes",
+      "Yes, with hazard lights on",
+      "No, stopping to unload on a deceleration lane is prohibited",
+      "Yes, if you stay close to the edge"
+    ],
+    "answer": 2,
+    "explanation": "Standing for loading or unloading goods on deceleration and acceleration lanes is prohibited, and so is parking there. Drivers on these lanes are changing speed and do not expect a stopped car. It could lead to a rear-end crash.",
+    "ref": "RTA § 21(2) 16); § 21(4) 6)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-011",
+    "section": "stopping_special_roads",
+    "q": "Before an intersection the road has two lanes in your direction. The left lane is for left turns only. The right lane is the only other lane. May you park at the right kerb there?",
+    "options": [
+      "Yes, if there is no sign",
+      "No, parking is prohibited where only one lane is next to a left-turn-only lane",
+      "Yes, if you leave 0.7 m for pedestrians",
+      "Only in the evening"
+    ],
+    "answer": 1,
+    "explanation": "Parking is prohibited where there is only one lane next to a lane for left turns or U-turns only. A parked car would block the only lane for going straight or turning right, so drivers would swerve into the turning lane. Loading and unloading there is prohibited too.",
+    "ref": "RTA § 21(4) 7); § 21(2) 16)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-012",
+    "section": "stopping_special_roads",
+    "q": "You see this sign at a car park. Bays are marked with white lines. Where may you leave your car?",
+    "options": [
+      "Inside one marked bay",
+      "Across two bays, if the car park is half empty",
+      "In the driving lane between the rows",
+      "Anywhere, as long as you lock the car"
+    ],
+    "answer": 0,
+    "explanation": "This sign shows a parking place. Where parking places are marked, you must park inside them, because parking outside the marked places is prohibited. A car in the driving lane or across bays blocks others and can hide pedestrians.",
+    "ref": "RTA § 21(4) 4), 8)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": "parking_info"
+  },
+  {
+    "id": "stopping_special_roads-013",
+    "section": "stopping_special_roads",
+    "q": "In a full car park you want to leave your car behind a row of parked cars for 20 minutes while you shop. Is this allowed?",
+    "options": [
+      "No, you must not block other cars from leaving or reaching a parking place",
+      "Yes, if you leave your phone number",
+      "Yes, if you switch on hazard lights",
+      "Yes, for up to 30 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Parking is prohibited where the car would obstruct another vehicle going into or out of a parking place. A note with a phone number does not change this. Someone may need to leave urgently.",
+    "ref": "RTA § 21(4) 8)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-014",
+    "section": "stopping_special_roads",
+    "q": "At night you park your 4.5 m car (no trailer) on an unlit street in a small town. Which lights should be on?",
+    "options": [
+      "Dipped-beam headlamps",
+      "Main-beam headlamps",
+      "Position lamps, or parking lamps; no headlamps",
+      "Front fog lamps only"
+    ],
+    "answer": 2,
+    "explanation": "At night or in poor visibility on an unlit road, a parked car must show position lamps and the rear number plate lamp. In a built-up area a car up to 6 m long and 2 m wide without a trailer may use parking lamps instead. Headlamps must not be on when parked in a built-up area, because they dazzle drivers.",
+    "ref": "RTA § 40(4)–(6)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-015",
+    "section": "stopping_special_roads",
+    "q": "You stop at the kerb in a busy street to let a passenger out. Which door should the passenger use?",
+    "options": [
+      "The door on the traffic side, because it is closer to the driver",
+      "Any door, because the car has stopped",
+      "The boot, through the back of the car",
+      "The door on the pavement side"
+    ],
+    "answer": 3,
+    "explanation": "Getting in or out on the carriageway side is allowed only when it is safe and does not endanger others. The pavement side keeps the passenger away from passing cars and cyclists. A door opened on the traffic side may also hit a cyclist.",
+    "ref": "RTA § 29(2), (3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-016",
+    "section": "stopping_special_roads",
+    "q": "The barrier of a level crossing is up and the lights are dark. You have started to cross. What is correct?",
+    "options": [
+      "Stop on the rails to look both ways",
+      "Cross without stopping or delay",
+      "Drive slowly over the rails, stopping halfway",
+      "Stop on the crossing if your phone rings"
+    ],
+    "answer": 1,
+    "explanation": "Before the crossing you must check that no train is coming. Once you are on it, you must not linger: crossing by lingering is prohibited. Every second on the rails is a second of danger. Never stop on the crossing, because standing there is prohibited.",
+    "ref": "RTA § 19(2) 4); § 21(2) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-017",
+    "section": "stopping_special_roads",
+    "q": "You are in a hurry and see that a short dirt path across the railway track would save 2 km. There is no level crossing there. May you use it?",
+    "options": [
+      "Yes, if you check that no train is coming",
+      "Yes, if the rails are level with the ground",
+      "No, crossing the railway outside a level crossing is prohibited",
+      "Yes, but only in daylight"
+    ],
+    "answer": 2,
+    "explanation": "The driver must not cross the railway outside a level crossing. There are no warning devices, the ground can be uneven, and your car can get stuck on the rails. Trains are fast, quiet and cannot stop quickly.",
+    "ref": "RTA § 60 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-018",
+    "section": "stopping_special_roads",
+    "q": "You are approaching a level crossing on a country road. How should you choose your speed?",
+    "options": [
+      "So that you can stop smoothly before the barrier or 5 m from the rail",
+      "Keep the general limit of 90 km/h",
+      "Speed up to cross quickly",
+      "Only slow down if you see a train"
+    ],
+    "answer": 0,
+    "explanation": "You must take extra care near a level crossing and drive at a speed at which you can stop smoothly where needed. That is in front of the barrier or, if there is none, at least 5 m from the first rail, or at a stop sign. Lights may switch on at the last moment.",
+    "ref": "RTA § 59(1), (2)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-019",
+    "section": "stopping_special_roads",
+    "q": "At night you wait in front of a closed level crossing with your main-beam headlamps on. A train is coming towards the crossing. What must you do?",
+    "options": [
+      "Keep main beam so the train driver sees you",
+      "Flash your main beam to warn the train",
+      "Switch off all lights",
+      "Switch to dipped-beam headlamps so you do not dazzle the train driver"
+    ],
+    "answer": 3,
+    "explanation": "When waiting to cross a level crossing, you must not dazzle the drivers of railway vehicles. Main beam is also not allowed where it may dazzle others, including drivers on a railway beside the road. Dipped beam is enough to be seen.",
+    "ref": "RTA § 41(3) 4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-020",
+    "section": "stopping_special_roads",
+    "q": "The barrier at a level crossing is up and the lights are not flashing. Then you see a train coming fast towards the crossing. What must you do?",
+    "options": [
+      "Cross, because the lights allow it",
+      "Stop and give way to the train",
+      "Sound the horn and cross quickly",
+      "Cross, because the barrier is up"
+    ],
+    "answer": 1,
+    "explanation": "When a road user hears or sees an approaching railway vehicle, they must give way to it. Lights and barriers can fail. What you see and hear is more important than the position of the barrier.",
+    "ref": "RTA § 19(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-021",
+    "section": "stopping_special_roads",
+    "q": "You are 30 metres from a level crossing. The barrier starts to come down. You think you could still get across. What must you do?",
+    "options": [
+      "Speed up and cross before it closes",
+      "Stop in front of the barrier",
+      "Cross if no train is visible",
+      "Drive around the barrier"
+    ],
+    "answer": 1,
+    "explanation": "You must not cross while the barrier is being lowered, is down, or is being raised, whatever the lights show. A car caught between barriers or on the rails cannot escape a train. Stop in front of the barrier.",
+    "ref": "RTA § 19(2) 2); § 59(2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-022",
+    "section": "stopping_special_roads",
+    "q": "A level crossing has no barrier, only this sign. Where does the level crossing begin, legally?",
+    "options": [
+      "At the first rail",
+      "At the warning sign about 150 m before",
+      "5 metres before the first rail",
+      "At this sign"
+    ],
+    "answer": 3,
+    "explanation": "A barrier marks the border of a level crossing. Without a barrier, the border is where this railway sign stands (the cross-shaped sign for a single or multi-track railway). If you have to stop, stop at least 5 m from the first rail.",
+    "ref": "RTA § 2 65); § 59(2)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": "level_crossing_cross"
+  },
+  {
+    "id": "stopping_special_roads-023",
+    "section": "stopping_special_roads",
+    "q": "You drive a car with a caravan on a motorway with three lanes in your direction. Together they are 9 metres long. Which lanes may you use?",
+    "options": [
+      "Only the two right-hand lanes",
+      "Any of the three lanes",
+      "Only the leftmost lane",
+      "Only the right lane, even when overtaking"
+    ],
+    "answer": 0,
+    "explanation": "On a motorway with three or more lanes, a vehicle combination longer than 7 metres (and any category C vehicle) may only drive in the two right-hand lanes. This keeps slower, longer vehicles away from the fast left lane.",
+    "ref": "RTA § 66 3)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-024",
+    "section": "stopping_special_roads",
+    "q": "You feel very tired while driving on a motorway. What is correct?",
+    "options": [
+      "Stop on the shoulder and sleep for 20 minutes",
+      "Stop on the hard shoulder with hazard lights on",
+      "Drive to the next rest area or exit and rest there",
+      "Slow down to 40 km/h in the right lane"
+    ],
+    "answer": 2,
+    "explanation": "On a motorway, stopping or parking outside designated areas is prohibited. A car on the shoulder can be hit by fast traffic. Very slow driving is also dangerous. Leave at the next rest area or exit and rest properly.",
+    "ref": "RTA § 66 2); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-025",
+    "section": "stopping_special_roads",
+    "q": "On a rural road where the speed limit is 110 km/h (not a motorway), your car breaks down. What must you do?",
+    "options": [
+      "Put the warning triangle 25 m behind the car",
+      "Put the warning triangle 50 m behind and stay in the car",
+      "Leave the car where it is with hazard lights only",
+      "Switch on hazard lights and move the car off the carriageway; if impossible, put the triangle at least 100 m behind it"
+    ],
+    "answer": 3,
+    "explanation": "On a motorway and on any road where the limit is over 90 km/h, a broken-down car must have emergency lamps on and be moved off the carriageway. If that is impossible, the warning triangle goes at least 100 m behind it. Traffic is fast there, so drivers need more warning.",
+    "ref": "RTA § 61(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-026",
+    "section": "stopping_special_roads",
+    "q": "On a motorway there is a gap in the dividing strip for service vehicles. You have missed your exit. May you use the gap to turn back?",
+    "options": [
+      "Yes, if no car is coming",
+      "Yes, but only at night",
+      "No, crossing the dividing strip or using a gap in it is prohibited",
+      "Yes, if you use hazard lights"
+    ],
+    "answer": 2,
+    "explanation": "On a motorway it is prohibited to make a U-turn or drive over the dividing strip, including where there is a gap. Oncoming traffic is very fast. Drive to the next exit and turn back there.",
+    "ref": "RTA § 66 4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-027",
+    "section": "stopping_special_roads",
+    "q": "You drive in this area. A person is walking slowly in the middle of the narrow road ahead, in your direction. What is correct?",
+    "options": [
+      "Sound the horn so they move aside",
+      "Follow at their walking speed until you can pass without danger",
+      "Pass close to them at 20 km/h",
+      "Wait until they leave the area"
+    ],
+    "answer": 1,
+    "explanation": "This sign marks a calm traffic area. Pedestrians may use the whole road there, and you must not endanger or obstruct them. Close to a pedestrian you may only drive at their speed. Pass only when there is enough space.",
+    "ref": "RTA § 15(1) 6); § 64(1), (3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": "residential_zone"
+  },
+  {
+    "id": "stopping_special_roads-028",
+    "section": "stopping_special_roads",
+    "q": "In a calm traffic area there are no marked parking spaces. Where may you park your car?",
+    "options": [
+      "On the road, where it does not obstruct pedestrians or block other vehicles",
+      "Anywhere you like, because the area is calm",
+      "Only on the grass next to the road",
+      "Nowhere; parking is not allowed there"
+    ],
+    "answer": 0,
+    "explanation": "In a calm traffic area, parking is allowed in marked parking spaces. If there are none, you may park on the road where you do not obstruct pedestrians and do not make it impossible for other vehicles to pass. Only category A, B and D1 vehicles may park there.",
+    "ref": "RTA § 64(5)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-029",
+    "section": "stopping_special_roads",
+    "q": "You drive into a long tunnel on a road outside a built-up area. Under normal conditions, what is the minimum distance to the car in front?",
+    "options": [
+      "At least 2 seconds",
+      "At least 3 seconds",
+      "At least 5 metres",
+      "At least 1 second"
+    ],
+    "answer": 0,
+    "explanation": "In a tunnel, passenger cars must keep at least 2 seconds of distance under normal conditions. Trucks of category C and CE should keep twice as much. The 5 m rule applies only when traffic has stopped in the tunnel.",
+    "ref": "RTA § 67(2), (3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-030",
+    "section": "stopping_special_roads",
+    "q": "You have just entered a tunnel and realise it is the wrong road. What must you do?",
+    "options": [
+      "Reverse out of the tunnel carefully",
+      "Make a U-turn in the tunnel when it is empty",
+      "Drive through the tunnel and turn around after it",
+      "Stop and wait for help"
+    ],
+    "answer": 2,
+    "explanation": "Reversing, U-turns and stopping outside designated areas are prohibited in a tunnel. Space is narrow, and a crash in a tunnel can cause a fire and smoke. Drive through and find a safe place after the tunnel.",
+    "ref": "RTA § 67(5)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-031",
+    "section": "stopping_special_roads",
+    "q": "In a tunnel your car starts to lose power and a warning light comes on. What should you do?",
+    "options": [
+      "Stop at once in your lane",
+      "Reverse out of the tunnel",
+      "Stop on the side of the road wherever you are",
+      "Stop in a designated emergency area if you can reach it"
+    ],
+    "answer": 3,
+    "explanation": "In a tunnel you may stop only in danger or for an emergency stopping. If possible, you must use a specially designated area, such as an emergency bay. A car stopped in the lane can be hit by drivers who cannot avoid it.",
+    "ref": "RTA § 67(4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-032",
+    "section": "stopping_special_roads",
+    "q": "You want to drive on an ice road across a frozen lake. When is driving on it allowed?",
+    "options": [
+      "At any time if the ice is thick",
+      "Only in daylight, when visibility is at least 300 metres",
+      "Only at night, when the ice is harder",
+      "In any weather, if you drive slowly"
+    ],
+    "answer": 1,
+    "explanation": "Driving on an ice road is allowed only in daylight when visibility is no less than 300 m. In the dark or in fog you cannot see cracks, holes or other vehicles in time. You must also follow the rules shown at the start of the ice road.",
+    "ref": "RTA § 65(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-033",
+    "section": "stopping_special_roads",
+    "q": "You drive on an ice road behind another car. What is the rule about distance and overtaking?",
+    "options": [
+      "Keep at least 50 metres; overtake only on the left",
+      "Keep at least 3 seconds; overtaking is allowed",
+      "Keep at least 250 metres; overtaking is prohibited",
+      "Keep at least 100 metres; overtake slowly"
+    ],
+    "answer": 2,
+    "explanation": "On an ice road the distance between vehicles must be at least 250 m. Overtaking, passing oncoming vehicles, and two-way traffic on the same carriageway are prohibited. Several heavy cars close together can make the ice break.",
+    "ref": "RTA § 65(7)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-034",
+    "section": "stopping_special_roads",
+    "q": "You drive on an ice road with passengers. You hear and see signs that the ice may crack. What does the Act allow?",
+    "options": [
+      "Passengers leave the car if you ask; you may drive on alone with your door open",
+      "Everyone must stay in the car with seat belts on",
+      "Stop and wait in the car for help",
+      "Speed up to cross the weak ice quickly"
+    ],
+    "answer": 0,
+    "explanation": "If there is a danger that the ice may crack, passengers must leave the car when the driver tells them to. The driver may continue alone, with the driver's door open so they can get out quickly. Seat belts are not worn on ice roads for the same reason.",
+    "ref": "RTA § 65(13); § 33(6) 1)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "stopping_special_roads-035",
+    "section": "stopping_special_roads",
+    "q": "You drive on a signposted ice road. You see a nice spot on the shore and want to drive there off the ice road. Is this allowed?",
+    "options": [
+      "Yes, if the ice looks thick",
+      "Yes, in daylight only",
+      "Yes, if you drive slowly",
+      "No, you must not turn off the ice road"
+    ],
+    "answer": 3,
+    "explanation": "You may enter an ice road only at a specially marked place, and turning off it is prohibited. Only the marked route is checked and maintained. Ice next to the route may be thin.",
+    "ref": "RTA § 65(3), (11)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  }
+]

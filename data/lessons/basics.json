@@ -1,0 +1,110 @@
+{
+ "key": "basics",
+ "title": "Basics: words, duties, controllers and documents",
+ "emoji": "📘",
+ "intro": "Many exam questions turn on one word from the law: is it standing or parking, overtaking or rounding, poor or limited visibility? This section explains those words, the general duties of every road user, how to read a traffic controller, and which documents you must carry.",
+ "topics": [
+  {
+   "heading": "Moving past other vehicles: three words",
+   "points": [
+    "Overtaking: you leave your lane to move past vehicles that are driving.",
+    "Passing: you move past driving vehicles without leaving your lane. Meeting an oncoming car is also passing.",
+    "Rounding: you leave your lane to go around a standing vehicle or another obstacle."
+   ],
+   "tip": "Ask two questions: is the other vehicle moving, and do I leave my lane? Moving + leave = overtaking. Moving + stay = passing. Standing + leave = rounding."
+  },
+  {
+   "heading": "Halting: which kind is it?",
+   "points": [
+    "Standing: a short, intentional halt to let passengers in or out or to load or unload goods.",
+    "Parking: any intentional halt longer than that, even if the driver stays in the car with the engine running.",
+    "Waiting in a queue or at a red light is neither: stopping with the traffic flow is not standing.",
+    "Emergency stopping: you halt because going on is dangerous or technically impossible."
+   ],
+   "tip": "The clock does not decide. The reason decides: passengers or goods = standing; waiting = parking."
+  },
+  {
+   "heading": "Seeing the road",
+   "points": [
+    "Poor visibility comes from the weather or the air: fog, rain, snow, smoke, dust, twilight, splashes, sun glare. Objects merge with the background at more than 300 m.",
+    "Limited visibility comes from the road: bends, hill crests, roadside buildings, plants.",
+    "Night-time: from nightfall to dawn, when you cannot see more than 300 m because there is no daylight.",
+    "In all of these, choose a speed that lets you stop within the distance you can see."
+   ]
+  },
+  {
+   "heading": "Who is who",
+   "points": [
+    "A person pushing a bicycle or riding a kick scooter or skateboard counts as a pedestrian.",
+    "E-scooters, cycles and light mopeds are NOT motor vehicles under the Act.",
+    "Anyone in the driver's seat of a moving car is driving, and so is anyone who steers or changes speed from another seat.",
+    "During a driving test, the examinee is the driver."
+   ]
+  },
+  {
+   "heading": "Duties of every road user",
+   "points": [
+    "Be polite and careful. Do not endanger or obstruct others.",
+    "If you cause a danger (for example, lost cargo), remove it or reduce it, and inform the police if needed.",
+    "Giving way means you must not make others suddenly brake or swerve. Show clearly that you will wait by slowing down or stopping.",
+    "Priority does not let you crash on purpose: if someone else makes a mistake, try to avoid the collision.",
+    "Do not cut into funeral processions, groups of children with adults, or escorted motorcades."
+   ],
+   "tip": "Flashing your lights or sounding the horn never gives you priority."
+  },
+  {
+   "heading": "Vehicles with special lights",
+   "points": [
+    "Flashing blue light: give way, and stop if needed. This also applies to the cars it escorts.",
+    "Flashing yellow light on a vehicle working on the road: give way to it too.",
+    "A green light does not cancel this duty."
+   ]
+  },
+  {
+   "heading": "Traffic controllers",
+   "points": [
+    "They wear high-visibility clothing or a uniform. Police, rescuers, railway workers at level crossings, people at road works and others may control traffic.",
+    "Arm raised straight up: everyone stops. Only those already inside the intersection or on a crossing continue.",
+    "Arms out to the side, or lowered after that gesture: drivers in front of and behind the controller stop.",
+    "Controller's side towards you: you may go right, straight, left or back.",
+    "Controllers may use a baton, a red disk, a disk with words such as 'Roadwork', other gestures and spoken instructions.",
+    "Follow the controller even against a traffic light, unless it would put someone in danger. Still let pedestrians finish crossing."
+   ],
+   "tip": "Chest or back towards you = stop. Side towards you = go."
+  },
+  {
+   "heading": "Before you drive and on the way",
+   "points": [
+    "Check your health, the car, and clean windows, mirrors, lamps and number plates (snow too).",
+    "Every passenger must wear a seat belt. Do not drive with one who refuses.",
+    "No phone in your hand and no typing on the navigation device while moving.",
+    "Check before opening a door into traffic.",
+    "The horn is for danger only; outside built-up areas you may also use it to get someone's attention."
+   ]
+  },
+  {
+   "heading": "Documents",
+   "points": [
+    "Carry a driving licence, the vehicle's registration certificate (a copy is OK for an Estonian vehicle) and the trailer's certificate.",
+    "With an ID document, you need not carry an ESTONIAN driving licence. A foreign licence must still be carried.",
+    "With an ID document, you need not carry the registration certificate if you are in the register as owner, authorised user or user, or if such a person is your passenger.",
+    "When the police stop you: stay in your seat and hand the documents through the open window."
+   ]
+  }
+ ],
+ "commonMistakes": [
+  "Thinking that waiting in the car with the engine running is not parking.",
+  "Calling it overtaking when you go around a parked car (that is rounding).",
+  "Believing an ID card replaces any driving licence, including a foreign one.",
+  "Pulling out after flashing your lights, as if that gave you priority.",
+  "Driving on when the controller allows it while a pedestrian is still on the road.",
+  "Treating sun glare as only an inconvenience: the Act calls it poor visibility, so you must slow down."
+ ],
+ "numbers": [
+  {"label": "Poor visibility / night-time: objects not clearly seen beyond", "value": "300 m"},
+  {"label": "Engine running while standing or parked in a calm traffic area", "value": "≤ 2 min"},
+  {"label": "Warning triangle in a built-up area", "value": "≥ 25 m from the car"},
+  {"label": "Warning triangle outside a built-up area", "value": "≥ 50 m from the car"},
+  {"label": "Minimum age of a traffic controller (usual case)", "value": "18 years"}
+ ]
+}

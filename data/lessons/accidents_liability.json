@@ -1,0 +1,99 @@
+{
+  "key": "accidents_liability",
+  "title": "When things go wrong: accidents, alcohol and penalties",
+  "emoji": "🩹",
+  "intro": "This section covers what to do at an accident scene, basic life-saving first aid, alcohol limits and the penalties in the Act. The exam tests both the procedure and your judgement: protecting the scene and the injured always comes before paperwork.",
+  "topics": [
+    {
+      "heading": "Warn others correctly",
+      "points": [
+        "No hazard lamps (or they don't work): use the warning triangle.",
+        "Poor or limited visibility (crest, bend): triangle even if hazard lamps work, also for cargo fallen on the road.",
+        "Triangle distance: ≥ 25 m in built-up areas, ≥ 50 m outside. Visible in daylight from ≥ 50 m and ≥ 100 m.",
+        "After an accident or emergency stop, it may be closer if it is placed towards the greater hazard and still seen in time.",
+        "Stuck where stopping is banned: notify the police or road owner and remove the danger quickly."
+      ],
+      "tip": "The triangle has to give drivers time to react; use the distances in the Act as the minimum."
+    },
+    {
+      "heading": "Everyone must help",
+      "points": [
+        "Every road user and passenger at the scene must help according to their skills and inform the emergency centre (§ 168(1)).",
+        "No medical training is needed to call 112, protect the scene and stay with the victim.",
+        "If a victim is taken to hospital by car, others must help or escort when asked, if safe (§ 168(3)).",
+        "A police officer may use your car to take a person needing urgent medical help to hospital (§ 33(9))."
+      ],
+      "tip": "Doing something simple is better than doing nothing."
+    },
+    {
+      "heading": "Police or no police?",
+      "points": [
+        "Skip the police only if all of these are true: nobody needs a health check, everyone agrees on liability, everyone's data is recorded, the person responsible is named, and it is all written down and signed.",
+        "Someone wants a doctor = report it.",
+        "Only phone numbers exchanged = conditions not met.",
+        "Failing to report when required: up to 300 fine units, detention or withdrawal for up to 12 months."
+      ],
+      "tip": "If one condition is missing, call the police."
+    },
+    {
+      "heading": "First aid that saves lives",
+      "points": [
+        "Safety first: hazard lamps, triangle, switch off the ignition of a crashed car if safe.",
+        "Check breathing for no more than about 10 seconds.",
+        "Not breathing normally: call 112, then 30 compressions : 2 breaths, 100–120 per minute.",
+        "Object stuck in a wound: leave it in and press around it.",
+        "On the phone to 112: exact location, what happened, number of injured and their condition."
+      ],
+      "tip": "Remember 30:2 and 100–120 per minute."
+    },
+    {
+      "heading": "Alcohol: the limits",
+      "points": [
+        "Car driver: below 0.20 mg/g blood and below 0.10 mg/l breath.",
+        "Cyclist, e-scooter or light moped rider: below 0.50 mg/g and below 0.25 mg/l.",
+        "Intoxicated: from 1.50 mg/g (0.75 mg/l), or from 0.50 mg/g (0.25 mg/l) with visible signs.",
+        "The Act sets no separate, lower limit for novice drivers. The limit is the same, but driving with no alcohol at all is the safest choice.",
+        "After an accident: no alcohol until the police finish. Medicines from the ambulance crew are the exception."
+      ]
+    },
+    {
+      "heading": "Who else is responsible",
+      "points": [
+        "Letting a drunk person drive your car: up to 300 fine units.",
+        "Child under 16 not secured: the driver is fined up to 100 fine units (200 if repeated).",
+        "Seat belt not fastened: up to 50 fine units for the driver or passenger."
+      ]
+    },
+    {
+      "heading": "Penalty scale to remember",
+      "points": [
+        "Red light: up to 50 fine units; with a hazard, up to 100 or withdrawal ≤ 6 months.",
+        "Not giving way at an unregulated pedestrian crossing: the same scale.",
+        "Speeding more than 60 km/h over: up to 300 fine units, detention or withdrawal ≤ 24 months.",
+        "Driving while the right to drive is withdrawn: up to 300 fine units or detention.",
+        "Drinking after an accident: up to 300 fine units, detention or withdrawal ≤ 18 months.",
+        "Rider over the alcohol limit: up to 50 fine units."
+      ],
+      "tip": "Causing a hazard moves almost every offence one step up the penalty scale."
+    }
+  ],
+  "commonMistakes": [
+    "Thinking hazard lamps are always enough, even just after a crest or bend.",
+    "Believing that agreeing verbally and swapping phone numbers replaces the police.",
+    "Pulling out objects stuck in wounds.",
+    "Assuming cyclists have the same alcohol limit as car drivers, or none at all.",
+    "Slowing down sharply to look at an accident on the other carriageway.",
+    "Thinking only trained people have to help at an accident."
+  ],
+  "numbers": [
+    { "label": "Triangle in built-up area / visible from", "value": "≥ 25 m / ≥ 50 m" },
+    { "label": "Triangle outside built-up area / visible from", "value": "≥ 50 m / ≥ 100 m" },
+    { "label": "Car driver alcohol limit (blood / breath)", "value": "< 0.20 mg/g / < 0.10 mg/l" },
+    { "label": "Cyclist and e-scooter alcohol limit (blood / breath)", "value": "< 0.50 mg/g / < 0.25 mg/l" },
+    { "label": "Always intoxicated from (blood / breath)", "value": "1.50 mg/g / 0.75 mg/l" },
+    { "label": "Seat belt not fastened", "value": "≤ 50 fine units" },
+    { "label": "Child under 16 not secured (first time)", "value": "≤ 100 fine units" },
+    { "label": "Drinking after an accident: withdrawal up to", "value": "18 months" },
+    { "label": "Speeding > 60 km/h over: withdrawal up to", "value": "24 months" }
+  ]
+}

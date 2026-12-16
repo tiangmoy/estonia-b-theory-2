@@ -1,0 +1,682 @@
+[
+  {
+    "id": "speed_lanes-001",
+    "section": "speed_lanes",
+    "q": "You tow a small trailer. The trailer's plate shows a design speed of 80 km/h. You drive on a rural road where 90 km/h is allowed. What is your maximum speed?",
+    "options": [
+      "90 km/h",
+      "80 km/h",
+      "70 km/h",
+      "50 km/h"
+    ],
+    "answer": 1,
+    "explanation": "A vehicle combination must not go faster than the design speed of any vehicle in it. The road allows 90 km/h, but the trailer is only built for 80 km/h, so 80 km/h is your limit. The lower number always wins.",
+    "ref": "RTA § 50(5) 1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-002",
+    "section": "speed_lanes",
+    "q": "You drive outside a built-up area. You pass this sign. What is your maximum speed now?",
+    "options": [
+      "90 km/h, because you are outside a built-up area",
+      "70 km/h",
+      "Any safe speed, because this is only advice",
+      "50 km/h"
+    ],
+    "answer": 3,
+    "explanation": "This is a maximum speed sign showing 50 km/h. The road owner may lower the general limit of 90 km/h, and you must not go faster than the sign shows. The general 90 km/h limit only applies where no sign sets a different speed.",
+    "ref": "RTA § 15(5); § 50(5) 2)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": "speed_50"
+  },
+  {
+    "id": "speed_lanes-003",
+    "section": "speed_lanes",
+    "q": "A tram going in your direction is about to stop at a tram stop just ahead. You are next to it in the lane on the right. What must you do?",
+    "options": [
+      "Slow down enough that you can stop if people step out",
+      "Keep your speed, because the tram is not your concern",
+      "Speed up to pass the tram before it stops",
+      "Sound the horn to warn the passengers"
+    ],
+    "answer": 0,
+    "explanation": "When you pass a tram in your direction that is standing at a stop or about to stop there, you must drive slowly and be ready to stop. Passengers may cross your lane to reach the pavement. Speeding up to get past is exactly what causes these accidents.",
+    "ref": "RTA § 50(4) 5)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-004",
+    "section": "speed_lanes",
+    "q": "You sit next to a friend who is learning to drive (driving practice). On the motorway the signs allow 110 km/h. What is the highest speed your friend may drive?",
+    "options": [
+      "110 km/h",
+      "100 km/h",
+      "90 km/h",
+      "70 km/h"
+    ],
+    "answer": 2,
+    "explanation": "During driving practice the speed must never be over 90 km/h, even if signs allow more. The same 90 km/h cap applies to drivers with a provisional licence or a limited right to drive.",
+    "ref": "RTA § 50(2)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-005",
+    "section": "speed_lanes",
+    "q": "You drive at 70 km/h on a dry gravel road. An oncoming cyclist and a farm house are close ahead. What must you do?",
+    "options": [
+      "Keep your speed and pass quickly",
+      "Sound the horn and keep your speed",
+      "Slow down so you do not throw up stones and dust",
+      "Move to the middle of the road and keep your speed"
+    ],
+    "answer": 2,
+    "explanation": "The Act says you must reduce speed so that you do not lift up gravel, mud or water that can hurt other road users, and to reduce dust near homes. Stones thrown by tyres can injure a cyclist or break windows. Passing fast makes it worse, not better.",
+    "ref": "RTA § 50(3) 4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-006",
+    "section": "speed_lanes",
+    "q": "You suddenly notice that you have just driven past the street you wanted to turn into. A car follows close behind you. What should you do?",
+    "options": [
+      "Continue and turn around later at a safe place",
+      "Brake hard and turn in quickly",
+      "Stop and reverse back to the street",
+      "Brake hard to warn the car behind you"
+    ],
+    "answer": 0,
+    "explanation": "You must not brake abruptly unless it is needed for safety. A missed turn is not a safety reason. Braking hard with a car close behind can cause a rear-end crash. Drive on and find a safe place to turn.",
+    "ref": "RTA § 50(7) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-007",
+    "section": "speed_lanes",
+    "q": "You are not sure of the way. You drive at 45 km/h on a rural road where 90 km/h is allowed, and a long queue forms behind you. What is correct?",
+    "options": [
+      "Keep driving slowly; a low speed is always safe",
+      "Switch on hazard lights and keep driving slowly",
+      "Drive in the middle of the road so nobody can overtake",
+      "Stop at a safe place to check the route, so you do not hold up traffic"
+    ],
+    "answer": 3,
+    "explanation": "You must not obstruct other vehicles by driving at an unjustifiably low speed. Long queues make drivers impatient and lead to risky overtaking. Pull over at a safe, legal place, check the route, and then continue at a suitable speed.",
+    "ref": "RTA § 50(7) 1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-008",
+    "section": "speed_lanes",
+    "q": "You got your driving licence two months ago. It is snowing, and the sign allows 90 km/h. What must you consider when choosing your speed?",
+    "options": [
+      "Only the speed shown on the sign",
+      "Your own driving experience as well as the road and weather",
+      "Only the speed of the cars around you",
+      "Only the condition of your tyres"
+    ],
+    "answer": 1,
+    "explanation": "The Act lists several things to consider when choosing speed: your driving experience, road and weather conditions, the state of your vehicle, the load and traffic. The sign shows only the maximum. A new driver in snow should choose a speed well below it.",
+    "ref": "RTA § 50(3) 1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-009",
+    "section": "speed_lanes",
+    "q": "Your car has a heavy roof box full of luggage. A road with many sharp bends is ahead. How should this affect your driving?",
+    "options": [
+      "Drive slower in the bends, because the load makes the car less stable",
+      "Drive as usual, because the speed limit is the same",
+      "Drive faster so the load stays pressed down",
+      "Only check the load after the bends"
+    ],
+    "answer": 0,
+    "explanation": "When choosing speed you must consider what you are carrying. A heavy load high on the roof raises the centre of gravity, so the car leans more and can lose grip in bends. Reduce speed before the bends.",
+    "ref": "RTA § 50(3) 1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-010",
+    "section": "speed_lanes",
+    "q": "A police car with flashing blue lamps is standing on the shoulder at the scene of an accident ahead. What must you do?",
+    "options": [
+      "Keep your speed, because the police car is off the road",
+      "Stop and wait until the police car leaves",
+      "Slow down enough to stop if needed and drive past carefully",
+      "Speed up to leave the accident area quickly"
+    ],
+    "answer": 2,
+    "explanation": "When you pass an emergency vehicle or a road service vehicle with a flashing lamp, you must drive at a low enough speed to stop if needed. People may be walking on the road at an accident scene. Do not slow down only to look at the crash.",
+    "ref": "RTA § 50(4) 6)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-011",
+    "section": "speed_lanes",
+    "q": "An ambulance with flashing blue lamps is standing at an accident and blocks part of your lane. There is a continuous centre line. The oncoming lane is clear. What may you do?",
+    "options": [
+      "Wait until the ambulance leaves, because the line is continuous",
+      "Round it carefully, crossing the line, if you endanger nobody",
+      "Drive on the shoulder on the right at normal speed",
+      "Turn around and find another route"
+    ],
+    "answer": 1,
+    "explanation": "You may round a standing emergency vehicle with a flashing blue lamp on the left or right, and you may cross a no-overtaking line to do so. You must not endanger other road users or the people working at the scene. Go slowly and watch for people on the road.",
+    "ref": "RTA § 55(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-012",
+    "section": "speed_lanes",
+    "q": "You drive on a road with two marked lanes in your direction. In a long bend, your car starts to drift so that the wheels run on the lane line. What does the Act require?",
+    "options": [
+      "It is fine, the line is only a guide",
+      "Move fully into the next lane for the bend",
+      "Use the line as the centre of your car",
+      "Stay within the borders of your own lane"
+    ],
+    "answer": 3,
+    "explanation": "On a carriageway with marked lanes you must drive within the borders of your lane. Drifting over the line can hit a car next to you, often in its blind spot. Slow down before the bend so you can hold your lane.",
+    "ref": "RTA § 45(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-013",
+    "section": "speed_lanes",
+    "q": "A two-way road has three marked lanes in total. You want to overtake a slow van using the middle lane. An oncoming car has just moved into the middle lane to overtake. What must you do?",
+    "options": [
+      "Move into the middle lane, because it is for both directions",
+      "Flash your lights and start overtaking",
+      "Overtake using the far-left lane instead",
+      "Stay behind the van until the middle lane is free"
+    ],
+    "answer": 3,
+    "explanation": "The middle lane is used for overtaking by both directions, so it can be dangerous. Before overtaking you must make sure the lane you enter is free for a long enough distance. The far-left lane is for oncoming traffic and must never be used.",
+    "ref": "RTA § 45(2); § 51(3) 4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-014",
+    "section": "speed_lanes",
+    "q": "A tractor that cannot go faster than 40 km/h is driving in the left lane of a road with two lanes in its direction. When is this allowed?",
+    "options": [
+      "Whenever the right lane is in bad condition",
+      "When it is about to turn left or make a U-turn",
+      "When the driver prefers the smoother lane",
+      "Never; it must always use the right lane"
+    ],
+    "answer": 1,
+    "explanation": "Slow vehicles that cannot go faster than 40 km/h must use the rightmost lane. Exceptions: when overtaking, when preparing to turn left or make a U-turn, and for maintenance vehicles at work. Expect a slow vehicle in the left lane to turn soon.",
+    "ref": "RTA § 45(5)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-015",
+    "section": "speed_lanes",
+    "q": "On a rural road you come up behind a tractor with the 'slow vehicle' symbol on its back. What does this symbol tell you?",
+    "options": [
+      "The vehicle is carrying dangerous goods",
+      "The vehicle may not drive faster than 60 km/h",
+      "The vehicle may not drive faster than 40 km/h",
+      "The vehicle is about to turn off the road"
+    ],
+    "answer": 2,
+    "explanation": "The slow vehicle symbol must be fixed on cars, tractors, mobile machinery and combinations that may not go faster than 40 km/h, and on four-wheeled mopeds. Expect a big speed difference and close up slowly. Overtake only when all the overtaking conditions are met.",
+    "ref": "RTA § 50(6)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-016",
+    "section": "speed_lanes",
+    "q": "In town you drive on tram tracks in your direction. The tracks are level with the road and there are no lane signs. In your mirror you see a tram coming behind you. What must you do?",
+    "options": [
+      "Leave the tram tracks so the tram is not obstructed",
+      "Stay on the tracks; you were there first",
+      "Speed up to stay ahead of the tram",
+      "Stop and let the tram push you forward"
+    ],
+    "answer": 0,
+    "explanation": "You may drive on tram tracks in your direction only if you do not obstruct trams, and only where the number of lanes is not signposted. If you obstruct a tram, you must free the tracks. Signal and check your mirrors before moving over.",
+    "ref": "RTA § 45(9)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-017",
+    "section": "speed_lanes",
+    "q": "In a traffic jam the tram tracks for the opposite direction are completely empty. May you drive on them to get past the queue?",
+    "options": [
+      "Yes, if no tram is visible",
+      "No, driving on the oncoming tram track is prohibited",
+      "Yes, but only at low speed",
+      "Yes, if you switch on hazard lights"
+    ],
+    "answer": 1,
+    "explanation": "A vehicle that does not run on rails must not drive on the oncoming tramway track. A tram may come towards you, and it cannot steer away. You would also put pedestrians at tram stops in danger.",
+    "ref": "RTA § 45(10)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-018",
+    "section": "speed_lanes",
+    "q": "You turn onto a road that is signposted for variable direction traffic (the direction of some lanes changes). Which lane must you take first?",
+    "options": [
+      "Any free lane",
+      "The leftmost lane",
+      "The middle lane",
+      "The rightmost lane"
+    ],
+    "answer": 3,
+    "explanation": "When you turn onto a road with variable direction traffic, you must first take the rightmost lane. You may move left only after you have checked that the lanes on the left are open in your direction, for example by the lane signals. Otherwise you could meet oncoming traffic.",
+    "ref": "RTA § 45(14)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-019",
+    "section": "speed_lanes",
+    "q": "You want to stop at the right kerb to pick up a friend. When must you switch on your right direction indicator?",
+    "options": [
+      "At least 3 seconds before you stop",
+      "Only after the car has stopped",
+      "Only if a car is close behind you",
+      "At the same moment you start to brake"
+    ],
+    "answer": 0,
+    "explanation": "You must signal in good time, at least three seconds before bringing the vehicle to a halt, just as before a turn or lane change. This tells drivers behind you why you are slowing down, so they are not surprised.",
+    "ref": "RTA § 39(1)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-020",
+    "section": "speed_lanes",
+    "q": "It is 22:00. You drive past a school and see this sign. There are no other signs and nobody is around. What is your maximum speed?",
+    "options": [
+      "50 km/h, because the school is closed",
+      "40 km/h",
+      "30 km/h",
+      "Any safe speed, because nobody is around"
+    ],
+    "answer": 2,
+    "explanation": "This is a maximum speed sign showing 30 km/h. You must not exceed the speed on a maximum speed sign. It applies at all times unless an extra plate limits it to certain hours. An empty street at night does not cancel the sign.",
+    "ref": "RTA § 50(5) 2)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": "speed_30"
+  },
+  {
+    "id": "speed_lanes-021",
+    "section": "speed_lanes",
+    "q": "Outside a built-up area, on a narrow road, a cyclist with headphones is riding ahead of you. He does not seem to notice you. May you give a short horn signal?",
+    "options": [
+      "No, the horn may be used only in a tunnel",
+      "No, the horn may be used only to greet people",
+      "Yes, outside a built-up area you may use the horn to attract attention",
+      "Yes, and after that the cyclist must give way to you"
+    ],
+    "answer": 2,
+    "explanation": "Outside a built-up area, the horn may be used in danger and also when you need to attract the attention of road users. Use a short signal, not a long one that may frighten the cyclist. A warning signal never gives you the right of way.",
+    "ref": "RTA § 39(3), (5)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-022",
+    "section": "speed_lanes",
+    "q": "Outside a built-up area there is one lane in each direction. You drive at 70 km/h behind a truck where 90 km/h is allowed. Cars behind you want to overtake. How should you keep your distance to the truck?",
+    "options": [
+      "Leave enough space for an overtaking car to move back in front of you",
+      "Keep as close as possible so nobody can cut in",
+      "The distance does not matter if you are under the limit",
+      "Keep exactly one car length"
+    ],
+    "answer": 0,
+    "explanation": "If you drive slower than the maximum speed on such a road, you must keep a gap big enough for overtaking vehicles to return to the lane. This rule does not apply if you are preparing to overtake yourself, if traffic is dense, or if overtaking is not allowed on that section.",
+    "ref": "RTA § 46(4)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-023",
+    "section": "speed_lanes",
+    "q": "How can you check that you keep at least a 2-second distance to the car in front?",
+    "options": [
+      "Keep two car lengths between you and the car in front",
+      "Keep a distance of 2 metres",
+      "Look at the car's rear lights; you should see both of them",
+      "When it passes a fixed point, count; you should not reach the point before you count to two"
+    ],
+    "answer": 3,
+    "explanation": "Choose a fixed point such as a road sign or a post. When the car in front passes it, count 'one thousand one, one thousand two'. If you reach the point before you finish, you are too close. Car lengths do not work because the needed distance grows with speed.",
+    "ref": "RTA § 46(2); Safe driving practice",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-024",
+    "section": "speed_lanes",
+    "q": "The car in front of you is moving from side to side in its lane, and its driver seems to be using a phone. What is the safest thing to do?",
+    "options": [
+      "Drive close behind it so the driver notices you",
+      "Increase your distance and be ready for sudden braking",
+      "Flash your lights several times",
+      "Overtake it at once, even near a bend"
+    ],
+    "answer": 1,
+    "explanation": "A distracted driver may brake or swerve without warning. You must keep a sufficient distance to avoid a collision if the car in front stops suddenly. A bigger gap gives you time to react. Pressure or risky overtaking makes the danger greater.",
+    "ref": "RTA § 46(1); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-025",
+    "section": "speed_lanes",
+    "q": "You drive at 90 km/h on a rural road and keep a 3-second distance. About how many metres is this?",
+    "options": [
+      "About 75 metres",
+      "About 30 metres",
+      "About 45 metres",
+      "About 150 metres"
+    ],
+    "answer": 0,
+    "explanation": "At 90 km/h you travel 25 metres every second (90 ÷ 3.6 = 25). In 3 seconds that is about 75 metres. The time rule means the distance in metres grows when your speed grows.",
+    "ref": "RTA § 46(2); Safe driving practice",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-026",
+    "section": "speed_lanes",
+    "q": "On a rural road with a 90 km/h limit you drive at 90 km/h behind a car going 85 km/h. May you overtake it?",
+    "options": [
+      "Yes, overtaking a slower car is always allowed",
+      "Yes, you may go faster than 90 km/h while overtaking",
+      "No, it would take far too long without going over the limit",
+      "Yes, if you sound the horn first"
+    ],
+    "answer": 2,
+    "explanation": "Before overtaking you must make sure the difference in speed lets you finish within a short time. A 5 km/h difference means a very long time in the oncoming lane. You may not exceed the speed limit to overtake.",
+    "ref": "RTA § 51(3) 5); § 50(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-027",
+    "section": "speed_lanes",
+    "q": "You have overtaken a car and want to return to the right lane. When is it safe to move back?",
+    "options": [
+      "As soon as your rear bumper passes its front bumper",
+      "When you can see the overtaken car in your interior mirror and will not force it to brake",
+      "Immediately after you pass its driver's door",
+      "Only after you have driven 500 metres ahead"
+    ],
+    "answer": 1,
+    "explanation": "You must be able to return to your lane without inconvenience to the driver you overtook. A good check: when you see the whole front of that car in your interior mirror, there is enough space. Cutting in too early can cause a crash.",
+    "ref": "RTA § 51(3) 6); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-028",
+    "section": "speed_lanes",
+    "q": "You drive in a queue on a rural road. A car that tried to overtake the queue has to give up because of an oncoming truck. It wants to move back in front of you. What must you do?",
+    "options": [
+      "Close the gap so it learns not to overtake",
+      "Sound the horn and keep your speed",
+      "Move into the oncoming lane to make space",
+      "Slow down and let it back into the lane"
+    ],
+    "answer": 3,
+    "explanation": "If a driver aborts an overtaking and wants to return to the lane, the drivers following must let them in. Refusing could cause a head-on collision with the truck. Your safety depends on preventing that crash, not on who was right.",
+    "ref": "RTA § 53(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-029",
+    "section": "speed_lanes",
+    "q": "You see this sign. Just before the intersection a slow van is in front of you. May you overtake it using the oncoming lane?",
+    "options": [
+      "Yes, if you can do it quickly",
+      "Yes, because the van is slower than the limit",
+      "Yes, if the van moves to the right",
+      "No, not at or just before an intersection where others do not have to give way to you"
+    ],
+    "answer": 3,
+    "explanation": "This is the warning sign for an intersection of equal roads. You must not overtake using the oncoming lane at an intersection or just before it, unless drivers from the other directions have to give way to you. Here they do not. A car could come out from the side road.",
+    "ref": "RTA § 52(1) 3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": "junction_equal_warning"
+  },
+  {
+    "id": "speed_lanes-030",
+    "section": "speed_lanes",
+    "q": "You are on a deceleration lane before your exit. The car in front of you is very slow. May you overtake it within the deceleration lane or by using the shoulder?",
+    "options": [
+      "Yes, on the shoulder if it is wide",
+      "No, overtaking on a deceleration lane is not allowed",
+      "Yes, if the car in front is slower than 30 km/h",
+      "Yes, because you are already off the main lane"
+    ],
+    "answer": 1,
+    "explanation": "Overtaking is prohibited on deceleration and acceleration lanes and by using the shoulder. The only exception is passing on the right of a vehicle that is turning left or making a U-turn. Stay behind and slow down.",
+    "ref": "RTA § 52(2) 3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-031",
+    "section": "speed_lanes",
+    "q": "Traffic in front of you is moving slowly. On the right there is an empty bus stop lay-by. May you drive through the lay-by to get ahead of a few cars?",
+    "options": [
+      "Yes, if no bus is at the stop",
+      "Yes, if you signal right first",
+      "No, overtaking through a bus stop lay-by is not allowed",
+      "Yes, but only in a built-up area"
+    ],
+    "answer": 2,
+    "explanation": "You must not overtake by using a lay-by for a public transport stop or the shoulder. People may be waiting at the stop or walking to the bus. The only exception is passing a vehicle that is turning left or making a U-turn.",
+    "ref": "RTA § 52(2) 3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-032",
+    "section": "speed_lanes",
+    "q": "Snow covers the lane markings on a road with two lanes in your direction. A hill crest limits visibility ahead. May you overtake the car in front by moving to the left side of your carriageway?",
+    "options": [
+      "No, overtaking is prohibited here because visibility is limited and the lanes cannot be seen",
+      "Yes, because both lanes go in your direction",
+      "Yes, if you use your horn",
+      "Yes, if you are quicker than the car in front"
+    ],
+    "answer": 0,
+    "explanation": "On a road section with limited visibility, where the lanes are not marked or the markings cannot be seen, overtaking is prohibited even in the lanes of your own direction. You cannot be sure where the lanes are or whether an oncoming car has drifted over.",
+    "ref": "RTA § 52(2) 1)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-033",
+    "section": "speed_lanes",
+    "q": "There are two lanes in your direction. You approach an unregulated pedestrian crossing in the left lane. Cars in the right lane are moving slowly. May you drive past them on the crossing?",
+    "options": [
+      "Yes, because you stay in your own lane",
+      "No, moving past vehicles on an unregulated pedestrian crossing is prohibited",
+      "Yes, if no pedestrian is on the crossing yet",
+      "Yes, if your speed is under 30 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Moving past vehicles in your direction without leaving your lane is 'passing'. Passing is prohibited on an unregulated pedestrian crossing. The slower cars may hide a pedestrian who is about to step out in front of you.",
+    "ref": "RTA § 54(5); § 52(2) 2)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-034",
+    "section": "speed_lanes",
+    "q": "A car is overtaking you on a rural road. Suddenly an oncoming car appears and the overtaking car is still next to you. What should you do?",
+    "options": [
+      "Speed up so it can move in behind you",
+      "Keep exactly the same speed",
+      "Brake as hard as you can",
+      "Ease off the accelerator and keep right so it can return quickly"
+    ],
+    "answer": 3,
+    "explanation": "When you are being overtaken, keep as far right as possible and do not obstruct the other car. By easing off gently, you open a gap in front of you so the overtaking car can return. Do not brake hard, because a car behind you could hit you.",
+    "ref": "RTA § 53(2); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-035",
+    "section": "speed_lanes",
+    "q": "You drive straight on a street with tram tracks in the middle. An oncoming car on the tram tracks is waiting to turn left across your path, and a tram is coming behind it. What must you do?",
+    "options": [
+      "Make it possible for the car to turn and free the tram tracks",
+      "Keep going, because you have priority",
+      "Sound the horn so the car stays where it is",
+      "Drive onto the tram tracks to go round it"
+    ],
+    "answer": 0,
+    "explanation": "A driver coming from the opposite direction must make it possible for a vehicle turning left to free the tram tracks. Normally the turning driver gives way to you, but here the tram makes it urgent. Slow down and let the car clear the tracks.",
+    "ref": "RTA § 45(9)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-036",
+    "section": "speed_lanes",
+    "q": "You drive downhill on a steep road that is signposted as a steep descent. Snowdrifts make the road narrow, and a car is coming uphill. Who must give way?",
+    "options": [
+      "The car coming uphill",
+      "The car with fewer people inside",
+      "You, because you are driving downhill",
+      "The driver who signals first"
+    ],
+    "answer": 2,
+    "explanation": "On a downhill road signposted as such, the driver moving downhill must give way if there is an obstacle. A car going uphill finds it hard to start again on a steep slope, especially on snow. Slow down early, because stopping downhill takes longer.",
+    "ref": "RTA § 54(4)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-037",
+    "section": "speed_lanes",
+    "q": "You want to reverse out of your driveway at home. Children often play near the house. What is the safest thing to do first?",
+    "options": [
+      "Sound the horn and reverse quickly",
+      "Rely only on the rear-view mirrors",
+      "Walk around the car to check that no child is behind it",
+      "Open the window and reverse slowly"
+    ],
+    "answer": 2,
+    "explanation": "A small child behind a car can be completely hidden from the driver. When reversing you must not endanger anyone and must give way to all other road users. Checking around the car before you get in is the only way to be sure.",
+    "ref": "RTA § 49(1); § 17(5) 6)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-038",
+    "section": "speed_lanes",
+    "q": "On a busy rural road (90 km/h limit) you drive 100 metres past the house you are looking for. What should you do?",
+    "options": [
+      "Drive on and turn around at a safe place, such as a side road",
+      "Reverse along the shoulder to the house",
+      "Reverse quickly on the carriageway with hazard lights on",
+      "Make a U-turn at once wherever you are"
+    ],
+    "answer": 0,
+    "explanation": "Reversing or a U-turn must be done without endangering or impeding other road users. Reversing a long way on a fast road is very dangerous, because fast traffic comes up behind you. Find a safe place to turn around.",
+    "ref": "RTA § 49(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-039",
+    "section": "speed_lanes",
+    "q": "In a town, a two-way street has two lanes in each direction. You want to make a U-turn at the next intersection, where it is allowed. Where should your car be before the U-turn?",
+    "options": [
+      "In the right lane, so you have a wider turn",
+      "In either lane",
+      "On the tram tracks of the oncoming direction",
+      "In the left lane, moved there in good time"
+    ],
+    "answer": 3,
+    "explanation": "Before turning left or making a U-turn you must move in good time to the left edge of your side of the carriageway. From the right lane you would cut across the car in the left lane.",
+    "ref": "RTA § 48(1)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "speed_lanes-040",
+    "section": "speed_lanes",
+    "q": "A traffic jam is moving slowly. Next to the road there is a grass area that you could drive across to reach a side street. May you do this?",
+    "options": [
+      "Yes, if you drive slowly",
+      "No, not without the permission of the owner or possessor of the land",
+      "Yes, if the grass is dry",
+      "Yes, if other cars are already doing it"
+    ],
+    "answer": 1,
+    "explanation": "A vehicle must not drive onto green areas or off-road where motor vehicles are not allowed without permission of the landowner or possessor. Pedestrians and children may also be on the grass, where they do not expect cars.",
+    "ref": "RTA § 45(13)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  }
+]

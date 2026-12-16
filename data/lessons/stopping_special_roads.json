@@ -1,0 +1,158 @@
+{
+  "key": "stopping_special_roads",
+  "title": "Stopping, parking & special roads — the safety view",
+  "emoji": "🚧",
+  "intro": "Where you stop can be as dangerous as how fast you drive. A car in the wrong place can hide pedestrians, block an emergency exit or be hit by fast traffic. This section covers where to stand and park, and the special rules for level crossings, motorways, calm traffic areas, tunnels and ice roads.",
+  "topics": [
+    {
+      "heading": "Parking at the kerb in town",
+      "points": [
+        "Park parallel to the edge, no more than 0.2 m from it, in one line.",
+        "On a shoulder, leave at least 0.7 m for pedestrians.",
+        "The left side is allowed on one-way streets, and on two-way streets with one lane each way (broken line or under 9 m wide) and no tram track in the middle.",
+        "Angle parking and parking on the pavement where signs allow: only for category B cars under 6 m without a trailer (and some other small vehicles)."
+      ],
+      "tip": "0.2 m from the kerb, 0.7 m for walkers."
+    },
+    {
+      "heading": "Do not block others",
+      "points": [
+        "Keep garage, yard and side-road entrances free, even for a short stop.",
+        "In a car park, park inside a marked bay and never block cars going into or out of bays.",
+        "Before an intersection where only one lane is next to a left-turn-only lane, parking and loading are prohibited.",
+        "No loading or unloading on deceleration or acceleration lanes."
+      ]
+    },
+    {
+      "heading": "Places where even a short stop is dangerous",
+      "points": [
+        "In an intersection, next to a dividing strip (unless signs allow), or closer than 1 m to a tram track.",
+        "On the left side of a two-way road, keep 5 m before AND after a pedestrian crossing. Oncoming drivers see your car in front of the crossing.",
+        "Passengers should get out on the pavement side."
+      ],
+      "tip": "Think like the oncoming driver: what does my car hide from them?"
+    },
+    {
+      "heading": "Lights when parked",
+      "points": [
+        "At night on an unlit road: position lamps and the number-plate lamp. In town, a car up to 6 m × 2 m without a trailer may use parking lamps instead.",
+        "Parked in a built-up area: no dipped beam, no main beam, no fog lamps.",
+        "Outside a built-up area on the carriageway or shoulder at night: hazard lights as well."
+      ]
+    },
+    {
+      "heading": "Level crossings",
+      "points": [
+        "Approach at a speed that lets you stop smoothly before the barrier, or at least 5 m from the rail.",
+        "A lowering barrier means STOP, even if you think you would make it.",
+        "If you see or hear a train, give way, even if the barrier is up and the lights are dark.",
+        "Cross without lingering. Never cross the railway outside a level crossing.",
+        "At night, do not dazzle the train driver with main beam.",
+        "Without a barrier, the level crossing begins at the railway (cross-shaped) sign."
+      ]
+    },
+    {
+      "heading": "Motorways and fast roads",
+      "points": [
+        "Stop only in designated areas. If you are tired, go to the next rest area or exit.",
+        "No U-turns, no reversing, no crossing the dividing strip, even through a gap.",
+        "Combinations longer than 7 m: only the two right lanes on motorways with 3 or more lanes.",
+        "Broken down on a motorway or a road with a limit over 90 km/h: hazard lights on, get off the carriageway. If you cannot, put the triangle at least 100 m behind."
+      ],
+      "tip": "Over 90 km/h = 100 m triangle."
+    },
+    {
+      "heading": "Calm traffic areas",
+      "points": [
+        "Max 20 km/h. Next to a pedestrian, drive only at their walking speed.",
+        "Enter only to stand or park. Park in marked spaces or where you block neither pedestrians nor traffic.",
+        "Only category A, B and D1 vehicles may park there."
+      ]
+    },
+    {
+      "heading": "Tunnels",
+      "points": [
+        "Cars keep at least 2 s distance in a tunnel, even outside a built-up area.",
+        "No reversing and no U-turns. If you took the wrong tunnel, drive through.",
+        "Stop only for danger or a breakdown, and use an emergency bay if possible."
+      ]
+    },
+    {
+      "heading": "Ice roads",
+      "points": [
+        "Only in daylight, with visibility of at least 300 m.",
+        "Enter only at the marked place and never turn off the route.",
+        "Keep at least 250 m between vehicles and wait 2 min between entries. No overtaking.",
+        "Seat belts are not worn. If the ice may crack, passengers get out and the driver continues alone with the door open.",
+        "Follow the rules at the start and the limits set by the surveillance staff."
+      ],
+      "tip": "Ice road: 300 m to see, 250 m apart, 2 min between cars."
+    }
+  ],
+  "commonMistakes": [
+    "Thinking a short stop is fine in front of a garage or in a car-park aisle.",
+    "Forgetting the 5 m AFTER a crossing when stopping on the left side of a two-way street.",
+    "Racing a lowering barrier at a level crossing.",
+    "Stopping on the motorway shoulder to rest.",
+    "Reversing out of a tunnel after taking the wrong road.",
+    "Leaving dipped headlamps on when parked in town at night."
+  ],
+  "numbers": [
+    {
+      "label": "Max distance from the kerb when parked in town",
+      "value": "0.2 m"
+    },
+    {
+      "label": "Free strip for pedestrians on the shoulder",
+      "value": "≥ 0.7 m"
+    },
+    {
+      "label": "Length limit for angle or pavement parking (category B, no trailer)",
+      "value": "under 6 m"
+    },
+    {
+      "label": "Distance from a tram track when standing",
+      "value": "≥ 1 m"
+    },
+    {
+      "label": "Left side of a two-way road: before and after a pedestrian crossing",
+      "value": "≥ 5 m"
+    },
+    {
+      "label": "Stop before a level crossing without a barrier",
+      "value": "≥ 5 m from the first rail"
+    },
+    {
+      "label": "Combinations limited to the two right motorway lanes",
+      "value": "longer than 7 m"
+    },
+    {
+      "label": "Warning triangle on a motorway or road over 90 km/h",
+      "value": "≥ 100 m"
+    },
+    {
+      "label": "Following distance for cars in a tunnel",
+      "value": "≥ 2 s"
+    },
+    {
+      "label": "Gap between stopped vehicles in a tunnel",
+      "value": "≥ 5 m"
+    },
+    {
+      "label": "Ice road: visibility needed",
+      "value": "≥ 300 m, daylight"
+    },
+    {
+      "label": "Ice road: distance between vehicles",
+      "value": "≥ 250 m"
+    },
+    {
+      "label": "Ice road: interval between entering vehicles",
+      "value": "≥ 2 min"
+    },
+    {
+      "label": "Calm traffic area speed limit",
+      "value": "20 km/h"
+    }
+  ]
+}

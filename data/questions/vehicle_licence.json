@@ -1,0 +1,597 @@
+[
+  {
+    "id": "vehicle_licence-001",
+    "section": "vehicle_licence",
+    "q": "At night you park your car on the carriageway of an unlit country road outside a built-up area. Which lamps must be lit?",
+    "options": [
+      "Dipped-beam headlamps only",
+      "No lamps, if the car has reflectors",
+      "Main-beam headlamps and fog lamps",
+      "Position lamps, the rear registration plate lamp and the hazard warning lamps"
+    ],
+    "answer": 3,
+    "explanation": "On an unlit road at night or in poor visibility, a parked car must have its front, rear and side position lamps and rear plate lamp lit. Outside a built-up area the hazard lamps must also be on. A dark parked car on a country road is very hard to see in time.",
+    "ref": "RTA § 40(4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-002",
+    "section": "vehicle_licence",
+    "q": "At night you stop at the edge of an unlit road outside a built-up area to pick up a friend. Which lamps must NOT be lit while you stand there?",
+    "options": [
+      "Position lamps",
+      "Dipped-beam headlamps, main-beam headlamps and fog lamps",
+      "Hazard warning lamps",
+      "The rear registration plate lamp"
+    ],
+    "answer": 1,
+    "explanation": "A vehicle standing or parked on an unlit road outside a built-up area at night must not have headlamps or fog lamps lit, because they dazzle oncoming drivers who cannot tell whether you are moving. Position lamps, the plate lamp and hazard lamps are the ones that should be on.",
+    "ref": "RTA § 40(5), § 40(4)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-003",
+    "section": "vehicle_licence",
+    "q": "You are driving outside a built-up area on a clear winter day. Wind and passing cars throw up so much powdery snow that your rear lamps are hard to see. May you switch on the rear fog lamp?",
+    "options": [
+      "Yes, this is allowed outside built-up areas",
+      "No, rear fog lamps are only for fog",
+      "Yes, but only when visibility is under 50 metres",
+      "Yes, but only inside built-up areas"
+    ],
+    "answer": 0,
+    "explanation": "Rear fog lamps may be used outside built-up areas in poor visibility due to fog, rain or snowfall, and also when snow, dust or mud lifted by driving makes your rear lamps much harder to see. Switch it off when the conditions improve, so you do not dazzle the driver behind.",
+    "ref": "RTA § 42(3)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-004",
+    "section": "vehicle_licence",
+    "q": "A driver waiting to come out of a side road sees you briefly flash your headlamps. What does your flash mean under the Act?",
+    "options": [
+      "That you are giving way, so the driver may pull out",
+      "That the driver must stop immediately",
+      "Only that you want to attract attention; it gives nobody the right of way",
+      "That there is a police check ahead"
+    ],
+    "answer": 2,
+    "explanation": "Headlamps may be blinked only to attract the attention of other road users, and a warning never gives the right of way. Other drivers may read a flash as 'go ahead' or as 'stay where you are', which can cause a crash. Show your intention by your speed and position instead.",
+    "ref": "RTA § 39(4), § 39(5)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-005",
+    "section": "vehicle_licence",
+    "q": "On a quiet country road outside a built-up area, a pedestrian with headphones is walking on the carriageway and does not notice you. May you use the horn?",
+    "options": [
+      "No, the horn may only be used in towns",
+      "No, never near pedestrians",
+      "Yes, outside built-up areas the horn may also be used to attract attention",
+      "Only at night"
+    ],
+    "answer": 2,
+    "explanation": "The horn may be used in the event of danger, and outside built-up areas also to attract the attention of road users. Still slow down and give the pedestrian a wide gap, because a warning does not give you the right of way.",
+    "ref": "RTA § 39(3), § 39(5)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-006",
+    "section": "vehicle_licence",
+    "q": "Your direction indicators have failed and you want to turn right. Which signal may you give with your left arm through the driver's window?",
+    "options": [
+      "Left arm stretched straight out to the side",
+      "Left arm moved up and down",
+      "Left arm pointing down towards the road",
+      "Left arm bent upwards at the elbow at a right angle, at shoulder height"
+    ],
+    "answer": 3,
+    "explanation": "For a right turn you may extend your right arm straight to the side, or raise your left arm at shoulder height and bend it upwards at the elbow at a right angle. A straight left arm means a left turn, and moving the arm up and down means stopping.",
+    "ref": "RTA § 39(2) 1)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-007",
+    "section": "vehicle_licence",
+    "q": "You are towing a small trailer in the daytime. Which lamps must be lit on the moving trailer?",
+    "options": [
+      "Front, rear and side position lamps and the rear registration plate lamp",
+      "None in the daytime",
+      "Only the rear fog lamp",
+      "Only the stop lamps"
+    ],
+    "answer": 0,
+    "explanation": "On a moving trailer the front, rear and side position lamps and the rear plate lamp must be lit at all times, not only at night. This lets other drivers see the full length of your combination.",
+    "ref": "RTA § 40(1)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-008",
+    "section": "vehicle_licence",
+    "q": "Before driving, you see that the head restraint of your tall passenger is in its lowest position and reaches only his upper back. What must you do?",
+    "options": [
+      "Nothing, because head restraints are only for comfort",
+      "Have it adjusted so that it supports the nape of his neck",
+      "Remove it to improve your view to the rear",
+      "Ask him to lean forward while you drive"
+    ],
+    "answer": 1,
+    "explanation": "Before driving, the driver must make sure that the head restraints of the driver and passengers support the nape. A restraint that is too low can make whiplash injuries worse in a rear-end collision.",
+    "ref": "RTA § 33(2) 7), § 30(3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-009",
+    "section": "vehicle_licence",
+    "q": "You borrow a car from a much taller friend. When must you adjust the seat and mirrors?",
+    "options": [
+      "At the first red light",
+      "Before you start driving",
+      "While driving, on a straight road",
+      "Only if the police ask you to"
+    ],
+    "answer": 1,
+    "explanation": "The driver must make sure before driving that the mirrors and seat are in the right position. Adjusting them on the move takes your attention and hands away from driving at the wrong moment.",
+    "ref": "RTA § 33(2) 4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-010",
+    "section": "vehicle_licence",
+    "q": "You are selling your car. A friend offers to turn back the odometer so that the car looks less used. What does the Act say?",
+    "options": [
+      "It is allowed if the car is older than 10 years",
+      "It is allowed after the engine has been repaired",
+      "Only car dealers are forbidden to do this",
+      "The owner must make sure the odometer reading is not changed to give a false impression"
+    ],
+    "answer": 3,
+    "explanation": "The owner and authorised user of a vehicle must ensure that the kilometrage reading is not changed to leave a false impression of how far the car has travelled. This applies to private owners too.",
+    "ref": "RTA § 72(4)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-011",
+    "section": "vehicle_licence",
+    "q": "May you fit your car with a device that warns you about police speed cameras by detecting their signals?",
+    "options": [
+      "Yes, if you use it only outside towns",
+      "Yes, if you switch it off near schools",
+      "No, devices that detect or interfere with speed measuring equipment are prohibited",
+      "Yes, but only in foreign-registered cars"
+    ],
+    "answer": 2,
+    "explanation": "A motor vehicle must not have equipment that detects or interferes with traffic supervision speed measuring equipment. Driving with such a device is punishable by a fine of up to 100 fine units.",
+    "ref": "RTA § 73(8), § 228",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-012",
+    "section": "vehicle_licence",
+    "q": "You have fitted a roof box. On the way you notice that one fixing has come loose and the box is moving. What must you do?",
+    "options": [
+      "Stop in a safe place and fix it, because accessories must not endanger others",
+      "Continue, but stay in the right lane",
+      "Continue slowly to your destination with the hazard lamps on",
+      "Take out the load inside it and drive on"
+    ],
+    "answer": 0,
+    "explanation": "The driver must make sure that accessories fitted in or on the vehicle do not endanger people or obstruct traffic, and must remove any danger they cause. A roof box that comes off at speed is a serious hazard to the drivers behind you.",
+    "ref": "RTA § 33(2) 8¹)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-013",
+    "section": "vehicle_licence",
+    "q": "You are carrying long metal sheets with sharp edges in your van. How should they be placed, according to the Act?",
+    "options": [
+      "Secured so that they cannot shift, with the sharp edges facing backwards",
+      "With the sharp edges facing forwards to protect the rear doors",
+      "Loose on the floor, so that they can slide when you brake",
+      "Standing upright against the backs of the seats, not tied down"
+    ],
+    "answer": 0,
+    "explanation": "Cargo must be placed so that it forms a whole, its centre of gravity is low, it cannot shift, and sharp edges face backwards. In hard braking, loads move forwards, so forward-facing sharp edges could injure the people in the cab.",
+    "ref": "RTA § 34(13¹)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-014",
+    "section": "vehicle_licence",
+    "q": "One of the ratchet straps you use to secure loads is torn and frayed. May you still use it?",
+    "options": [
+      "Yes, if you drive slowly",
+      "Yes, for loads lighter than 100 kg",
+      "Yes, if you use it together with a second strap",
+      "No, fastening equipment must be intact and strong enough to hold the load"
+    ],
+    "answer": 3,
+    "explanation": "The Act requires fastening equipment to be suitable, intact, in working order and strong enough to hold the cargo in place. A damaged strap can snap in a sharp turn or emergency stop.",
+    "ref": "RTA § 34(13²)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-015",
+    "section": "vehicle_licence",
+    "q": "You are carrying a tall load on a trailer and approach a low bridge with power lines nearby. What must you do?",
+    "options": [
+      "Drive under slowly and listen for contact",
+      "Make sure first that you can pass under it safely",
+      "Assume every bridge is high enough for car trailers",
+      "Pass under only at night, when traffic is light"
+    ],
+    "answer": 1,
+    "explanation": "Before passing under a bridge, overpass, power line or similar structure, the driver must always first make sure it is safe. Hitting a bridge or a power line can be deadly and can damage the structure.",
+    "ref": "RTA § 34(7)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-016",
+    "section": "vehicle_licence",
+    "q": "Five adults with luggage get into your car, and the boot is already full of heavy tools. Which limit must the loaded car not exceed?",
+    "options": [
+      "There is no mass limit for cars, only for trucks",
+      "The unladen mass of the car",
+      "The car's permissible maximum mass and registered axle loads",
+      "3,500 kg, whatever the car's own limit is"
+    ],
+    "answer": 2,
+    "explanation": "The laden mass must not exceed the vehicle's permissible maximum mass, and no axle may carry more than its registered load. An overloaded car brakes and steers worse and its tyres can fail.",
+    "ref": "RTA § 34(12), § 80(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-017",
+    "section": "vehicle_licence",
+    "q": "You are towing a broken-down car with a tow rope. A friend sits at the wheel of the towed car, and another friend wants to sit in its back seat. Is this allowed?",
+    "options": [
+      "No, passengers are never allowed in a towed car",
+      "Yes, even when nobody is at the wheel",
+      "Only if the passenger wears a reflective vest",
+      "Yes, passengers may travel in a towed car only when a driver is at its wheel"
+    ],
+    "answer": 3,
+    "explanation": "Passengers may be in a towed passenger car only if there is a driver at the wheel of the towed vehicle. Nobody may ride in a vehicle that is partly lifted onto the towing vehicle.",
+    "ref": "RTA § 62(8), § 62(9)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-018",
+    "section": "vehicle_licence",
+    "q": "You want to tow a car with a rigid tow bar (direct hitch). What is the maximum length of the tow bar?",
+    "options": [
+      "5 metres",
+      "8 metres",
+      "3 metres",
+      "10 metres"
+    ],
+    "answer": 0,
+    "explanation": "A direct hitch may not be longer than five metres. A flexible tow rope must leave five to eight metres between the vehicles. Chains are not allowed.",
+    "ref": "RTA § 62(4)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-019",
+    "section": "vehicle_licence",
+    "q": "Before you tow with a tow rope, what must you do with the rope?",
+    "options": [
+      "Make it as short as possible, under 3 metres",
+      "Wrap a chain inside it for extra strength",
+      "Mark its middle part so that it is clearly visible",
+      "Nothing, if it is a new rope"
+    ],
+    "answer": 2,
+    "explanation": "The middle of a flexible hitch must be marked so that it is clearly visible. Otherwise other road users, especially pedestrians and cyclists, may try to pass between the two cars and be caught by the rope.",
+    "ref": "RTA § 62(4)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-020",
+    "section": "vehicle_licence",
+    "q": "A friend asks you to tow two broken-down cars, one behind the other, with ropes. What does the Act say?",
+    "options": [
+      "It is allowed at up to 30 km/h",
+      "Towing more than one vehicle at a time is prohibited",
+      "It is allowed only outside built-up areas",
+      "It is allowed if both towed cars have drivers"
+    ],
+    "answer": 1,
+    "explanation": "Towing more than one motor vehicle at a time is prohibited. A chain of towed cars is very hard to control when braking and turning.",
+    "ref": "RTA § 62(10) 5)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-021",
+    "section": "vehicle_licence",
+    "q": "Your friend's motorcycle has broken down. May you tow it behind your car with a rope?",
+    "options": [
+      "Yes, if the rider stays on it",
+      "No, two-wheeled vehicles must not be towed",
+      "Yes, at up to 50 km/h",
+      "Yes, with a rope of 5–8 metres"
+    ],
+    "answer": 1,
+    "explanation": "A two-wheeled vehicle must not be towed or used for towing. A rider pulled by a rope can easily lose balance and fall in front of following traffic. Use a trailer or a recovery vehicle instead.",
+    "ref": "RTA § 62(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-022",
+    "section": "vehicle_licence",
+    "q": "You have held a full category B licence for three years. May you ride a 125 cc subcategory A1 motorcycle in Estonia?",
+    "options": [
+      "Yes, at once, without any training",
+      "No, never without a separate A1 test",
+      "Yes, but only after completing the required training, which must be entered in the register",
+      "Only if you are older than 24"
+    ],
+    "answer": 2,
+    "explanation": "A category B holder may drive A1 motorcycles after holding a B licence for at least two years and completing the required training, recorded in the motor register. Time with a provisional licence does not count towards the two years.",
+    "ref": "RTA § 94(4) 1), § 94(4¹), § 94(4³)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-023",
+    "section": "vehicle_licence",
+    "q": "From what age may a person start driving lessons and driving practice in a category B car?",
+    "options": [
+      "14 years",
+      "16 years",
+      "17 years",
+      "15.5 years"
+    ],
+    "answer": 3,
+    "explanation": "Driving lessons and driving practice for category B may start at 15.5. A full right to drive category B is granted from 18, and the limited right to drive from 16 to 17 under strict conditions.",
+    "ref": "RTA § 103(2) 2), § 103(1) 7)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-024",
+    "section": "vehicle_licence",
+    "q": "A 17-year-old has the limited right to drive a category B car. Who may sit next to her while she drives?",
+    "options": [
+      "Her guardian, or someone the guardian authorised in writing (B licence for 2+ years, sober)",
+      "Any adult passenger who holds a driving licence",
+      "Any person over 18 with a provisional licence",
+      "Nobody, because she may drive alone in daylight"
+    ],
+    "answer": 0,
+    "explanation": "With the limited right to drive (age 16–17) a person must be accompanied by a legal guardian or a person authorised by them in writing. The companion must have held a B licence for at least two years and must not be intoxicated or over the alcohol limit. Time with a provisional or limited licence does not count. The car must show novice driver badges.",
+    "ref": "RTA § 95(2), § 95(4), § 95(5)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-025",
+    "section": "vehicle_licence",
+    "q": "Your uncle wants to be your personal driving supervisor for driving practice. You are 25. For how long must he have held a category B driving licence?",
+    "options": [
+      "At least 5 years",
+      "At least 2 years",
+      "At least 1 year",
+      "At least 10 years"
+    ],
+    "answer": 0,
+    "explanation": "A personal driving supervisor must have held a licence for the category for at least five years and must have no penalty in force for drink-driving or for violations punishable by withdrawal. He also needs a supervisor's certificate from the Transport Administration.",
+    "ref": "RTA § 109(2) 1)–3)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-026",
+    "section": "vehicle_licence",
+    "q": "What must be displayed on a car that is used for driving practice with a personal driving supervisor?",
+    "options": [
+      "A novice driver's badge on the rear only",
+      "A yellow flashing lamp on the roof",
+      "A driving-practice vehicle sign, visible from the front and the back",
+      "Nothing, if the supervisor sits next to the learner"
+    ],
+    "answer": 2,
+    "explanation": "A vehicle used for driving practice must show the sign of a vehicle for driving practice, visible from the front and the back. Other drivers can then expect mistakes and keep more distance.",
+    "ref": "RTA § 109(6)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-027",
+    "section": "vehicle_licence",
+    "q": "You hold a provisional licence and have finished the final stage of training, but you have a penalty in force for a traffic violation. How do you get your full licence?",
+    "options": [
+      "Automatically after two years",
+      "By passing the theory test",
+      "By passing both the theory and the driving test",
+      "Only after five more years"
+    ],
+    "answer": 1,
+    "explanation": "Without penalties in the last 12 months you would get a full licence without tests. If a penalty is in force, you must first pass the theory test. If your right to drive was withdrawn, the provisional licence is revoked instead.",
+    "ref": "RTA § 106(4), § 106(5)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-028",
+    "section": "vehicle_licence",
+    "q": "You are 40 years old and have a category B licence. How often must you normally pass a medical examination?",
+    "options": [
+      "Every five years",
+      "Every year",
+      "Never after your first licence",
+      "Once every ten years, when you replace your licence"
+    ],
+    "answer": 3,
+    "explanation": "A B licence is valid for ten years, and the medical examination is done once every ten years when it is replaced. Drivers over 65 must be examined every five years, and a doctor may order more frequent checks.",
+    "ref": "RTA § 101(3), § 101(4), § 97(7)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-029",
+    "section": "vehicle_licence",
+    "q": "Your driving licence expired last week and you have not renewed it yet. May you drive?",
+    "options": [
+      "Yes, there is a three-month grace period",
+      "Yes, if you carry your ID card",
+      "Yes, but only inside Estonia",
+      "No, your right to drive is suspended until you renew the licence"
+    ],
+    "answer": 3,
+    "explanation": "When a driving licence expires, the right to drive is suspended from the next day. Carrying an ID card only replaces carrying a valid licence; it does not replace having one. The same happens when the date for your next medical examination arrives without a new certificate.",
+    "ref": "RTA § 124(3) 1), § 124(6)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-030",
+    "section": "vehicle_licence",
+    "q": "Your right to drive was withdrawn as a penalty for eight months. What must you do to get it back after the penalty ends?",
+    "options": [
+      "Pass both the theory test and the driving test",
+      "Pass the theory test",
+      "Nothing, because it comes back automatically",
+      "Repeat the full driving course"
+    ],
+    "answer": 1,
+    "explanation": "After a withdrawal of six to twelve months, the right to drive is restored once you pass the theory test. If the withdrawal lasted 12 months or longer, both the theory and the driving test are required.",
+    "ref": "RTA § 129(1), § 129(2)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-031",
+    "section": "vehicle_licence",
+    "q": "You passed the driving test today, but your provisional licence card is not ready yet. Which is correct?",
+    "options": [
+      "You may drive in Estonia, proven by register data, with novice driver badges on the car",
+      "You may not drive until you receive the card",
+      "You may drive anywhere in the EU without the card",
+      "You may drive, and the badges are not needed until the card arrives"
+    ],
+    "answer": 0,
+    "explanation": "For a short period after the test results are registered, your right to drive is proven by the motor register data, and only in Estonia. A novice driver's badge must already be displayed on the front and rear of the car.",
+    "ref": "RTA § 106(2), § 106(3), § 96(7)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-032",
+    "section": "vehicle_licence",
+    "q": "Your licence has a special condition that you must wear glasses when driving. Today you forgot your glasses. May you drive?",
+    "options": [
+      "Yes, in daylight",
+      "Yes, for short trips",
+      "No, you must follow the special condition of your right to drive",
+      "Yes, if your passenger has a licence"
+    ],
+    "answer": 2,
+    "explanation": "A doctor may set a special condition, such as wearing glasses, and driving is prohibited if it is not met. Poor vision means you see hazards too late.",
+    "ref": "RTA § 101(7), § 70(3)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-033",
+    "section": "vehicle_licence",
+    "q": "The seat belt for the middle rear seat of your car is broken. A friend wants to sit there for a short trip. What does the Act say?",
+    "options": [
+      "You must not carry a passenger there, because they cannot wear a seat belt",
+      "It is fine for short trips in town",
+      "It is fine if the friend holds on tightly",
+      "Only children may sit there"
+    ],
+    "answer": 0,
+    "explanation": "The driver must not carry a passenger who is not wearing a seat belt, except in an emergency. In a crash an unbelted rear passenger can be thrown forward and injure the people in front too. Get the belt repaired.",
+    "ref": "RTA § 33(11) 4), § 33(2) 6), § 30(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-034",
+    "section": "vehicle_licence",
+    "q": "Your friend has a provisional driving licence. Can she be your personal driving supervisor?",
+    "options": [
+      "Yes, if she has been driving for one year",
+      "Yes, if she is over 21",
+      "Yes, if the car shows a novice driver badge",
+      "No, a holder of a provisional licence cannot get a supervisor's certificate"
+    ],
+    "answer": 3,
+    "explanation": "The Act says a personal driving supervisor's certificate is not given to a person who holds a provisional driving licence. The supervisor must also have held a licence for at least five years.",
+    "ref": "RTA § 109(4), § 109(2) 1)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "vehicle_licence-035",
+    "section": "vehicle_licence",
+    "q": "You are 17 and want to do driving practice outside driving-school lessons. Who may be your personal driving supervisor?",
+    "options": [
+      "Any adult with five years of driving experience",
+      "Only your legal guardian, if they meet the supervisor requirements",
+      "Any driving-school student",
+      "Your older brother with a provisional licence"
+    ],
+    "answer": 1,
+    "explanation": "If the learner is under 18, only a legal guardian may be the personal driving supervisor. The guardian must also meet all the requirements, including five years with a licence and a valid supervisor's certificate.",
+    "ref": "RTA § 109(5), § 109(2)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  }
+]

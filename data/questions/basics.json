@@ -1,0 +1,597 @@
+[
+ {
+  "id": "basics-001",
+  "section": "basics",
+  "q": "You are driving on a two-lane road. A delivery van is parked in your lane, so you move partly into the oncoming lane to get around it. What does the Road Traffic Act call this?",
+  "options": [
+   "Overtaking",
+   "Passing",
+   "Rounding",
+   "Changing traffic lines"
+  ],
+  "answer": 2,
+  "explanation": "Moving past a standing vehicle or another obstacle by leaving your own lane is called rounding. Overtaking is only about moving past vehicles that are driving. The difference matters, because some rules (for example, at road works) allow rounding where overtaking is banned.",
+  "ref": "RTA § 2 101), 44)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-002",
+  "section": "basics",
+  "q": "You are in the left lane of a road with two lanes in your direction. You go faster than the cars in the right lane and move past them without changing lanes. What is this called?",
+  "options": [
+   "Passing",
+   "Overtaking",
+   "Rounding",
+   "Changing lanes"
+  ],
+  "answer": 0,
+  "explanation": "Moving past driving vehicles without leaving your own lane is called passing. Overtaking means you leave your lane to move past them. Moving past an oncoming vehicle is also called passing.",
+  "ref": "RTA § 2 44), 45)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-003",
+  "section": "basics",
+  "q": "You drive towards the west in the late afternoon. The low sun is in your eyes and you cannot see the road well. How does the Act describe this situation?",
+  "options": [
+   "Limited visibility",
+   "Night-time",
+   "A traffic hazard",
+   "Poor visibility"
+  ],
+  "answer": 3,
+  "explanation": "Sun glare is one of the causes of poor visibility listed in the Act, like fog, rain or snow. Limited visibility is caused by the road itself, for example a bend or a hill crest. In both cases you must slow down so that you can still stop in time.",
+  "ref": "RTA § 2 10); § 50(3) 2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-004",
+  "section": "basics",
+  "q": "You borrow a car from a much taller friend. Before you drive off, what must you do?",
+  "options": [
+   "Only check the fuel level",
+   "Adjust the seat, the mirrors and the head restraint for yourself",
+   "Nothing, if the car is roadworthy",
+   "Adjust them later, at the first red light"
+  ],
+  "answer": 1,
+  "explanation": "Before driving, the driver must make sure that the seat and the mirrors are in the right position, and that the head restraint supports the back of the head. If you sit wrongly, you see less and you cannot react well. A head restraint that is too low does not protect your neck in a rear-end crash.",
+  "ref": "RTA § 33(2) 4), 7)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-005",
+  "section": "basics",
+  "q": "Which of these is a 'manoeuvre' under the Road Traffic Act?",
+  "options": [
+   "Slowing down in your lane",
+   "Changing lanes",
+   "Stopping at a red light",
+   "Driving straight through an intersection"
+  ],
+  "answer": 1,
+  "explanation": "The Act defines a manoeuvre as any turn, change of lanes or rounding. Before any manoeuvre, you must make sure it is safe and does not obstruct or endanger others, and you must signal in good time.",
+  "ref": "RTA § 2 37); § 33(2) 8)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-006",
+  "section": "basics",
+  "q": "A man walks along the edge of the road and pushes his bicycle. For traffic rules, what is he?",
+  "options": [
+   "A cyclist",
+   "A driver",
+   "A passenger",
+   "A pedestrian"
+  ],
+  "answer": 3,
+  "explanation": "The Act says that a person walking a cycle without power is a pedestrian. He follows pedestrian rules, and you treat him as a pedestrian. Give him enough space, because a bike can swing sideways.",
+  "ref": "RTA § 2 13)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-007",
+  "section": "basics",
+  "q": "The car is moving. The driver lets go of the steering wheel, and the passenger in the front seat steers. Who is driving the car under the Act?",
+  "options": [
+   "Both: the person in the driver's seat and the passenger who steers",
+   "Only the person in the driver's seat",
+   "Only the passenger who steers",
+   "Nobody, because nobody is steering and using the pedals at the same time"
+  ],
+  "answer": 0,
+  "explanation": "Any activity of a person in the driver's seat of a moving car counts as driving. A person who is not in the driver's seat but changes the direction or speed with the controls is also driving. Both are responsible, and this behaviour is very dangerous.",
+  "ref": "RTA § 2 41)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-008",
+  "section": "basics",
+  "q": "You pull out of a side road. A car on the main road has to brake hard and swerve to avoid you. What have you done?",
+  "options": [
+   "Nothing wrong, because there was no collision",
+   "Only made a manoeuvre, which is allowed",
+   "Created a traffic hazard and failed to give way",
+   "Only forced the other car to pass you"
+  ],
+  "answer": 2,
+  "explanation": "Giving way means that you must not move if it would make other road users suddenly change their direction or speed. A situation like this is called a traffic hazard. It does not matter that nobody crashed. The other driver's sudden braking shows you did not give way.",
+  "ref": "RTA § 2 1), 31)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-009",
+  "section": "basics",
+  "q": "You are stuck in slow traffic. Your passenger wants to open the door and jump out while the car is still rolling slowly. What is the rule?",
+  "options": [
+   "It is allowed below 5 km/h",
+   "It is allowed if the passenger looks back first",
+   "Passengers may get in or out only when the vehicle is standing",
+   "It is allowed on the pavement side"
+  ],
+  "answer": 2,
+  "explanation": "Getting into or out of a vehicle is allowed only when it is standing, and doors must not be opened before the vehicle has stopped. A moving car can knock the person over, and the open door can hit a cyclist or a motorcyclist passing the queue.",
+  "ref": "RTA § 29(1), (2)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-010",
+  "section": "basics",
+  "q": "A mattress falls from your roof rack onto the carriageway of a busy road. What must you do?",
+  "options": [
+   "Take all measures you can to remove the danger or reduce it, and inform the police if needed",
+   "Drive on, because the road owner must clear the road",
+   "Wait in your car until the police arrive",
+   "Only call your insurance company"
+  ],
+  "answer": 0,
+  "explanation": "Anyone who causes a danger must take all measures in their power to remove it or reduce its harmful effects. If necessary, the police must be told. First make yourself and the place visible (hazard lights, safety vest, warning triangle). Then remove the object if you can do it safely.",
+  "ref": "RTA § 14(7); § 61(1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-011",
+  "section": "basics",
+  "q": "A police officer at a broken traffic light waves you forward, but the traffic light in front of you is red. What do you do?",
+  "options": [
+   "Wait for the green light",
+   "Drive only if there is no other traffic",
+   "Ask the officer to switch off the traffic light",
+   "Follow the officer and drive on carefully"
+  ],
+  "answer": 3,
+  "explanation": "A road user must follow a traffic controller even if the instruction is different from a traffic light or other traffic control device. The only exception is if it would endanger people, property or the environment. So you drive on carefully when the officer tells you to.",
+  "ref": "RTA § 16(3)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-012",
+  "section": "basics",
+  "q": "Which of these tools may a traffic controller use to give directions?",
+  "options": [
+   "A green flag",
+   "A black-and-white striped baton",
+   "A yellow flashing torch",
+   "A blue reflective disk"
+  ],
+  "answer": 1,
+  "explanation": "Traffic control directions are given by a black-and-white striped baton, a red reflective disk, a disk with the 'closed to all vehicles' sign (or words such as 'Rescue' or 'Roadwork'), or by hand. Learn these so you recognise a controller quickly.",
+  "ref": "RTA § 10(8), (9)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-013",
+  "section": "basics",
+  "q": "A slow funeral procession is moving on the road in front of you. There is a gap between two of its cars. What do you do?",
+  "options": [
+   "Drive into the gap to move forward faster",
+   "Do not cut into the procession; wait or pass it only where safe",
+   "Sound the horn so that the cars move apart",
+   "Overtake each car one by one, using the gaps"
+  ],
+  "answer": 1,
+  "explanation": "Road users must not obstruct a funeral or other procession, a group of children with adults, or a motorcade escorted by a traffic controller. Cutting into the line breaks the group and can cause a collision. Be patient.",
+  "ref": "RTA § 16(4)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-014",
+  "section": "basics",
+  "q": "At a crash scene, an ambulance crew member in high-visibility clothing signals you to stop. Must you obey?",
+  "options": [
+   "No, only police officers may stop traffic",
+   "Only if they show a police document",
+   "No, but you should slow down",
+   "Yes, ambulance crew may direct traffic at accident scenes to protect victims and themselves"
+  ],
+  "answer": 3,
+  "explanation": "The Act lets ambulance crew members control traffic at traffic accident scenes to keep the victims and the crew safe. Road users must follow a traffic controller's directions. Passing an accident scene too fast is very dangerous for the people working there.",
+  "ref": "RTA § 8(3) 11); § 16(2)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-015",
+  "section": "basics",
+  "q": "A two-way road has no centre line. Which part of the carriageway is your side?",
+  "options": [
+   "The right half, up to an imaginary centre line",
+   "Any part, because there is no line",
+   "The right third of the road",
+   "The part nearest to the pavement only"
+  ],
+  "answer": 0,
+  "explanation": "On a two-way carriageway, your side is the right part. If there is no line or other device on the left, the border is an imaginary centre line. Outside built-up areas, keep as close to the right edge as is safe.",
+  "ref": "RTA § 2 60); § 45(7)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-016",
+  "section": "basics",
+  "q": "A wide road has no lane markings. Can it still have lanes under the Act?",
+  "options": [
+   "No, lanes exist only where they are marked",
+   "Only if signs show the number of lanes",
+   "Yes, a lane is any strip wide enough for one line of cars, with or without markings",
+   "Only on motorways"
+  ],
+  "answer": 2,
+  "explanation": "The Act says a lane is a strip of the carriageway wide enough for one moving line of cars, whether or not it is marked. So lane rules, such as keeping to your lane and giving way when changing lanes, still apply on wide unmarked roads.",
+  "ref": "RTA § 2 76)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-017",
+  "section": "basics",
+  "q": "You reverse out of a driveway. A cyclist comes along the street behind you. Who must give way?",
+  "options": [
+   "The cyclist, because cycles must give way to cars",
+   "The one who comes from the right",
+   "You must give way, because you are reversing",
+   "Nobody, if you switch on hazard lights"
+  ],
+  "answer": 2,
+  "explanation": "When you reverse, you must give way to all other road users. Your view behind the car is limited, so reverse slowly and ask someone to help you if needed.",
+  "ref": "RTA § 17(5) 6); § 49(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-018",
+  "section": "basics",
+  "q": "Your passenger keeps showing you videos on their phone and grabbing your arm while you drive. What does the Act say?",
+  "options": [
+   "A passenger must not distract the driver while the vehicle is moving",
+   "Passengers may do anything; only the driver has duties",
+   "It is allowed if you keep your eyes on the road",
+   "It is only forbidden on motorways"
+  ],
+  "answer": 0,
+  "explanation": "The Act gives passengers a duty too: they must not act in a way that distracts the driver while the vehicle is moving. As the driver, ask them to stop, or stop the car in a safe place.",
+  "ref": "RTA § 28",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-019",
+  "section": "basics",
+  "q": "The traffic controller has stood with arms out to the sides and has now lowered them. You are coming towards the controller's back. What does this mean for you?",
+  "options": [
+   "You may go straight ahead",
+   "You may turn right only",
+   "You may go in any direction",
+   "Stop"
+  ],
+  "answer": 3,
+  "explanation": "After the controller has shown the outstretched-arms gesture and lowered the arms, it is a stop signal for drivers in front of or behind the controller. Drivers coming from the controller's sides are not stopped by this gesture.",
+  "ref": "RTA § 10(2)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-020",
+  "section": "basics",
+  "q": "At road works, a worker in a high-visibility vest holds up a round disk with the word 'Roadwork' on it towards you. What is this?",
+  "options": [
+   "Just a warning sign, which you may ignore",
+   "A traffic controller's signal that you must follow",
+   "An advertisement for the road company",
+   "A sign that only applies to trucks"
+  ],
+  "answer": 1,
+  "explanation": "People chosen by the road owner may control traffic at road works. They may use a disk with words for their job on it, such as 'Roadwork'. Road users must follow traffic controllers' directions.",
+  "ref": "RTA § 8(3) 8); § 10(8), (9); § 16(2)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-021",
+  "section": "basics",
+  "q": "Which of these people may lawfully direct traffic, after the required training?",
+  "options": [
+   "Any adult wearing a reflective vest",
+   "A railway worker at a level crossing",
+   "A shop owner in front of their shop",
+   "A taxi driver at a taxi stop"
+  ],
+  "answer": 1,
+  "explanation": "Police officers control traffic, and the Act lists other people who may do so within their area, for example railway workers on level crossings, rescuers, and people at road works. A vest alone does not make someone a traffic controller.",
+  "ref": "RTA § 8(3)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-022",
+  "section": "basics",
+  "q": "How can you recognise a traffic controller?",
+  "options": [
+   "They always stand on a raised platform",
+   "They always use a whistle",
+   "They always carry a red flag",
+   "They wear high-visibility warning clothing or a uniform"
+  ],
+  "answer": 3,
+  "explanation": "A traffic controller must wear high-visibility warning clothing or a uniform. In urgent, short situations, a safety vest may be used instead. A whistle, baton or disk may be used, but they are not required.",
+  "ref": "RTA § 9(1), (2)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-023",
+  "section": "basics",
+  "q": "You live in Estonia, but you only have a Latvian driving licence. You have your Estonian ID card with you. Must you carry your driving licence while driving in Estonia?",
+  "options": [
+   "Yes, because only an Estonian licence can be replaced by an ID document",
+   "No, an ID card always replaces any driving licence",
+   "No, the police can check foreign licences in the register",
+   "Only when you drive outside built-up areas"
+  ],
+  "answer": 0,
+  "explanation": "With an identity document, you do not need to carry a driving licence issued in Estonia. This exception does not cover foreign licences. A driver with a foreign licence must carry the licence itself.",
+  "ref": "RTA § 88(1), (2)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-024",
+  "section": "basics",
+  "q": "You drive your friend's car. The friend is the registered owner and sits next to you. You have your ID card. Must you carry the car's registration certificate?",
+  "options": [
+   "Yes, always",
+   "Yes, unless the car is less than three years old",
+   "No, because the owner is a passenger in the car",
+   "No, but only inside built-up areas"
+  ],
+  "answer": 2,
+  "explanation": "If you carry an identity document, you do not need the registration certificate when the owner, authorised user or user is a passenger in the vehicle. If the owner was not in the car and you were not in the register, you would need the certificate or a copy.",
+  "ref": "RTA § 88(3)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-025",
+  "section": "basics",
+  "q": "The police have stopped your car. Your passenger wants to get out to smoke while the officer checks your documents. What is correct?",
+  "options": [
+   "Passengers may always get out",
+   "The passenger may get out if they stay next to the car",
+   "The passenger must stay seated unless the officer allows or asks them to get out",
+   "Only the driver must stay seated"
+  ],
+  "answer": 2,
+  "explanation": "When a traffic supervisor stops a vehicle, both the driver and the passengers must stay in their seats. They may leave the vehicle only when the supervisor allows or asks them to. Getting out unexpectedly next to traffic is also dangerous.",
+  "ref": "RTA § 38(3)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-026",
+  "section": "basics",
+  "q": "A passenger in the back seat refuses to fasten the seat belt and says it is only a short trip. What does the law say?",
+  "options": [
+   "You must not drive with a passenger who does not wear a seat belt",
+   "It is the passenger's own responsibility, so you may drive",
+   "Seat belts are only required in the front seats",
+   "You may drive if you stay below 50 km/h"
+  ],
+  "answer": 0,
+  "explanation": "The driver must make sure all passengers use their safety equipment, and must not carry a passenger without a seat belt (except in an emergency). In a crash, an unbelted rear passenger can be thrown forward and hurt the people in the front seats.",
+  "ref": "RTA § 33(2) 6), (11) 4); § 30(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-027",
+  "section": "basics",
+  "q": "You are driving and want to type a new address into your navigation device. What is the safe and legal choice?",
+  "options": [
+   "Type with one hand while driving slowly",
+   "Type it while you wait at a red light, even if the light may change",
+   "Ask the passenger to hold the wheel while you type",
+   "Stop in a safe place first, then enter the address"
+  ],
+  "answer": 3,
+  "explanation": "The driver must not do anything that reduces their ability to drive or to understand the traffic around them. Typing takes your eyes and mind away from the road for several seconds. Enter the address before you start or after stopping in a safe place.",
+  "ref": "RTA § 33(11) 1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-028",
+  "section": "basics",
+  "q": "You notice that your car is leaking oil onto the road. What does the law say?",
+  "options": [
+   "You may drive if the leak is small",
+   "You must not drive a vehicle with a leak that pollutes the environment",
+   "You may drive until the next roadworthiness test",
+   "It only matters if the police see it"
+  ],
+  "answer": 1,
+  "explanation": "The driver must not drive a vehicle with a leak that contaminates the environment. Oil on the road is also slippery and dangerous for motorcyclists and cyclists. Get the leak repaired.",
+  "ref": "RTA § 13(4)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-029",
+  "section": "basics",
+  "q": "You want to wash your car at a lake. Where is this allowed?",
+  "options": [
+   "In shallow water, if you use no soap",
+   "Not in the water and not closer than 10 metres to the waterline",
+   "Anywhere on the shore",
+   "Not closer than 2 metres to the waterline"
+  ],
+  "answer": 1,
+  "explanation": "Motor vehicles must not be washed in bodies of water or on the shore closer than 10 metres to the waterline. Dirt, oil and soap would flow straight into the water.",
+  "ref": "RTA § 13(2)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-030",
+  "section": "basics",
+  "q": "You are waiting on a side road and must give way. You flash your headlights at a car on the main road and then pull out, but the car does not slow down. Who is at fault?",
+  "options": [
+   "The other driver, because you warned them",
+   "Nobody, because both drivers signalled",
+   "The other driver, because flashing means they must stop",
+   "You, because flashing or sounding the horn does not give you priority"
+  ],
+  "answer": 3,
+  "explanation": "Giving a warning signal does not give the driver the right of way. You may flash your lights only to get attention. You still had to give way, so pulling out was wrong.",
+  "ref": "RTA § 39(4), (5)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": null
+ },
+ {
+  "id": "basics-031",
+  "section": "basics",
+  "q": "Under the Road Traffic Act, which of these persons is a road user?",
+  "options": [
+   "A pedestrian",
+   "A passenger sitting in a bus",
+   "A person waiting inside a parked car as a passenger",
+   "A passenger in a taxi"
+  ],
+  "answer": 0,
+  "explanation": "The Act defines a road user as a person who takes part in traffic as a pedestrian or a driver. A passenger is a person who uses a vehicle for travel but is not the driver, so passengers are not road users in this sense. They still have their own duties, such as wearing seat belts.",
+  "ref": "RTA § 2 27), 79)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-032",
+  "section": "basics",
+  "q": "Is an electric scooter (a personal light electric vehicle) a motor vehicle under the Road Traffic Act?",
+  "options": [
+   "Yes, every vehicle with a motor is a motor vehicle",
+   "Yes, if it can go faster than 6 km/h",
+   "No, it is not a motor vehicle",
+   "Only when it is ridden on the carriageway"
+  ],
+  "answer": 2,
+  "explanation": "The Act says that cycles, personal light electric vehicles, light mopeds and some other vehicles are not motor vehicles. They have their own rules. As a driver, remember that their riders are vulnerable and can be fast and hard to see.",
+  "ref": "RTA § 2 40), 211)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-033",
+  "section": "basics",
+  "q": "Your car's engine suddenly fails on the road and you cannot drive any further. What does the Act call the halt that follows?",
+  "options": [
+   "Standing",
+   "Parking",
+   "An emergency stopping",
+   "Stopping with the traffic flow"
+  ],
+  "answer": 2,
+  "explanation": "Emergency stopping means that you bring a vehicle to a halt because continuing is dangerous or technically impossible. After an emergency stop you must make the car visible to others, for example with hazard lights and a warning triangle.",
+  "ref": "RTA § 2 12); § 39(6) 3)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-034",
+  "section": "basics",
+  "q": "A person is riding a horse along the edge of a country road. What is the rider under the Act?",
+  "options": [
+   "A driver",
+   "A pedestrian",
+   "A passenger",
+   "Not a road user at all"
+  ],
+  "answer": 0,
+  "explanation": "Under the Act, a driver is a person who drives a vehicle or guides animals on a road, and riding animals is part of traffic. So a horse rider has driver duties. When you pass a horse, slow down and give plenty of space, because horses can be frightened easily.",
+  "ref": "RTA § 2 19), 28)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": null
+ },
+ {
+  "id": "basics-035",
+  "section": "basics",
+  "q": "A police officer uses a hand gesture that is not one of the standard signals and tells you to move into the right lane. What should you do?",
+  "options": [
+   "Ignore it, because only the standard signals are valid",
+   "Continue and ask the officer later",
+   "Follow only if a road sign shows the same thing",
+   "Follow the instruction, because controllers may use other gestures and spoken instructions"
+  ],
+  "answer": 3,
+  "explanation": "Traffic controllers may use other gestures or spoken instructions as long as they are easy to understand. The road user must follow them. Controllers may also use a whistle or another device.",
+  "ref": "RTA § 10(4); § 8(2); § 16(2)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": null
+ }
+]

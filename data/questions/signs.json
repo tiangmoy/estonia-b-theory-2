@@ -1,0 +1,852 @@
+[
+ {
+  "id": "signs-001",
+  "section": "signs",
+  "q": "You approach an intersection with this sign. The traffic lights there are only flashing amber. What do you do?",
+  "options": [
+   "Drive on, because traffic lights rule over signs",
+   "Wait until the lights show green",
+   "Stop completely and give way, as the sign says",
+   "Slow down and go if the road looks clear, without stopping"
+  ],
+  "answer": 2,
+  "explanation": "This is the STOP sign. A flashing amber traffic light means that the intersection is unregulated, so the priority signs apply. You must stop fully, even if the road seems clear, and then give way.",
+  "ref": "RTA § 7(4); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "stop"
+ },
+ {
+  "id": "signs-002",
+  "section": "signs",
+  "q": "You are the second car in a queue at this sign. The car in front stopped at the line and has now driven off. What must you do?",
+  "options": [
+   "Move up to the line and stop there yourself before you go",
+   "Drive through without stopping, because the car in front already stopped",
+   "Stop only if a car is coming",
+   "Slow down at the line and go"
+  ],
+  "answer": 0,
+  "explanation": "This is the STOP sign. The rule applies to every vehicle, not only to the first one in the queue. Each driver must stop at the line (or where they can see the crossing road), check, and then give way.",
+  "ref": "Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "stop"
+ },
+ {
+  "id": "signs-003",
+  "section": "signs",
+  "q": "You are at this sign. A parked truck blocks your view of the crossing road. What is the safest way to continue?",
+  "options": [
+   "Drive quickly across, so you spend less time on the crossing road",
+   "Sound the horn and drive out",
+   "Stop at the sign and then drive out without looking",
+   "Move forward slowly until you can see, ready to stop at once"
+  ],
+  "answer": 3,
+  "explanation": "This is the give way sign. If you cannot see the crossing traffic, you cannot know whether you need to give way. Move forward very slowly until you can see clearly, and be ready to stop. Driving out quickly 'blind' is a common cause of side collisions.",
+  "ref": "RTA § 18(1); § 56(1); Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "give_way"
+ },
+ {
+  "id": "signs-004",
+  "section": "signs",
+  "q": "This sign stands at the side road where you are waiting. A car on the main road has its right indicator flashing as it comes towards your road. What do you do?",
+  "options": [
+   "Pull out at once, because the car will turn",
+   "Wait until the car really starts to turn before you pull out",
+   "Flash your lights so that it turns faster",
+   "Pull out if the car is still more than 20 metres away"
+  ],
+  "answer": 1,
+  "explanation": "This is the give way sign, so you must let the car on the main road go first. An indicator only shows what the driver plans to do. The driver may have forgotten to switch it off or may want to stop after the junction. Wait until the car actually turns and slows down.",
+  "ref": "RTA § 17(1); Safe driving practice",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "give_way"
+ },
+ {
+  "id": "signs-005",
+  "section": "signs",
+  "q": "Why does this sign have its special shape?",
+  "options": [
+   "Because it is a warning sign",
+   "So drivers can recognise it even from behind or when it is covered with snow",
+   "Because it only applies at night",
+   "Because it is a temporary sign"
+  ],
+  "answer": 1,
+  "explanation": "The give way sign is a triangle with one point down. No other sign has this shape. Drivers on the other roads can recognise it from behind, and you can recognise it even when snow covers its surface. Normal warning signs have the point up.",
+  "ref": "Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": "give_way"
+ },
+ {
+  "id": "signs-006",
+  "section": "signs",
+  "q": "You are driving on a road with this sign. A car on the side road drives up to the junction quickly, and you cannot tell if it will stop. What do you do?",
+  "options": [
+   "Keep your speed, because you have priority",
+   "Sound the horn and speed up",
+   "Move to the oncoming lane to go around it",
+   "Slow down and be ready to brake"
+  ],
+  "answer": 3,
+  "explanation": "This is the priority road sign. You have priority, but the Act still asks everyone to be careful and to prevent danger. If another driver makes a mistake, you must try to avoid a crash. Slowing down early costs very little.",
+  "ref": "RTA § 14(2), (7); § 56(1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "priority_road"
+ },
+ {
+  "id": "signs-007",
+  "section": "signs",
+  "q": "You are on a road with this sign and want to turn left at the next intersection. An oncoming car on the same road goes straight ahead. Who goes first?",
+  "options": [
+   "The oncoming car",
+   "You, because you are on a priority road",
+   "The car that reaches the intersection first",
+   "You, if you signalled first"
+  ],
+  "answer": 0,
+  "explanation": "This is the priority road sign. Both you and the oncoming car are on the priority road. When you turn left, you must give way to oncoming traffic that goes straight or turns right.",
+  "ref": "RTA § 17(5) 3)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "priority_road"
+ },
+ {
+  "id": "signs-008",
+  "section": "signs",
+  "q": "You are outside a built-up area on a road with this sign. In the daytime you want to stop briefly on the right shoulder to let a passenger out. Visibility is good. Is this allowed?",
+  "options": [
+   "No, every halt is banned on this road",
+   "Yes, but only at night",
+   "Yes, only parking on the carriageway is banned here, not a short stop for passengers",
+   "No, you must use the oncoming shoulder"
+  ],
+  "answer": 2,
+  "explanation": "This is the priority road sign. Outside built-up areas, parking on the carriageway of a priority road is banned. Standing to let passengers in or out is a different thing and is allowed on the right shoulder if no other rule forbids it. Remember that at night outside built-up areas you may stand only in a car park or rest area.",
+  "ref": "RTA § 21(4) 5); § 20(7), (8); § 2 49), 52)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "priority_road"
+ },
+ {
+  "id": "signs-009",
+  "section": "signs",
+  "q": "You have just passed this sign. At the next intersection there are no signs, both roads are asphalt, and a car comes from your right. Who goes first?",
+  "options": [
+   "You, because you were on a priority road before",
+   "You, because you are going straight",
+   "The car from the right",
+   "The car that drives faster"
+  ],
+  "answer": 2,
+  "explanation": "This is the end of priority road sign. After it, your road is no longer a priority road. At an intersection of equal roads without signs, you give way to the vehicle on your right.",
+  "ref": "RTA § 17(5) 5); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "end_priority_road"
+ },
+ {
+  "id": "signs-010",
+  "section": "signs",
+  "q": "You see this sign at a narrow bridge. An oncoming car has already driven onto the bridge and is halfway across. What do you do?",
+  "options": [
+   "Wait and let it finish crossing",
+   "Drive onto the bridge, because you have priority",
+   "Flash your lights until it reverses",
+   "Drive onto the bridge slowly and let the other driver decide"
+  ],
+  "answer": 0,
+  "explanation": "This sign gives you priority over oncoming traffic on the narrow section. But you must never create danger. If the oncoming car is already on the bridge, the only safe choice is to wait.",
+  "ref": "RTA § 14(2), (7); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "priority_over_oncoming"
+ },
+ {
+  "id": "signs-011",
+  "section": "signs",
+  "q": "You see this sign before a narrow section of road. An oncoming car is still far away, and you can clearly cross the narrow part before it gets there without making it slow down. What may you do?",
+  "options": [
+   "Wait until the oncoming car has passed, even if it is far away",
+   "Cross only after flashing your lights",
+   "Stop and wait for a traffic controller",
+   "Cross the narrow section now"
+  ],
+  "answer": 3,
+  "explanation": "This sign means you must give way to oncoming traffic. Giving way means you must not make other road users suddenly change their speed or direction. If the oncoming car is far enough away that it does not need to slow down, you may go. If you are unsure, wait.",
+  "ref": "RTA § 2 1); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "give_way_oncoming"
+ },
+ {
+  "id": "signs-012",
+  "section": "signs",
+  "q": "The address you need is 50 metres into a street that starts with this sign on your side. What do you do?",
+  "options": [
+   "Drive in slowly, because it is only 50 metres",
+   "Find another way in or park and walk, because you may not enter",
+   "Drive in with the hazard lights on",
+   "Reverse into the street"
+  ],
+  "answer": 1,
+  "explanation": "This is the no entry sign. Vehicles must not enter the road from this direction. Driving in, even slowly or in reverse, puts you against traffic that does not expect you.",
+  "ref": "Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": "no_entry"
+ },
+ {
+  "id": "signs-013",
+  "section": "signs",
+  "q": "A road is closed with this sign. You are cycling and want to go along this road. Which of these is allowed?",
+  "options": [
+   "Ride the bicycle slowly",
+   "Get off and walk, pushing the bicycle",
+   "Ride on the left side of the road",
+   "Ride only in daylight"
+  ],
+  "answer": 1,
+  "explanation": "This is the closed to all vehicles sign. A cycle is a vehicle, so you may not ride it there. But a person who walks a cycle is a pedestrian under the Act, and this sign does not close the road to pedestrians.",
+  "ref": "RTA § 2 13), 14); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "no_vehicles"
+ },
+ {
+  "id": "signs-014",
+  "section": "signs",
+  "q": "You are on a 60 km/h road after this sign. A cyclist is ahead of you. The oncoming lane is free and you can see far ahead. May you overtake the cyclist?",
+  "options": [
+   "No, this sign bans overtaking all road users",
+   "Yes, and you may keep as little distance as you like",
+   "Only if the cyclist signals you to overtake",
+   "Yes, if it is safe and you keep at least 1.5 m sideways distance"
+  ],
+  "answer": 3,
+  "explanation": "This is the no overtaking sign. It bans overtaking motor vehicles, and a cycle is not a motor vehicle. When you overtake a cyclist at this speed, you must keep at least 1.5 metres sideways. If that is not possible, stay behind.",
+  "ref": "RTA § 52(1) 6); § 55(2); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": "no_overtaking"
+ },
+ {
+  "id": "signs-015",
+  "section": "signs",
+  "q": "You pass this sign. Just ahead the road goes over the top of a hill. The car in front is slow. What do you do?",
+  "options": [
+   "Stay behind it until you can see well enough to overtake",
+   "Overtake now, because the ban has ended",
+   "Overtake, but use the horn on the hilltop",
+   "Overtake only if the car in front signals right"
+  ],
+  "answer": 0,
+  "explanation": "This is the end of no overtaking sign. The sign ban ends, but overtaking with the oncoming lane is still forbidden where visibility is limited, for example at a hill crest. You cannot see an oncoming car behind the hill.",
+  "ref": "RTA § 52(1) 2); § 2 53)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "end_no_overtaking"
+ },
+ {
+  "id": "signs-016",
+  "section": "signs",
+  "q": "You drive on a narrow street with this sign. Cars are parked on both sides and children are walking home from school. How fast should you drive?",
+  "options": [
+   "Exactly 30 km/h, as the sign says",
+   "30 km/h, but use the horn near the children",
+   "Slower than 30 km/h if needed, so you can stop at once",
+   "Faster, to pass the dangerous place quickly"
+  ],
+  "answer": 2,
+  "explanation": "The sign shows the maximum speed, not the right speed for every situation. A child can step out between parked cars at any moment. Near children you must drive slowly enough to stop, and stop if necessary.",
+  "ref": "RTA § 50(3) 1), (4) 1); § 36(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "speed_30"
+ },
+ {
+  "id": "signs-017",
+  "section": "signs",
+  "q": "Outside a built-up area you see this sign before a dangerous section. No other limit is shown. What is your maximum speed on this section?",
+  "options": [
+   "90 km/h",
+   "70 km/h",
+   "50 km/h",
+   "It applies only to trucks"
+  ],
+  "answer": 2,
+  "explanation": "The general limit outside built-up areas is 90 km/h, but the road owner may lower it where the road or traffic requires. This sign sets the maximum at 50 km/h for this section.",
+  "ref": "RTA § 15(1) 1), (5); § 50(5) 2)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": "speed_50"
+ },
+ {
+  "id": "signs-018",
+  "section": "signs",
+  "q": "On a road that started with this sign there are no speed limit signs. What is the maximum speed for a car?",
+  "options": [
+   "90 km/h",
+   "110 km/h",
+   "120 km/h",
+   "130 km/h"
+  ],
+  "answer": 0,
+  "explanation": "This is the motorway sign. The Act sets 90 km/h as the limit on roads outside built-up areas. The Transport Administration may raise it up to 120 km/h, but only with signs. Without such a sign, 90 km/h applies.",
+  "ref": "RTA § 15(1) 1), (2) 1)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "motorway"
+ },
+ {
+  "id": "signs-019",
+  "section": "signs",
+  "q": "Outside a built-up area you pass this sign on a road covered with ice. What speed should you drive?",
+  "options": [
+   "90 km/h, because the limit has ended",
+   "The speed of the cars around you",
+   "Exactly 50 km/h",
+   "A speed that lets you stop within the distance you can see on the ice, even if much lower than the limit"
+  ],
+  "answer": 3,
+  "explanation": "This sign ends the 50 km/h limit, so the general limit of 90 km/h applies again. But on ice you must choose your speed for the road conditions. On ice the stopping distance is much longer.",
+  "ref": "RTA § 15(1) 1); § 50(3) 1), 2)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "end_speed_limit"
+ },
+ {
+  "id": "signs-020",
+  "section": "signs",
+  "q": "You are in a traffic jam and your car has stopped in a place with this sign. Are you breaking the rule of the sign?",
+  "options": [
+   "Yes, every halt here is a violation",
+   "No, stopping because of the traffic flow is not standing",
+   "Yes, unless you switch on your hazard lights",
+   "No, but only if the engine is running"
+  ],
+  "answer": 1,
+  "explanation": "This is the no stopping sign. It bans standing and parking. Under the Act, stopping with the traffic flow, or because a traffic light or controller tells you to, is not standing. So waiting in a queue is not a violation.",
+  "ref": "RTA § 2 52); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "no_stopping"
+ },
+ {
+  "id": "signs-021",
+  "section": "signs",
+  "q": "Your car breaks down where this sign applies, and you cannot move it off the road yourself. What must you do?",
+  "options": [
+   "Leave the car and walk home; the police will tow it",
+   "Switch on the hazard lights or place a warning triangle, inform the police or road owner, and reduce the danger",
+   "Nothing, the sign does not apply to broken cars",
+   "Keep trying to start the engine without warning anyone"
+  ],
+  "answer": 1,
+  "explanation": "This is the no stopping sign. If an emergency stop happens where stopping is banned and you cannot remove the car without help, you must mark it with hazard lights or a warning triangle. You must quickly inform the police or the road owner and try to remove the danger.",
+  "ref": "RTA § 61(1); § 39(6) 3)",
+  "difficulty": 3,
+  "safety": true,
+  "sign": "no_stopping"
+ },
+ {
+  "id": "signs-022",
+  "section": "signs",
+  "q": "You want to wait 10 minutes in your car with the engine running at a place with this sign, while a friend finishes shopping. Is this allowed?",
+  "options": [
+   "Yes, because the driver is in the car",
+   "Yes, if the hazard lights are on",
+   "Yes, for up to 15 minutes",
+   "No, a halt this long is parking, even if you stay in the car"
+  ],
+  "answer": 3,
+  "explanation": "This is the no parking sign. Parking means any intentional halt longer than needed to let passengers in or out or to load goods. Staying in the car does not change this. You may only stop briefly for passengers or loading.",
+  "ref": "RTA § 2 49); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "no_parking"
+ },
+ {
+  "id": "signs-023",
+  "section": "signs",
+  "q": "You are in a built-up area on a one-way street with this sign. May you park on the left side of the street?",
+  "options": [
+   "Yes, on the left side of a one-way road in a built-up area, if no sign or marking forbids it",
+   "No, you may only park on the right",
+   "Only if you put on the hazard lights",
+   "Only at night"
+  ],
+  "answer": 0,
+  "explanation": "This is the one-way road sign. In a built-up area, you may stand or park on the left side of a one-way road in the same way as on the right side. Other bans, for example a no parking sign, still apply.",
+  "ref": "RTA § 20(2)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "one_way"
+ },
+ {
+  "id": "signs-024",
+  "section": "signs",
+  "q": "You approach this sign. In the oncoming lane, a car has stopped just before the crossing. What should you do?",
+  "options": [
+   "Keep your speed, because the stopped car is in the other lane",
+   "Overtake the stopped car's position quickly",
+   "Slow down and be ready to stop: a pedestrian may be crossing towards your lane",
+   "Sound the horn to warn pedestrians and continue"
+  ],
+  "answer": 2,
+  "explanation": "This is the pedestrian crossing sign. An oncoming car that stops before a crossing usually means someone is crossing. The pedestrian may come out in front of that car into your lane. You must not endanger a pedestrian who has stepped or is about to step onto the crossing.",
+  "ref": "RTA § 35(4), (7)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "pedestrian_crossing_info"
+ },
+ {
+  "id": "signs-025",
+  "section": "signs",
+  "q": "At the place shown by this sign, you realise you are going the wrong way. May you make a U-turn on the crossing?",
+  "options": [
+   "Yes, if no pedestrians are there",
+   "Yes, but only at night",
+   "No, U-turns are not allowed on a pedestrian crossing",
+   "Yes, if you use the hazard lights"
+  ],
+  "answer": 2,
+  "explanation": "This is the pedestrian crossing sign. A U-turn on a crossing is forbidden, even when no one is crossing at that moment. Turn somewhere else, where it is allowed and safe.",
+  "ref": "RTA § 35(9); § 49(3) 1)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": "pedestrian_crossing_info"
+ },
+ {
+  "id": "signs-026",
+  "section": "signs",
+  "q": "You leave your car in a car park with this sign. The car park is on a slope. What must you do before you walk away?",
+  "options": [
+   "Apply the parking brake, leave it in gear or in P, and lock the car",
+   "Just switch off the engine",
+   "Leave the hazard lights on",
+   "Leave the key inside so staff can move it"
+  ],
+  "answer": 0,
+  "explanation": "This is the parking sign. Before leaving the vehicle, the driver must make sure it cannot move by itself and cannot be used by someone else. A car rolling down a slope can hit people, especially children.",
+  "ref": "RTA § 20(9)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "parking_info"
+ },
+ {
+  "id": "signs-027",
+  "section": "signs",
+  "q": "It is dark and raining. You see this sign. What should you do?",
+  "options": [
+   "Keep your speed, because pedestrians must wait for you",
+   "Switch on main beam and keep your speed",
+   "Sound the horn to warn pedestrians",
+   "Slow down and look carefully for pedestrians, who may be hard to see"
+  ],
+  "answer": 3,
+  "explanation": "This sign warns of a pedestrian crossing ahead. In rain and darkness, pedestrians in dark clothes are very hard to see, and wet roads make your braking distance longer. Slow down early so you can stop if someone steps onto the crossing.",
+  "ref": "RTA § 35(4); Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "pedestrian_crossing_warning"
+ },
+ {
+  "id": "signs-028",
+  "section": "signs",
+  "q": "This sign has an additional panel showing that cars may park partly on the pavement. How much space must you leave free for pedestrians?",
+  "options": [
+   "At least 0.7 metres",
+   "At least 1.5 metres",
+   "At least 1 metre",
+   "No space is needed if the sign allows it"
+  ],
+  "answer": 1,
+  "explanation": "This is the parking sign. In a built-up area, a car may park partly or fully on the pavement only where a sign allows it. Even then, you must leave at least 1.5 metres free on the side of the pavement further from the carriageway. People with prams and wheelchairs need this space.",
+  "ref": "RTA § 20(4) 3)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "parking_info"
+ },
+ {
+  "id": "signs-029",
+  "section": "signs",
+  "q": "You are leaving a car park marked with this sign by reversing out of a space. A mother with a pram walks behind your car. Who must give way?",
+  "options": [
+   "The mother, because she is in a car park",
+   "You",
+   "Whoever moved first",
+   "The mother, because you have your reversing lights on"
+  ],
+  "answer": 1,
+  "explanation": "This is the parking sign. When you reverse, you must give way to all other road users. Children and prams are low and easy to miss in the mirrors. Look around and reverse very slowly.",
+  "ref": "RTA § 17(5) 6); § 49(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "parking_info"
+ },
+ {
+  "id": "signs-030",
+  "section": "signs",
+  "q": "You see this sign. A group of children walks in pairs along the edge of the road with an adult in a safety vest. What do you do?",
+  "options": [
+   "Sound the horn so that they move aside",
+   "Pass at normal speed, because an adult is with them",
+   "Wait until all the children have left the road",
+   "Slow down, pass with a wide gap and be ready to stop"
+  ],
+  "answer": 3,
+  "explanation": "This sign warns about children. Groups of children may walk at the edge of the road when there is no pavement, and the adult with them must wear a safety vest. Children can still step sideways without warning, so pass slowly and give plenty of space.",
+  "ref": "RTA § 22(7); § 36(1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "children_warning"
+ },
+ {
+  "id": "signs-031",
+  "section": "signs",
+  "q": "You see this sign. A child stands at the edge of the pavement looking at their phone. What should you do?",
+  "options": [
+   "Slow down and be ready to stop, because the child may step out without looking",
+   "Keep your speed, because the child is on the pavement",
+   "Flash your lights so that the child looks up",
+   "Drive closer to the centre line and keep your speed"
+  ],
+  "answer": 0,
+  "explanation": "This sign warns about children. The driver must remember that children cannot fully judge the traffic situation, and a child looking at a phone may not see you. Reduce speed and cover the brake.",
+  "ref": "RTA § 36(1); § 35(1)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "children_warning"
+ },
+ {
+  "id": "signs-032",
+  "section": "signs",
+  "q": "You see this sign before an intersection, but the traffic lights at the intersection are working and show green for you. What do you follow?",
+  "options": [
+   "The right-hand rule, so you give way to the right",
+   "The sign, so you stop first",
+   "The traffic lights",
+   "Whichever looks safer to you"
+  ],
+  "answer": 2,
+  "explanation": "This sign warns of an intersection of equal roads. A green traffic light overrides this sign, so the traffic lights decide the order. You must still give way to pedestrians and vehicles finishing their crossing.",
+  "ref": "RTA § 14(6); § 58(2)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "junction_equal_warning"
+ },
+ {
+  "id": "signs-033",
+  "section": "signs",
+  "q": "You see this sign. Bushes at the intersection hide the road on your right. How should you approach?",
+  "options": [
+   "At normal speed, because there is no stop sign",
+   "Faster, to cross the intersection quickly",
+   "Slowly enough to stop for a vehicle coming from the right",
+   "At normal speed while sounding the horn"
+  ],
+  "answer": 2,
+  "explanation": "This sign warns of an intersection of equal roads, where you must give way to vehicles from the right. If you cannot see the road on the right, you must approach slowly enough to stop in time.",
+  "ref": "RTA § 17(5) 5); § 56(1)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "junction_equal_warning"
+ },
+ {
+  "id": "signs-034",
+  "section": "signs",
+  "q": "You see this sign. In the bend, an oncoming truck is cutting the corner and is partly in your lane. What do you do?",
+  "options": [
+   "Slow down and keep as far right as is safe",
+   "Keep to the middle of your lane and sound the horn",
+   "Speed up to leave the bend quickly",
+   "Move to the left to go around the truck"
+  ],
+  "answer": 0,
+  "explanation": "This sign warns of a bend to the right. In bends, long vehicles often need space from the other lane. Slowing down before the bend gives you time to react, and moving right gives the truck space.",
+  "ref": "RTA § 45(7); Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "bend_right_warning"
+ },
+ {
+  "id": "signs-035",
+  "section": "signs",
+  "q": "You see this sign. There are no barriers or lights. You hear a train horn, but you cannot see a train because of trees. What do you do?",
+  "options": [
+   "Cross quickly before the train arrives",
+   "Cross slowly with the hazard lights on",
+   "Cross if you see no train within 100 metres",
+   "Stop before the crossing and wait until the train has passed"
+  ],
+  "answer": 3,
+  "explanation": "This sign warns of a level crossing without barriers. You must give way to a train when you see it or hear it coming. Trains are much faster and need a very long distance to stop.",
+  "ref": "RTA § 19(1); § 59(2), (3)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "railway_no_barrier_warning"
+ },
+ {
+  "id": "signs-036",
+  "section": "signs",
+  "q": "A train has just passed the level crossing marked with this sign. There are no lights or barriers, and the crossing has two tracks. What should you do?",
+  "options": [
+   "Go at once, because the train has passed",
+   "Check both directions again before crossing, because another train may come on the other track",
+   "Follow the train closely across",
+   "Cross quickly before the next one"
+  ],
+  "answer": 1,
+  "explanation": "This sign is placed at a level crossing. With two tracks, a second train can be hidden by the first one. At a crossing without barriers or lights, you may not enter until you have made sure no train is coming.",
+  "ref": "RTA § 19(1); § 59(3)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "level_crossing_cross"
+ },
+ {
+  "id": "signs-037",
+  "section": "signs",
+  "q": "You see this sign on a rural road at dusk. A pedestrian in dark clothes, without a reflector, is walking towards the road. What should you do?",
+  "options": [
+   "Keep your speed, because the pedestrian is breaking the rules",
+   "Slow down and be ready to stop, even though the pedestrian should wear a reflector",
+   "Flash your main beam and keep your speed",
+   "Sound the horn and drive on"
+  ],
+  "answer": 1,
+  "explanation": "This sign warns of a pedestrian crossing ahead. Pedestrians on the road at night or in poor visibility must wear a reflector or a light, but many do not. Their mistake does not let you drive on. A dark-clothed person is seen very late in dipped headlights, so slow down early.",
+  "ref": "RTA § 22(8); § 35(1), (4)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "pedestrian_crossing_warning"
+ },
+ {
+  "id": "signs-038",
+  "section": "signs",
+  "q": "You are on the road shown by this sign. In this area there are no marked parking spaces. Where may you park your car?",
+  "options": [
+   "Anywhere, because the speed is low",
+   "Nowhere, parking is not allowed in this area",
+   "Only on the pavement",
+   "On the road where you do not obstruct pedestrians or make other traffic impossible"
+  ],
+  "answer": 3,
+  "explanation": "This is the calm traffic area sign. You may park only in marked parking spaces. If there are none, you may park on the road where you do not obstruct pedestrians and other vehicles can still pass.",
+  "ref": "RTA § 64(5)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "residential_zone"
+ },
+ {
+  "id": "signs-039",
+  "section": "signs",
+  "q": "You pass this sign. What should you expect now?",
+  "options": [
+   "Pedestrians, cyclists, slow vehicles and intersections at the same level",
+   "The same conditions as before",
+   "Only that the speed limit is higher",
+   "That you may now reverse and make U-turns anywhere"
+  ],
+  "answer": 0,
+  "explanation": "This is the end of motorway sign. The road may now have pedestrians, cyclists, tractors and intersections. Check your speed, because after a long time on the motorway, a speed may feel slower than it is.",
+  "ref": "RTA § 2 22); Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "end_motorway"
+ },
+ {
+  "id": "signs-040",
+  "section": "signs",
+  "q": "You drive in an area marked with this sign. Some people are walking slowly in front of you on the road. How fast may you drive close to them?",
+  "options": [
+   "20 km/h, because that is the limit",
+   "30 km/h, if you sound the horn",
+   "At their walking speed",
+   "10 km/h, whatever they do"
+  ],
+  "answer": 2,
+  "explanation": "This is the calm traffic area sign. The general limit is 20 km/h, but close to a pedestrian, vehicles may only drive at the pedestrian's speed. Pedestrians may walk anywhere in the area, so you must not push them aside.",
+  "ref": "RTA § 15(1) 6); § 64(1), (3)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "residential_zone"
+ },
+ {
+  "id": "signs-041",
+  "section": "signs",
+  "q": "You see this sign before a bend. The car in front is slow and you want to overtake it. What do you do?",
+  "options": [
+   "Overtake quickly before the bend",
+   "Overtake in the bend if you sound the horn",
+   "Stay behind until you can see far enough after the bend",
+   "Overtake if the car in front moves right"
+  ],
+  "answer": 2,
+  "explanation": "This sign warns of a bend to the right. A bend limits your view, and overtaking with the oncoming lane is forbidden where visibility is limited. An oncoming car can appear in the bend with no time to react.",
+  "ref": "RTA § 52(1) 2); § 2 53)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "bend_right_warning"
+ },
+ {
+  "id": "signs-042",
+  "section": "signs",
+  "q": "At road works, this sign stands on a temporary base in front of a barrier. The old white lane markings lead straight into the barrier. What do you do?",
+  "options": [
+   "Follow the sign and pass the barrier on the right",
+   "Follow the white markings, because they are permanent",
+   "Stop and wait for a traffic controller",
+   "Pass on whichever side has more space"
+  ],
+  "answer": 0,
+  "explanation": "This is the keep right sign. When a sign and a road marking say different things, the sign wins. A temporary sign at road works shows the new traffic order, so the old markings no longer apply here.",
+  "ref": "RTA § 14(3), (5)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "keep_right"
+ },
+ {
+  "id": "signs-043",
+  "section": "signs",
+  "q": "Your navigation tells you to turn right at the intersection where this sign is placed. What do you do?",
+  "options": [
+   "Turn right, because the navigation knows the way",
+   "Turn right if no cars are coming",
+   "Stop and ask other drivers to let you turn",
+   "Drive straight on and find another route"
+  ],
+  "answer": 3,
+  "explanation": "This is the ahead only sign. At this intersection you may only drive straight on. Navigation devices can be wrong or out of date. Road signs always come first.",
+  "ref": "Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 1,
+  "safety": false,
+  "sign": "ahead_only"
+ },
+ {
+  "id": "signs-044",
+  "section": "signs",
+  "q": "This sign is placed before an intersection. May you turn left there?",
+  "options": [
+   "No, it forbids all left turns",
+   "Yes, this sign forbids only U-turns",
+   "No, it forbids all turns",
+   "Only if there is a traffic light"
+  ],
+  "answer": 1,
+  "explanation": "This is the no U-turn sign. It forbids turning back, but it does not forbid a normal left turn. Do not mix it up with the no left turn sign.",
+  "ref": "Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 2,
+  "safety": false,
+  "sign": "no_u_turn"
+ },
+ {
+  "id": "signs-045",
+  "section": "signs",
+  "q": "You see this sign. It has just started to rain after a long dry, hot period. Why must you be extra careful?",
+  "options": [
+   "Rain makes the road less slippery",
+   "The first rain mixes with dust and oil and makes the road very slippery",
+   "Only trucks are affected",
+   "The sign applies only in winter"
+  ],
+  "answer": 1,
+  "explanation": "This sign warns of a slippery road. After a dry period, dust, rubber and oil collect on the asphalt. The first rain turns them into a slippery film. Slow down, keep a longer gap and avoid sudden steering or braking.",
+  "ref": "Safe driving practice; Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "slippery_road_warning"
+ },
+ {
+  "id": "signs-046",
+  "section": "signs",
+  "q": "You see this sign. A worker is standing close to the edge of your lane. What do you do?",
+  "options": [
+   "Keep your speed, because workers must watch out for traffic",
+   "Sound the horn so that the worker moves away",
+   "Pass close to the worker to keep away from oncoming traffic",
+   "Slow down and pass with as much space as you safely can"
+  ],
+  "answer": 3,
+  "explanation": "This sign warns of road works. Before any manoeuvre or when passing, the driver must make sure it does not endanger road workers. Workers often face away from traffic and cannot see you. Even a small mistake at speed can kill them.",
+  "ref": "RTA § 33(2) 8); Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "roadworks_warning"
+ },
+ {
+  "id": "signs-047",
+  "section": "signs",
+  "q": "You see this sign. Ahead, the asphalt has been removed and there is loose gravel. A car is coming towards you. What should you do?",
+  "options": [
+   "Slow down so your tyres do not throw gravel at others",
+   "Keep your speed, because gravel is not slippery",
+   "Speed up to pass the gravel quickly",
+   "Drive in the middle of the road"
+  ],
+  "answer": 0,
+  "explanation": "This sign warns of road works. You must reduce speed so that you do not throw up gravel, water or mud that may damage or hurt other road users. Loose gravel also gives your tyres less grip, so braking and steering are weaker.",
+  "ref": "RTA § 50(3) 4)",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "roadworks_warning"
+ },
+ {
+  "id": "signs-048",
+  "section": "signs",
+  "q": "You have been driving on a road with two lanes in your direction. Now you see this sign. What changes?",
+  "options": [
+   "Nothing, you may stay in the left lane",
+   "The road becomes a motorway",
+   "Oncoming traffic will use the same carriageway: keep right and do not stay in the left part of the road",
+   "Overtaking becomes forbidden everywhere"
+  ],
+  "answer": 2,
+  "explanation": "This sign warns of two-way traffic ahead. The road now carries traffic in both directions on one carriageway. Move back to the right. If you overtake now, you will have to use the oncoming lane.",
+  "ref": "RTA § 45(7); Road signs (Vienna Convention, used in Estonia)",
+  "difficulty": 2,
+  "safety": true,
+  "sign": "two_way_traffic_warning"
+ },
+ {
+  "id": "signs-049",
+  "section": "signs",
+  "q": "Where this sign applies in a built-up area, you are driving a person who uses a wheelchair, and your car shows a disability parking card. May you stop here to let the person get out?",
+  "options": [
+   "No, nobody may stop here",
+   "Yes, and you may also park here as long as you like",
+   "Yes, a vehicle serving a person with a mobility disability may stop here to pick them up or set them down",
+   "Only outside built-up areas"
+  ],
+  "answer": 2,
+  "explanation": "This is the no stopping sign. In a built-up area, the driver of a vehicle serving a person with a mobility disability or a blind person may stop under this sign to pick them up or set them down, if the car shows a parking card. Longer parking is a different matter.",
+  "ref": "RTA § 68(4)",
+  "difficulty": 3,
+  "safety": false,
+  "sign": "no_stopping"
+ },
+ {
+  "id": "signs-050",
+  "section": "signs",
+  "q": "You pass a bus standing at the stop marked with this sign. What is the main danger?",
+  "options": [
+   "Passengers may step onto the road from in front of or behind the bus",
+   "The bus may reverse",
+   "The bus driver may flash the lights",
+   "There is no special danger"
+  ],
+  "answer": 0,
+  "explanation": "This is the bus stop sign. People who have left the bus often cross the road in a hurry, and the bus hides them from you. Slow down when you pass a standing bus and be ready to stop.",
+  "ref": "RTA § 35(1); Safe driving practice",
+  "difficulty": 1,
+  "safety": true,
+  "sign": "bus_stop"
+ }
+]

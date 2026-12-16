@@ -1,0 +1,104 @@
+{
+  "key": "junctions",
+  "title": "Junctions: who goes first",
+  "emoji": "🔀",
+  "intro": "Junction questions often show three or four road users at once and ask about the order. Solve them with a fixed checklist and compare the vehicles in pairs. Even when you have priority, you must still avoid a crash. The exam treats this as a safety skill.",
+  "topics": [
+    {
+      "heading": "The checklist: stop at the first 'yes'",
+      "points": [
+        "1. Emergency vehicle with blue lights (with or without siren), or a working vehicle with a yellow light, or a vehicle escorting one? Give way.",
+        "2. Traffic controller? Follow them, even against the lights.",
+        "3. Working traffic lights? Follow them.",
+        "4. Signs (give way, stop, priority road)? Follow them.",
+        "5. Road type: paved before gravel before earth-track; single-lane road gives way to multi-lane road.",
+        "6. Nothing decides? Right-hand rule."
+      ],
+      "tip": "Then add the always-rules: left turn gives way to oncoming traffic, and turning gives way to people crossing."
+    },
+    {
+      "heading": "Solving multi-car puzzles",
+      "points": [
+        "Compare two cars at a time: does each path cross the other?",
+        "A car that does not cross your path does not affect you, even if it comes from the right.",
+        "The car that has to give way to nobody goes first.",
+        "Between two cars on the same non-priority road, use the normal rules (left turn gives way to oncoming traffic)."
+      ],
+      "tip": "Draw the paths with your finger. Only crossing paths matter."
+    },
+    {
+      "heading": "Traps on unregulated junctions",
+      "points": [
+        "T-junction of equal roads: the through road has NO automatic priority. The right-hand rule applies.",
+        "On the priority road you keep priority even when you turn left across a car from the side road.",
+        "After 'End of priority road', use the right-hand rule again.",
+        "Cyclists are drivers too: a cyclist on your right at an equal junction goes first.",
+        "Four cars at once: nobody has priority. Agree clearly who goes first.",
+        "A gravel road with a short paved piece just before the junction is still a gravel road."
+      ]
+    },
+    {
+      "heading": "Trams",
+      "points": [
+        "Where your path crosses a tram's path, the tram goes first, even when the tram turns left in front of you.",
+        "Never drive on the tram track for oncoming trams.",
+        "If an oncoming car waits on the tram track to turn left, let it turn so it can free the track."
+      ]
+    },
+    {
+      "heading": "Roundabouts",
+      "points": [
+        "'Give way' sign at the entrance: give way to cars already on the roundabout.",
+        "Only the roundabout sign, no 'Give way': the right-hand rule applies, so cars entering from your right go first.",
+        "Check the pedestrian crossing before you look at the roundabout traffic.",
+        "Stay behind cyclists and long trucks; do not drive next to them.",
+        "Missed your exit? Go around again."
+      ]
+    },
+    {
+      "heading": "Turning safely",
+      "points": [
+        "Give way to pedestrians, cyclists, e-scooter riders and delivery robots crossing the road you turn into.",
+        "Left turn: give way to everything oncoming, including cyclists and a car turning right.",
+        "A bus waiting in the junction can hide a motorcycle. Wait until you can see.",
+        "Entered on green and the light changed? Let oncoming traffic pass, then clear the junction."
+      ]
+    },
+    {
+      "heading": "Communication is not priority",
+      "points": [
+        "Flashing headlights only attract attention; they do not give you the right of way.",
+        "Your horn does not give you the right of way either.",
+        "Indicators can be wrong: wait until the car really turns.",
+        "Giving way means the other driver does not have to brake or steer suddenly."
+      ]
+    },
+    {
+      "heading": "Emergency vehicles and processions",
+      "points": [
+        "Blue light = give way, even on your green or on a priority road.",
+        "After one emergency vehicle passes, look for a second one.",
+        "On a roundabout, do not stop suddenly; let it pass at a safe place.",
+        "Do not cut into a funeral procession or an escorted column."
+      ]
+    }
+  ],
+  "commonMistakes": [
+    "Thinking the straight road at a T-junction always has priority.",
+    "Thinking a tram turning left must give way to you.",
+    "Assuming a roundabout always gives priority to cars already on it.",
+    "Pulling out at a give-way sign so that the main-road driver must brake hard.",
+    "Taking a headlight flash as permission to turn.",
+    "Watching only cars and missing the pedestrian or e-scooter in the road you turn into."
+  ],
+  "numbers": [
+    {
+      "label": "Latest time to signal before turning",
+      "value": "3 s"
+    },
+    {
+      "label": "Do not stand closer to an intersecting carriageway than",
+      "value": "5 m"
+    }
+  ]
+}

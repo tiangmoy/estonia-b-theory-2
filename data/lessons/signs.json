@@ -1,0 +1,110 @@
+{
+ "key": "signs",
+ "title": "Road signs in real situations",
+ "emoji": "🛑",
+ "intro": "On the exam you rarely just name a sign. You must decide what to do when a sign meets a traffic light, a road marking, a temporary sign at road works or a dangerous situation. This lesson is about those combinations and about the hazards that warning signs point to.",
+ "topics": [
+  {
+   "heading": "When two instructions disagree",
+   "points": [
+    "Traffic controller first. Follow them even against a traffic light, unless it is dangerous.",
+    "A green light overrides priority signs (stop, give way, priority road) and the 'equal roads intersection' warning sign. It does NOT override other signs, such as no left turn or ahead only.",
+    "A flashing amber light means the intersection is unregulated, so follow the priority signs.",
+    "Temporary sign (removable base) beats a permanent sign. Any sign beats a road marking.",
+    "Yellow (temporary) markings beat white (permanent) markings."
+   ],
+   "tip": "Remember the order: person → light → sign → marking. Inside each step, temporary beats permanent."
+  },
+  {
+   "heading": "Priority signs: priority is not protection",
+   "points": [
+    "On a priority road you still give way to oncoming traffic when you turn left.",
+    "If a side-road driver looks like they will not stop, slow down. The law asks you to avoid danger even when you are right.",
+    "On a priority road outside built-up areas, parking on the carriageway is banned, but a short stop for passengers on the shoulder is allowed in daylight.",
+    "After the end of priority road sign, use the normal rules again: at equal roads, give way to the right."
+   ]
+  },
+  {
+   "heading": "Give way and stop at junctions",
+   "points": [
+    "Give way: never make crossing traffic brake or swerve. If you cannot see, move forward very slowly until you can.",
+    "Do not trust an indicator. Wait until the other car really turns.",
+    "The give way triangle points down, so you can recognise it from behind or under snow.",
+    "Narrow sections: one sign gives you priority over oncoming traffic, the other tells you to give way. With priority, still wait if the other car is already in the narrow part."
+   ]
+  },
+  {
+   "heading": "Ban signs: what exactly is banned?",
+   "points": [
+    "No entry: no vehicles from your direction. Closed to all vehicles: no vehicles from either direction, but you may walk and push a bicycle.",
+    "No overtaking bans overtaking motor vehicles. You may overtake a cyclist when it is safe, keeping at least 1.5 m sideways.",
+    "No U-turn does not ban a normal left turn.",
+    "No stopping: waiting in a traffic queue is not standing, so it is allowed.",
+    "No parking: waiting for someone with the engine on is still parking."
+   ],
+   "tip": "Read a ban sign literally: it bans only what it shows."
+  },
+  {
+   "heading": "Speed signs show a maximum, not a target",
+   "points": [
+    "Near children, parked cars, ice, darkness or rain, drive below the number on the sign.",
+    "When you dip your headlights, slow down to match the shorter distance you can see.",
+    "When towing another car, your limit is 50 km/h, whatever the sign says.",
+    "After the end-of-limit sign, the general limit returns: 50 km/h in built-up areas, 90 km/h outside them."
+   ]
+  },
+  {
+   "heading": "Pedestrian and child signs",
+   "points": [
+    "A van standing before a crossing can hide a pedestrian: slow down a lot.",
+    "Do not drive onto a crossing if you may have to stop on it. No U-turns on a crossing.",
+    "A ball on the road usually means a child is following it.",
+    "Near a bus stop, passengers may cross in front of or behind the bus. In a built-up area with a 50 km/h limit, let a bus pull out from a stop."
+   ]
+  },
+  {
+   "heading": "Area and road-type signs",
+   "points": [
+    "Calm traffic area: max 20 km/h, and only walking speed close to pedestrians. Leaving it, give way and expect 50 km/h.",
+    "Motorway breakdown: hazard lights on and move off the carriageway. If you cannot, put the triangle at least 100 m behind.",
+    "After the end of motorway sign, expect pedestrians, cyclists, tractors and ordinary intersections.",
+    "Two-way traffic warning: oncoming cars will now share your carriageway, so keep right."
+   ]
+  },
+  {
+   "heading": "Level crossings",
+   "points": [
+    "No barrier: look and listen. If you hear a train you cannot see, wait.",
+    "A slowly flashing white light means you may cross. Flashing red lights mean you must not.",
+    "No parking on the carriageway within 50 m of a level crossing."
+   ]
+  },
+  {
+   "heading": "Warning signs: read the hazard behind them",
+   "points": [
+    "Slippery road before a bridge in frost: the bridge may be icy even if the road is dry.",
+    "Bend: slow down before it, keep right, and expect long vehicles to need some of your lane.",
+    "Road works: follow the yellow markings and temporary signs, and slow down on gravel so you do not throw stones."
+   ],
+   "tip": "When you see a warning triangle, ask: what could suddenly appear here, and can I stop in time?"
+  }
+ ],
+ "commonMistakes": [
+  "Thinking a green light also cancels ban signs such as no left turn or ahead only.",
+  "Driving at exactly the number on the speed sign in bad conditions.",
+  "Believing no U-turn also bans turning left.",
+  "Thinking no stopping makes it illegal to wait in a traffic jam.",
+  "Following old white lines instead of temporary yellow lines or temporary signs at road works.",
+  "Using priority as a reason not to brake for a driver who makes a mistake."
+ ],
+ "numbers": [
+  {"label": "General limit in a built-up area", "value": "50 km/h"},
+  {"label": "General limit outside built-up areas", "value": "90 km/h"},
+  {"label": "Calm traffic area", "value": "20 km/h (walking speed near pedestrians)"},
+  {"label": "Maximum speed when towing a car", "value": "50 km/h"},
+  {"label": "Sideways distance when overtaking a cyclist (normal case)", "value": "≥ 1.5 m"},
+  {"label": "Free pavement width when parking on the pavement", "value": "≥ 1.5 m"},
+  {"label": "No parking on the carriageway before a level crossing", "value": "< 50 m"},
+  {"label": "Warning triangle on a motorway when the car cannot be moved", "value": "≥ 100 m"}
+ ]
+}

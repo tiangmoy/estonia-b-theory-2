@@ -1,0 +1,107 @@
+{
+  "key": "vulnerable_users",
+  "title": "Protecting people outside cars",
+  "emoji": "🧒",
+  "intro": "Pedestrians, cyclists, e-scooter riders, horse riders, children and elderly people have no metal box around them. The Act gives drivers the duty to avoid endangering them, even when they make mistakes. On the exam these are mostly safety questions, and only one safety mistake is allowed.",
+  "topics": [
+    {
+      "heading": "Your duty does not depend on their mistakes",
+      "points": [
+        "You must always be mindful of less protected road users and avoid endangering them (§ 33(1)).",
+        "A pedestrian crossing away from a crossing, or stepping out from behind a van, is breaking a rule, but you still must not hit them.",
+        "Take special care with children, elderly people, people who seem ill, people with a mobility disability and blind people (§ 35(1)).",
+        "Reversing: you give way to everyone, including pedestrians (§ 35(2) 1))."
+      ],
+      "tip": "Ask yourself: 'What will happen if they make a mistake now?' If the answer is 'I hit them', slow down."
+    },
+    {
+      "heading": "Who counts as a pedestrian",
+      "points": [
+        "People on foot, in a wheelchair, on roller skates, skateboards or kick scooters without a motor.",
+        "A person walking a bicycle is a pedestrian, so they have pedestrian priority on a pedestrian crossing.",
+        "A wheelchair user may travel at the right edge of the carriageway; in the dark it needs a reflector or red lamp at the rear left.",
+        "A pedestrian with a handcart or bulky object may use the carriageway if the pavement is unsuitable and it is safe."
+      ],
+      "tip": "Wheels with no motor plus feet doing the work = pedestrian."
+    },
+    {
+      "heading": "Hidden pedestrians",
+      "points": [
+        "Buses at stops, parked vans and queues of cars hide people who may step out.",
+        "At an unregulated crossing, someone already crossing the far lane will soon be in your lane, so stop for them too.",
+        "Elderly people hurrying to a bus often cross suddenly.",
+        "A good reflector shows up at 150 m in dipped beam; dark clothes without one may appear only metres away."
+      ],
+      "tip": "Big object near the kerb = possible person behind it. Ease off the accelerator."
+    },
+    {
+      "heading": "Children",
+      "points": [
+        "Children cannot fully judge traffic yet (§ 36(1)). Slow down near any child on or by the road.",
+        "A children's bus shows the children's sign front and rear and has its emergency lamps on when stopped.",
+        "Never drive through a group of children with adults, even if there is a gap (§ 16(4)).",
+        "Children 10–15 may ride alone on the carriageway only with a cyclist's licence. Under 10, an adult must supervise."
+      ],
+      "tip": "One child seen = expect a second one running after them."
+    },
+    {
+      "heading": "Cyclists, e-scooters and mopeds",
+      "points": [
+        "Overtaking gap: at least 1.5 m, in town as well, unless you are below 30 km/h or they are on a cycle track.",
+        "No overtaking a cyclist on an unregulated pedestrian crossing, even though you may cross a continuous line to pass a cyclist.",
+        "E-scooters may use pavements and footpaths (up to 25 km/h), so look carefully when crossing a pavement from a yard.",
+        "Two-wheeled mopeds may use cycle tracks and go up to 45 km/h.",
+        "Leaving a car park across a cycle track: you give way to the cyclist."
+      ],
+      "tip": "On a cycle track, the speed you see may be 45 km/h, not 15. Look far back before turning."
+    },
+    {
+      "heading": "Rules for riders that help you predict them",
+      "points": [
+        "Under 16: strapped cycle helmet on any road, including cycle tracks.",
+        "No passenger on an e-scooter or cycle that is not designed for one.",
+        "An e-scooter without built-in lamps may not ride on the carriageway in the dark.",
+        "A moped rider may not ride across a pedestrian crossing; cyclists and e-scooters may, at walking speed.",
+        "A straight left arm from a cyclist = left turn. Do not start overtaking."
+      ]
+    },
+    {
+      "heading": "Animals and slow traffic",
+      "points": [
+        "Horse riders at night show lights on their left side: white/yellow front and red rear, or amber both ways.",
+        "Animal-drawn carts wider than 1 m carry a slow-vehicle sign and two red reflectors.",
+        "Cattle may be driven across roads only in daylight. Stop and wait; never drive through a herd.",
+        "No horn, no revving, wide gap."
+      ]
+    },
+    {
+      "heading": "Calm traffic areas",
+      "points": [
+        "Speed limit 20 km/h, and only walking speed close to a pedestrian.",
+        "Motor vehicles may enter only to stand or park there, not as a shortcut.",
+        "Pedestrians and playing children may use the whole road."
+      ],
+      "tip": "Think of it as a yard where cars are guests."
+    }
+  ],
+  "commonMistakes": [
+    "Thinking the 1.5 m overtaking gap applies only outside towns.",
+    "Not stopping for a pedestrian who is still in the far lane of an unregulated crossing.",
+    "Treating someone pushing a bicycle as a cyclist without priority.",
+    "Driving through a gap in a group of children because nobody signalled.",
+    "Expecting only slow bicycles on a cycle track or pavement, and forgetting mopeds and e-scooters.",
+    "Using the 'they broke the rule' argument instead of avoiding the danger."
+  ],
+  "numbers": [
+    { "label": "Reflector visible in dipped beam", "value": "≥ 150 m" },
+    { "label": "Reflector visible in main beam", "value": "≥ 300 m" },
+    { "label": "Overtaking gap to cyclists, light mopeds, e-scooters", "value": "≥ 1.5 m" },
+    { "label": "Smaller gap allowed only below", "value": "30 km/h" },
+    { "label": "Speed near a pedestrian in a calm traffic area", "value": "walking speed" },
+    { "label": "Two-wheeled moped speed limit (may use cycle tracks)", "value": "45 km/h" },
+    { "label": "Helmet compulsory for riders under", "value": "16 years" },
+    { "label": "Light moped minimum age", "value": "14 years" },
+    { "label": "Children may cycle alone on the carriageway from", "value": "10 years" },
+    { "label": "Pavement strip left by disabled-card holder parked on pavement", "value": "≥ 1.5 m" }
+  ]
+}

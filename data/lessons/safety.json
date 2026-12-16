@@ -1,0 +1,135 @@
+{
+ "key": "safety",
+ "title": "Traffic safety: speed, conditions and the driver",
+ "emoji": "🛡️",
+ "intro": "In the real exam you may make only one mistake in the traffic-safety questions, so this section matters most. It explains why speed decides the outcome of almost every crash, how weather, darkness and wildlife change the risk, and how your own condition, attention and habits keep you and others alive.",
+ "topics": [
+  {
+   "heading": "Stopping: why a few km/h matter",
+   "points": [
+    "Stopping distance = reaction distance + braking distance.",
+    "Reaction distance depends on speed and reaction time. Distraction or tiredness makes it longer; the road surface does not change it.",
+    "Braking distance grows with the square of speed: 70 → 50 km/h makes it about half as long.",
+    "Ice, wet leaves, a downhill slope and a heavy load all make braking distance longer.",
+    "Crash energy also grows with the square of speed: 60 km/h hits about four times harder than 30 km/h.",
+    "Where a car at 50 km/h just stops, a car at 60 km/h can still be going at about 40 km/h."
+   ],
+   "tip": "Speed counts twice: once in the reaction metres, and squared in the braking metres."
+  },
+  {
+   "heading": "Choosing speed for the conditions",
+   "points": [
+    "The speed limit is a maximum for good conditions, not a target.",
+    "You must be able to stop within the distance you can see and before any obstacle you can expect.",
+    "On a narrow road without a centre line, stop within half of what you see: an oncoming car needs the other half.",
+    "Brake before a bend, not in it. Choose the speed for the tightest part of the bend.",
+    "At a crest or in a dip a whole car can be hidden.",
+    "On long descents use a lower gear so the brakes do not overheat."
+   ],
+   "tip": "Ask yourself: 'If something is standing just where my view ends, can I stop?' If not, slow down."
+  },
+  {
+   "heading": "Rain, ice, snow, fog, wind and sun",
+   "points": [
+    "Aquaplaning: high speed + deep water + worn tyres. Ease off, keep the wheel straight and do not brake hard.",
+    "The road can be icy when the air is a few degrees above zero, especially on bridges and in shade.",
+    "Ice is most slippery near 0 °C, when a thin film of water lies on top.",
+    "In fog, the main beam reflects back at you. Use dipped beam (and fog lamps) and slow right down.",
+    "Rear fog lamp only outside built-up areas in poor visibility; switch it off when the fog clears.",
+    "Side wind is strongest when leaving a forest, on bridges and when passing trucks.",
+    "Low sun behind you dazzles oncoming drivers and pedestrians, so they may not see you."
+   ],
+   "tip": "Near zero means danger: +3 °C to –3 °C is the ice zone."
+  },
+  {
+   "heading": "Darkness and lights",
+   "points": [
+    "With dipped beam at high speed you may need more road to stop than you can see.",
+    "Dip the main beam early for oncoming cars (also in bends) and when you follow or are overtaken.",
+    "A pedestrian near the meeting point of two cars almost disappears in the glare.",
+    "A short blink of the main beam may warn the driver ahead that you want to overtake.",
+    "A heavy load in the boot lifts the headlamps: use the levelling control.",
+    "Daytime running lamps are for daytime only; at dusk and in rain switch on the dipped beam so the rear lamps also light.",
+    "Never wear tinted glasses at night. Clean windows, lamps and wiper blades reduce glare."
+   ],
+   "tip": "Dark clothes + dipped beam + oncoming lights = the pedestrian you will not see. Slow down when cars meet."
+  },
+  {
+   "heading": "Gaps, overtaking and motorways",
+   "points": [
+    "Minimum time gap in normal conditions: 2 s in built-up areas, 3 s outside them. In bad weather much more.",
+    "If someone cuts into your gap, drop back again. If the driver ahead tailgates, make your own gap bigger.",
+    "When overtaking, speeds add up: 90 + 90 km/h closes the gap by about 50 m every second.",
+    "Overtake one vehicle at a time, never just follow another overtaking car, and abort if a hazard appears.",
+    "At night it is very hard to judge how far away oncoming headlamps are.",
+    "On a motorway, help joining cars, brake early at the end of a jam and warn drivers behind with brief emergency lamps.",
+    "After a breakdown, wait behind the safety barrier, not in or next to the car."
+   ],
+   "tip": "Overtaking: if you have to ask 'will I make it?', the answer is no."
+  },
+  {
+   "heading": "Wildlife, skids, ABS/ESP and tyres",
+   "points": [
+    "Moose and deer are most active at dusk and dawn. One animal is often followed by more.",
+    "A moose's body hits the windscreen. If a crash cannot be avoided, brake hard and do not swerve into oncoming traffic or the ditch.",
+    "Do not swerve for small animals; the swerve is more dangerous than the hare.",
+    "Front slides (understeer): ease off and steer a little less. Rear slides: steer where you want to go.",
+    "ABS: press hard, keep pressing and steer; the pulsing pedal is normal. On loose gravel and snow ABS can stop later.",
+    "A flashing ESP light means the car was starting to slide: slow down.",
+    "Worn or underinflated tyres mean aquaplaning earlier and longer braking. Same type of tyres on all four wheels; a bulge means replace."
+   ],
+   "tip": "Look where you want to go, not at what you fear: your hands follow your eyes."
+  },
+  {
+   "heading": "Your condition: alcohol, drugs, tiredness, emotions",
+   "points": [
+    "Alcohol: below 0.20 mg per gram of blood / below 0.10 mg per litre of breath. Only time removes alcohol.",
+    "Drugs and some medicines slow reactions; read the leaflet and ask a doctor or pharmacist.",
+    "Tiredness causes microsleeps. Stop and rest; open windows and loud music do not help for long.",
+    "Anger, stress and hurry make you take risks. Let an aggressive driver go.",
+    "Before driving you must check that your health allows you to drive."
+   ],
+   "tip": "Feeling fine is not a measurement. Alcohol and tiredness both make you sure you are fine."
+  },
+  {
+   "heading": "Attention, hazard perception and blind spots",
+   "points": [
+    "Looking at a phone for 2 seconds at 50 km/h means driving almost 30 m blind.",
+    "Scan far ahead, near, left, right and the mirrors. Look for clues: a ball, a bus at a stop, a parked car's wheels turning.",
+    "Ask 'what if?': what if that car pulls out, that door opens, that child runs?",
+    "Every car has blind spots. Turn your head before changing lanes or pulling out.",
+    "Trucks and buses have large blind spots: if you cannot see the driver's mirrors, the driver cannot see you."
+   ],
+   "tip": "Hazards hide behind things: parked cars, buses, bends, crests and other people's lights."
+  },
+  {
+   "heading": "Seat belts, children and emergencies",
+   "points": [
+    "The driver and every passenger must wear a seat belt where seat belts are fitted. Adjust head restraints to support the nape.",
+    "Children too short for an adult belt travel in a child restraint for their size and weight.",
+    "A rear-facing child seat must never face an active front airbag.",
+    "Breakdown or crash: emergency lamps, safety vest when you step onto the road at night or in poor visibility, warning triangle.",
+    "Defensive driving: leave space, signal early, make eye contact, and never count on others doing the right thing."
+   ],
+   "tip": "Belt on before the engine starts: in a crash an unbelted person keeps moving at the car's speed until something hard stops them."
+  }
+ ],
+ "commonMistakes": [
+  "Thinking that a speed that is legal is also safe in fog, rain, snow or darkness.",
+  "Believing ABS, ESP or winter tyres make braking on ice as short as on dry asphalt.",
+  "Braking or steering hard in the middle of a bend or in standing water.",
+  "Keeping the main beam on behind or beside another car, or forgetting to dip early in bends.",
+  "Following another overtaking car without checking the road ahead yourself.",
+  "Swerving for a small animal into oncoming traffic or the ditch."
+ ],
+ "numbers": [
+  { "label": "Time gap in built-up area (normal conditions)", "value": "≥ 2 s" },
+  { "label": "Time gap outside built-up area (normal conditions)", "value": "≥ 3 s" },
+  { "label": "Poor visibility: objects not distinguishable beyond", "value": "300 m" },
+  { "label": "No main beam where street lighting lets you see clearly for", "value": "≥ 300 m" },
+  { "label": "Driver alcohol limit (blood / breath)", "value": "< 0.20 mg/g / < 0.10 mg/l" },
+  { "label": "Warning triangle on a motorway or road over 90 km/h if the car cannot leave the carriageway", "value": "≥ 100 m behind" },
+  { "label": "Warning triangle distance: built-up area / outside", "value": "≥ 25 m / ≥ 50 m" },
+  { "label": "Max speed with provisional licence or in driving practice", "value": "90 km/h" }
+ ]
+}

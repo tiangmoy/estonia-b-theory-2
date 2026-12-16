@@ -1,0 +1,512 @@
+[
+  {
+    "id": "accidents_liability-001",
+    "section": "accidents_liability",
+    "q": "In a remote place no ambulance can be called, so another driver decides to take an injured person to hospital in his own car. He asks you to come along and help. What does the Act say?",
+    "options": [
+      "You must help, including going along as an escort, if it is safe for you",
+      "You must refuse, because only medical staff may go with a victim",
+      "You must stay at the scene until the police arrive",
+      "You may help only if you are a relative of the victim"
+    ],
+    "answer": 0,
+    "explanation": "When a victim is taken to hospital by a private car, another road user or passenger must help the driver if the driver or victim asks, including going as an escort, provided it is safe. The general rule is to help people hurt in an accident as well as you can.",
+    "ref": "RTA § 168(3)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-002",
+    "section": "accidents_liability",
+    "q": "Your old car has no hazard warning lamps. It is involved in a minor collision and is standing on the carriageway. How must you warn other drivers?",
+    "options": [
+      "Switch on the main-beam headlamps",
+      "Open the bonnet and all the doors",
+      "Place a warning triangle on the road",
+      "No warning is needed in daylight"
+    ],
+    "answer": 2,
+    "explanation": "After an accident the driver must stop and switch on the hazard lamps. If the vehicle has no hazard lamps, a warning triangle must be placed on the road at the distance the Act requires. Main beam can dazzle others and is not a warning signal.",
+    "ref": "RTA § 169(1) 1), § 39(8) 1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-003",
+    "section": "accidents_liability",
+    "q": "After a traffic accident outside a built-up area, are you ever allowed to place the warning triangle closer than 50 metres from your car?",
+    "options": [
+      "No, never",
+      "Yes, whenever your hazard lamps work",
+      "Yes, but only in daylight",
+      "Yes, if it is placed towards the greater hazard so that other drivers notice the danger in time"
+    ],
+    "answer": 3,
+    "explanation": "Normally the triangle goes at least 50 m away outside built-up areas and 25 m inside them. After an accident or an emergency stop, it may be placed closer, if it is placed towards the greater hazard and drivers can still notice the danger in time. The aim is early warning, not an exact number.",
+    "ref": "RTA § 39(9)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-004",
+    "section": "accidents_liability",
+    "q": "In daylight, after an emergency stop outside a built-up area, you place your warning triangle. From what distance must approaching drivers be able to see it?",
+    "options": [
+      "At least 25 metres",
+      "At least 100 metres",
+      "At least 50 metres",
+      "At least 300 metres"
+    ],
+    "answer": 1,
+    "explanation": "Outside a built-up area the triangle is placed at least 50 m from the vehicle, and it must be visible in daylight from at least 100 m. In a built-up area the figures are 25 m and 50 m. On a bend or a hill this may mean walking further back.",
+    "ref": "RTA § 39(9)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-005",
+    "section": "accidents_liability",
+    "q": "Part of your load falls off onto the carriageway just after the crest of a hill, where visibility is poor. Your hazard lamps are on. What must you also do?",
+    "options": [
+      "Place a warning triangle to warn drivers coming over the crest",
+      "Nothing more, because the hazard lamps are enough",
+      "Flash your main beam at approaching cars",
+      "Drive away and inform the police later"
+    ],
+    "answer": 0,
+    "explanation": "When cargo falls onto the carriageway in a place with poor or limited visibility, a warning triangle must be used even if the hazard lamps work. Drivers coming over the crest cannot see your lamps in time. You must also act quickly to remove the danger.",
+    "ref": "RTA § 39(8) 3), § 61(1)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-006",
+    "section": "accidents_liability",
+    "q": "Your car breaks down where stopping is prohibited, and you cannot move it off the carriageway without help. Besides hazard lamps or a triangle, what does the Act require?",
+    "options": [
+      "Wait in the car until a tow truck happens to pass",
+      "Notify the police or the road owner without delay and act quickly to remove the danger",
+      "Leave the car and come back for it the next day",
+      "Inform only your insurance company"
+    ],
+    "answer": 1,
+    "explanation": "In such an emergency stop the vehicle must be marked with hazard lamps or a triangle. The driver must also notify the police or the owner of the road without delay and take steps to remove the danger or reduce its effects.",
+    "ref": "RTA § 61(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-007",
+    "section": "accidents_liability",
+    "q": "You were in a traffic accident and are waiting for the police. The ambulance crew gives you a strong painkiller that contains a narcotic substance. Have you broken the rule about taking such substances after an accident?",
+    "options": [
+      "Yes, any such substance is forbidden until the police have finished",
+      "Yes, unless you promise not to drive afterwards",
+      "No, because that rule applies only to alcohol",
+      "No, medicines given at the scene by the ambulance crew are an exception"
+    ],
+    "answer": 3,
+    "explanation": "A driver involved in an accident must not take alcohol or narcotic or psychotropic substances until the police have established the circumstances. Medicines given at the scene by the ambulance crew or on a health professional's orders are an exception. Drinking alcohol to calm down is still prohibited.",
+    "ref": "RTA § 169(7)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-008",
+    "section": "accidents_liability",
+    "q": "After a small collision in a car park, the other driver agrees that it was her fault. However, she says her neck hurts and she wants a doctor to check her. What must you do?",
+    "options": [
+      "Just fill in the agreement form together",
+      "Drive her to a doctor and do not involve the police",
+      "Inform the police, because a person involved wants a health check",
+      "Nothing, because the damage is small"
+    ],
+    "answer": 2,
+    "explanation": "You may skip the police only when all the conditions in the Act are met, and one of them is that nobody needs a health examination. If someone feels hurt, the accident must be reported. If she needs urgent help, call the emergency centre (112).",
+    "ref": "RTA § 169(4) 1), § 169(5)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-009",
+    "section": "accidents_liability",
+    "q": "After a scrape with another car, nobody is hurt and you agree who is liable. You only swap phone numbers and drive away without writing anything down. What is the problem?",
+    "options": [
+      "There is no problem; phone numbers are enough",
+      "Without a written, signed record of the agreement, the accident had to be reported to the police",
+      "Only the guilty driver had to call the police",
+      "You should have called an ambulance"
+    ],
+    "answer": 1,
+    "explanation": "You may skip the police only if all conditions are met: no injuries, agreement on liability, data of everyone recorded, the responsible person named, and all this written down and signed by those involved. A phone number alone does not meet these conditions.",
+    "ref": "RTA § 169(4), § 169(5)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-010",
+    "section": "accidents_liability",
+    "q": "After a traffic accident, a driver who was involved drinks alcohol before the police have finished at the scene. What is the maximum penalty under the Act?",
+    "options": [
+      "A fine of up to 300 fine units, detention, or withdrawal of the right to drive for up to 18 months",
+      "A fine of up to 30 fine units",
+      "A fine of up to 100 fine units or withdrawal for up to 6 months",
+      "No penalty, if he was sober while driving"
+    ],
+    "answer": 0,
+    "explanation": "Drinking after an accident makes it impossible to know whether the driver was sober when it happened. That is why it is punished severely: up to 300 fine units, detention or withdrawal of the right to drive for up to 18 months.",
+    "ref": "RTA § 226(1), § 169(7)",
+    "difficulty": 3,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-011",
+    "section": "accidents_liability",
+    "q": "What is the maximum alcohol level allowed for a cyclist or e-scooter rider in Estonia?",
+    "options": [
+      "Less than 0.20 mg per gram of blood, the same as for car drivers",
+      "There is no limit for cyclists",
+      "Less than 1.50 mg per gram of blood",
+      "Less than 0.50 mg per gram of blood (less than 0.25 mg per litre of breath)"
+    ],
+    "answer": 3,
+    "explanation": "Riders of cycles, personal light electric vehicles and light mopeds must stay below 0.50 mg/g in blood or 0.25 mg/l in breath. Car drivers have a stricter limit (below 0.20 mg/g or 0.10 mg/l). A drunk rider is a hazard to themselves and others, so expect unsteady riding at night.",
+    "ref": "RTA § 69(3¹), § 69(3)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-012",
+    "section": "accidents_liability",
+    "q": "A person rides an e-scooter after drinking and is over the alcohol limit for riders. What is the maximum fine under the Act?",
+    "options": [
+      "Up to 10 fine units",
+      "Up to 300 fine units or detention",
+      "Up to 50 fine units",
+      "No fine, because only motor vehicle drivers are fined"
+    ],
+    "answer": 2,
+    "explanation": "Riding a cycle, personal light electric vehicle or light moped over the alcohol limit is punishable by a fine of up to 50 fine units. Riders of these vehicles are also bound by alcohol rules.",
+    "ref": "RTA § 224²",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-013",
+    "section": "accidents_liability",
+    "q": "A driver's blood test shows 0.60 mg of alcohol per gram of blood. He also cannot walk straight and speaks unclearly. How does the Act classify his state?",
+    "options": [
+      "He is intoxicated by alcohol",
+      "He is only over the permitted level, not intoxicated",
+      "He is within the permitted level",
+      "He is intoxicated only if the level is 1.50 mg or more"
+    ],
+    "answer": 0,
+    "explanation": "From 1.50 mg/g a driver is always considered intoxicated. From 0.50 mg/g (0.25 mg/l in breath) a driver is also considered intoxicated if there are visible disturbances that make firm driving impossible. Here both conditions are met.",
+    "ref": "RTA § 69(2) 2)",
+    "difficulty": 3,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-014",
+    "section": "accidents_liability",
+    "q": "Your friend has drunk several beers and asks to drive your car home. What does the Act say?",
+    "options": [
+      "It is allowed if you sit next to him",
+      "You must not let him drive; allowing it is an offence",
+      "It is allowed for a short distance in town",
+      "Only your friend is responsible if he drives"
+    ],
+    "answer": 1,
+    "explanation": "The owner or driver must not let an intoxicated person, or one over the alcohol limit, drive the vehicle. Allowing it is punishable by a fine of up to 300 fine units. Offer a taxi or another sober driver instead.",
+    "ref": "RTA § 33(11) 2), § 90(2), § 225(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-015",
+    "section": "accidents_liability",
+    "q": "In the morning, a breath test shows 0.08 mg of alcohol per litre of exhaled air. Which statement is correct?",
+    "options": [
+      "It is over the limit for all car drivers",
+      "It is over a special lower limit for novice drivers",
+      "It is below the legal limit, but alcohol may still affect you, so the safest choice is not to drive yet",
+      "It means you are legally intoxicated"
+    ],
+    "answer": 2,
+    "explanation": "The limit for a car driver is below 0.10 mg/l in breath (below 0.20 mg/g in blood), so 0.08 is not an offence. The Act does not set a separate lower limit for novice drivers. Even a small amount of alcohol can slow your reactions, so waiting is the safest choice.",
+    "ref": "RTA § 69(3); Safe driving practice",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-016",
+    "section": "accidents_liability",
+    "q": "A driver goes 115 km/h in a 50 km/h zone. What is the maximum penalty under the Act?",
+    "options": [
+      "A fine of up to 30 fine units",
+      "A fine of up to 100 fine units or withdrawal for up to 6 months",
+      "A fine of up to 200 fine units, detention, or withdrawal for up to 12 months",
+      "A fine of up to 300 fine units, detention, or withdrawal of the right to drive for up to 24 months"
+    ],
+    "answer": 3,
+    "explanation": "115 km/h in a 50 zone is 65 km/h over the limit. Exceeding the limit by more than 60 km/h is the highest speeding band: up to 300 fine units, detention or withdrawal of the right to drive for up to 24 months. At such a speed, a pedestrian hit has very little chance of surviving.",
+    "ref": "RTA § 227(4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-017",
+    "section": "accidents_liability",
+    "q": "A driver does not give way to a pedestrian on an unregulated pedestrian crossing, and the pedestrian has to jump back. A traffic hazard was caused. What penalty does the Act provide?",
+    "options": [
+      "A fine of up to 12 fine units",
+      "A fine of up to 100 fine units or withdrawal of the right to drive for up to 6 months",
+      "A fine of up to 50 fine units only",
+      "Only a verbal warning"
+    ],
+    "answer": 1,
+    "explanation": "Failing to give way to a pedestrian on an unregulated crossing costs up to 50 fine units. If a traffic hazard is caused, as here, the penalty rises to up to 100 fine units or withdrawal of the right to drive for up to six months.",
+    "ref": "RTA § 222(1), § 222(2)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-018",
+    "section": "accidents_liability",
+    "q": "What is the maximum fine for a driver or passenger who does not properly fasten their seat belt?",
+    "options": [
+      "Up to 10 fine units",
+      "Up to 300 fine units",
+      "There is no fine, only a warning",
+      "Up to 50 fine units"
+    ],
+    "answer": 3,
+    "explanation": "The Act punishes failure to properly fasten a seat belt by a fine of up to 50 fine units, for drivers and passengers alike. A belt worn properly greatly reduces the risk of serious injury in a crash.",
+    "ref": "RTA § 239",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-019",
+    "section": "accidents_liability",
+    "q": "You drive with a six-year-old child in the back seat without a child seat or any belt. Who can be punished, and with what maximum fine for a first offence?",
+    "options": [
+      "The driver, with a fine of up to 100 fine units",
+      "Only the child's parent, if she sits in the car",
+      "Nobody, if the trip is short",
+      "The driver, with a fine of up to 10 fine units"
+    ],
+    "answer": 0,
+    "explanation": "The driver is responsible for carrying a child under 16 properly secured by a seat belt or other safety equipment. The fine is up to 100 fine units, and up to 200 for a repeat offence. In a crash an unbelted child can be thrown through the car.",
+    "ref": "RTA § 240(1), § 33(11) 4)",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-020",
+    "section": "accidents_liability",
+    "q": "Your right to drive was withdrawn for six months as a penalty. You drive anyway and are caught. What penalty does the Act provide?",
+    "options": [
+      "A fine of up to 50 fine units",
+      "A fine of up to 100 fine units",
+      "A fine of up to 300 fine units or detention",
+      "Only a warning, if you have a valid licence card"
+    ],
+    "answer": 2,
+    "explanation": "Driving after the right to drive has been suspended, revoked or withdrawn, or after removal from driving, is punished more strictly than driving without ever having had a licence: a fine of up to 300 fine units or detention. A physical licence card does not matter; the register decides.",
+    "ref": "RTA § 201(2)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-021",
+    "section": "accidents_liability",
+    "q": "A driver enters an intersection when the traffic light prohibits it. No traffic hazard is caused. What is the maximum fine under the Act?",
+    "options": [
+      "Up to 12 fine units",
+      "Up to 300 fine units and detention",
+      "Up to 50 fine units",
+      "Up to 200 fine units"
+    ],
+    "answer": 2,
+    "explanation": "Driving onto an intersection or pedestrian crossing against the signal is punishable by up to 50 fine units. If it causes a traffic hazard, the penalty rises to up to 100 fine units or withdrawal of the right to drive for up to six months.",
+    "ref": "RTA § 221(1), § 221(2)",
+    "difficulty": 2,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-022",
+    "section": "accidents_liability",
+    "q": "You start CPR on an adult who is not breathing normally. Which rhythm is recommended for a trained first aider?",
+    "options": [
+      "15 compressions then 2 breaths, at about 60 per minute",
+      "5 breaths then 5 compressions, slowly",
+      "2 compressions then 30 breaths",
+      "30 chest compressions then 2 rescue breaths, at about 100–120 compressions per minute"
+    ],
+    "answer": 3,
+    "explanation": "Standard adult CPR is 30 firm chest compressions in the centre of the chest, then 2 rescue breaths, at a rate of about 100–120 compressions per minute. If you cannot or will not give breaths, continuous compressions are still much better than doing nothing. Call 112 first or have someone else call.",
+    "ref": "First aid basics",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-023",
+    "section": "accidents_liability",
+    "q": "You find an unconscious person after a crash. How long should you spend checking whether they are breathing normally?",
+    "options": [
+      "About one minute",
+      "No more than about 10 seconds",
+      "At least 30 seconds",
+      "Do not check; wait for the ambulance"
+    ],
+    "answer": 1,
+    "explanation": "Open the airway and look, listen and feel for normal breathing for no more than about 10 seconds. If you are not sure the breathing is normal, treat it as not normal: call 112 and start CPR. Waiting longer wastes time the casualty does not have.",
+    "ref": "First aid basics",
+    "difficulty": 2,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-024",
+    "section": "accidents_liability",
+    "q": "A piece of metal is stuck in an injured person's leg after a crash. What should you do?",
+    "options": [
+      "Leave it in place and press around it to reduce bleeding",
+      "Pull it out quickly and press on the wound",
+      "Pull it out and wash the wound with water",
+      "Bend it so that the person can move more easily"
+    ],
+    "answer": 0,
+    "explanation": "An object stuck in a wound may be blocking the bleeding. Pulling it out can cause heavy bleeding. Leave it in, support it, press around it, and wait for the ambulance.",
+    "ref": "First aid basics",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-025",
+    "section": "accidents_liability",
+    "q": "You reach a crashed car. The driver is conscious but confused, and the engine is still running. What should you do first for safety?",
+    "options": [
+      "Pull the driver out of the car at once",
+      "Start chest compressions",
+      "Give the driver a drink of water",
+      "Switch off the ignition, if you can do it safely"
+    ],
+    "answer": 3,
+    "explanation": "A running engine increases the risk of fire and of the car moving. If you can reach it safely, switch off the ignition. A conscious casualty should usually not be moved unless there is immediate danger, and should not be given anything to drink.",
+    "ref": "First aid basics",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-026",
+    "section": "accidents_liability",
+    "q": "You call 112 after an accident. What information is most important to give?",
+    "options": [
+      "The car makes and the insurance companies",
+      "The exact location, what happened and how many people are injured and how badly",
+      "Only your own name and licence number",
+      "Who caused the accident"
+    ],
+    "answer": 1,
+    "explanation": "The emergency centre first needs to know where to send help and what kind of help is needed. Give the location as exactly as you can (road, direction, landmarks), the number of injured and their condition. Follow the instructions you get and do not end the call first.",
+    "ref": "First aid basics; RTA § 169(2) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-027",
+    "section": "accidents_liability",
+    "q": "A police officer stops you and asks to use your car to take a badly injured person to hospital. What does the Act say?",
+    "options": [
+      "You may refuse, because the car is private property",
+      "You must allow it only if the officer pays you first",
+      "You must let the officer use your car",
+      "Only taxi drivers must allow this"
+    ],
+    "answer": 2,
+    "explanation": "The driver must allow a police officer to use their motor vehicle to drive to an accident scene or to take a person in need of urgent medical help to a medical institution. Only special-purpose vehicles and some diplomatic cases are exceptions.",
+    "ref": "RTA § 33(9)",
+    "difficulty": 1,
+    "safety": false,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-028",
+    "section": "accidents_liability",
+    "q": "You are the first person at an accident scene. You have no medical training and you are afraid of making a mistake. What does the Act require from you?",
+    "options": [
+      "Help according to your skills and inform the emergency centre without delay",
+      "Nothing, because only trained people may give first aid",
+      "Only watch and wait for the police",
+      "Leave, so that you do not get in the way"
+    ],
+    "answer": 0,
+    "explanation": "Every road user and passenger at an accident scene must help, as far as their skills allow, and inform the emergency centre without delay. Calling 112, securing the scene and staying with the injured person are already real help. The emergency centre can tell you what to do.",
+    "ref": "RTA § 168(1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-029",
+    "section": "accidents_liability",
+    "q": "On the motorway you see an accident on the opposite carriageway. Emergency services are already there. What is the safest behaviour?",
+    "options": [
+      "Keep your eyes on your own road and drive on steadily, without slowing suddenly to look",
+      "Slow down sharply to see what has happened",
+      "Stop on the shoulder to take photos",
+      "Film the scene with your phone while driving"
+    ],
+    "answer": 0,
+    "explanation": "Drivers who slow down or look away to watch an accident often cause new rear-end crashes. Help is already there, so your job is to drive safely. Stopping on a motorway outside designated areas is prohibited, and holding a phone while driving is not allowed.",
+    "ref": "Safe driving practice; RTA § 66 2), § 33(11) 1)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  },
+  {
+    "id": "accidents_liability-030",
+    "section": "accidents_liability",
+    "q": "At night on a country road, a person at the roadside is waving a torch. Further ahead you see hazard lamps flashing. What should you do?",
+    "options": [
+      "Keep your speed and switch to main beam",
+      "Slow down at once and be ready to stop, because there may be an accident ahead",
+      "Overtake the stopped vehicles quickly",
+      "Sound the horn and drive past"
+    ],
+    "answer": 1,
+    "explanation": "A waving light and hazard lamps are typical signs of an accident or broken-down vehicle. People may be standing on the road. Reduce your speed so you can stop within the distance you can see, and do not dazzle anyone.",
+    "ref": "Safe driving practice; RTA § 50(3) 2)",
+    "difficulty": 1,
+    "safety": true,
+    "sign": null
+  }
+]

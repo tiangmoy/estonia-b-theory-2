@@ -1,0 +1,106 @@
+{
+  "key": "markings_lights",
+  "title": "Lights, signals & markings: reading the road",
+  "emoji": "🚥",
+  "intro": "A junction can have several lights at once: for cars, for buses, for bicycles and for pedestrians. You must find the one that is for you and read it correctly, even in snow or low sun. This section also covers lane lights, flashing red lights and lines and arrows painted on the road.",
+  "topics": [
+    {
+      "heading": "Find YOUR light",
+      "points": [
+        "Round light (red–amber–green): for cars.",
+        "Arrow-shaped light: only for the direction of the arrow. A red left arrow means no left turn, even if the straight light is green.",
+        "White signals (S-shape, horizontal bar, vertical bar): for vehicles in the public transport lane, including an electric car driving there.",
+        "Bicycle picture: for cycles, e-scooters and light mopeds, not for you.",
+        "A horizontal light reads left to right: red – amber – green.",
+        "Red or amber may be round with only the outline of an arrow: it still works for that direction.",
+        "No pedestrian lights? The car lights also control pedestrians walking your way."
+      ],
+      "tip": "Ask: which lane am I in, and which light belongs to that lane?"
+    },
+    {
+      "heading": "White public transport signals",
+      "points": [
+        "Top S-shape: stop.",
+        "Middle horizontal bar: stop, another signal is coming.",
+        "Bottom vertical bar: go (its top may point in the direction of the turn)."
+      ],
+      "tip": "Bar standing up = bus can go. Bar lying down = bus waits."
+    },
+    {
+      "heading": "Timers, flashing green and sound signals",
+      "points": [
+        "A countdown shows seconds until the signal changes. Use it to slow down early, not to race.",
+        "Flashing green: amber is coming. Far away? Ease off.",
+        "Red with a countdown of 1 is still red. Move only on green, after checking the junction.",
+        "Pedestrian light sound: continuous = pedestrians have green; long-gap beeps = pedestrians have red.",
+        "A beeping crossing tells you blind pedestrians may be near."
+      ]
+    },
+    {
+      "heading": "Flashing amber and flashing red",
+      "points": [
+        "Flashing amber = unregulated place: signs and give-way rules decide. At a pedestrian crossing, give way to pedestrians.",
+        "Two red lights flashing in turn = stop. Used at level crossings, movable bridges, berths and fire or ambulance station exits.",
+        "Level crossing lights may also be just red and green: green means go, with extra care."
+      ],
+      "tip": "Flashing red = a big vehicle may come out fast. Never 'just check and go'."
+    },
+    {
+      "heading": "Where to stop and when to keep going",
+      "points": [
+        "Stop line or stop line sign: stop before it, even if snow hides the line.",
+        "Regulated pedestrian crossing without a line: stop before the crossing itself.",
+        "Amber while you are already on the crossing or in the junction: continue and clear it.",
+        "A light inside a big junction with its own stop line: obey it. Without a stop line: continue.",
+        "No right turn on red unless a green extra arrow is lit."
+      ]
+    },
+    {
+      "heading": "Lane lights and variable-direction roads",
+      "points": [
+        "Turning onto a variable-direction road: take the rightmost lane first.",
+        "Move left only when the light above that lane shows a green arrow pointing down.",
+        "Red X above a lane: you may not drive in it."
+      ]
+    },
+    {
+      "heading": "Lines, arrows and posts",
+      "points": [
+        "Lane arrows show the allowed directions; choose your lane early. Do not use a turn lane to jump a queue.",
+        "Snow-covered lines on a bend with poor visibility: overtaking is prohibited, even in your own lanes.",
+        "White posts with reflectors and black-and-white stripes are vertical markings showing the road edge and dangers.",
+        "Do not stand where your vehicle hides a traffic light or sign."
+      ]
+    },
+    {
+      "heading": "Bus lanes",
+      "points": [
+        "Fully electric cars may use them; other cars only in special cases.",
+        "Cross a bus lane only where no line or sign forbids it.",
+        "Only one lane in your direction and an obstacle ahead? You may go round it in the bus lane if no bus is disturbed, then leave at once."
+      ]
+    }
+  ],
+  "commonMistakes": [
+    "Moving off when the white bus signal or the bicycle light turns green.",
+    "Turning right on red because the road looks empty.",
+    "Racing a countdown timer or a flashing green.",
+    "Going through flashing red lights at a fire station exit because no fire engine is visible.",
+    "Choosing any free lane when turning onto a variable-direction road.",
+    "Thinking a green light gives priority over a pedestrian or cyclist who is in the way."
+  ],
+  "numbers": [
+    {
+      "label": "Latest time to signal before turning or changing lane",
+      "value": "3 s"
+    },
+    {
+      "label": "Stop at a level crossing without barrier, if there is no sign",
+      "value": "≥ 5 m before the first rail"
+    },
+    {
+      "label": "Do not stand closer to a continuous line than",
+      "value": "3 m"
+    }
+  ]
+}

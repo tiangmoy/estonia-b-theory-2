@@ -1,0 +1,106 @@
+{
+  "key": "vehicle_licence",
+  "title": "Your car, your load and your licence",
+  "emoji": "🧰",
+  "intro": "Before the wheels turn, the driver is responsible for the car, its lamps, its load, its passengers and their own right to drive. Exam questions here test small details from the Act. Many of them are also safety questions, because a badly loaded or badly lit car endangers everyone.",
+  "topics": [
+    {
+      "heading": "Pre-drive checklist (§ 33(2))",
+      "points": [
+        "Seat and mirrors set before driving, not on the move.",
+        "Head restraints must support the nape of the neck, yours and your passengers'.",
+        "Everyone belted. A passenger whose seat belt is broken cannot be carried in that seat.",
+        "Roof boxes, bike racks and other accessories must be secure; if one comes loose, stop and fix it.",
+        "Follow any special condition on your licence, such as glasses."
+      ],
+      "tip": "Remember SHARP: Seat, Head restraints, Accessories, Restraints (belts), Personal conditions."
+    },
+    {
+      "heading": "Lamps when parked or standing",
+      "points": [
+        "Unlit road at night: position lamps and plate lamp on; outside a built-up area add hazard lamps.",
+        "Standing or parked on an unlit road outside a built-up area: no headlamps and no fog lamps.",
+        "Trailers: position lamps and plate lamp lit whenever moving, day and night."
+      ],
+      "tip": "Parked in the dark = be seen, but don't blind anyone."
+    },
+    {
+      "heading": "Signals: what they mean and what they don't",
+      "points": [
+        "Flashing headlamps only attracts attention. It is not 'please go'.",
+        "Outside built-up areas you may also use the horn to attract attention; in towns only in danger.",
+        "A warning never gives you the right of way.",
+        "Right-turn hand signal: right arm straight out, or left arm bent up at the elbow.",
+        "Rear fog lamp: outside built-up areas in fog, rain or snowfall, or when thrown-up snow, dust or mud hides your rear lamps."
+      ]
+    },
+    {
+      "heading": "Loads",
+      "points": [
+        "Weight spread evenly, centre of gravity low, load cannot shift, sharp edges facing backwards.",
+        "Straps and other fastening equipment must be intact and strong enough.",
+        "Never exceed the car's permissible maximum mass or axle loads.",
+        "Before passing under bridges or power lines with a tall load, check that it is safe."
+      ],
+      "tip": "In a crash the load keeps flying forwards. Anything sharp pointing at the cab points at you."
+    },
+    {
+      "heading": "Towing: extra rules",
+      "points": [
+        "Rigid tow bar: maximum 5 m. Rope: 5–8 m with a clearly marked middle.",
+        "One towed vehicle at a time. Two-wheelers may never be towed.",
+        "Passengers in a towed car only if someone is at its wheel.",
+        "Nobody may ride in a car that is partly lifted onto the towing vehicle."
+      ],
+      "tip": "Rope = 5 to 8; bar = no more than 5."
+    },
+    {
+      "heading": "Learning to drive",
+      "points": [
+        "Lessons and practice for B may start at 15.5 years.",
+        "Personal supervisor: licence for 5+ years, valid supervisor certificate, no relevant penalty in force.",
+        "A provisional licence holder cannot be a supervisor.",
+        "Learner under 18: only a legal guardian may supervise.",
+        "Practice car: driving-practice sign visible from the front and back."
+      ]
+    },
+    {
+      "heading": "Limited, provisional and full licences",
+      "points": [
+        "Limited right to drive (16–17): accompanied by a guardian or a person authorised in writing, with a B licence for 2+ years, sober; novice badges.",
+        "Straight after passing the test, the register proves your right to drive in Estonia; novice badges are needed already.",
+        "Provisional licence with a penalty in force: pass the theory test to get the full licence.",
+        "Full B licence holder for 2+ years can ride A1 after the required training."
+      ]
+    },
+    {
+      "heading": "Keeping and getting back the right to drive",
+      "points": [
+        "Expired licence = right to drive suspended from the next day.",
+        "Medical check for B drivers: every 10 years with licence renewal (every 5 years after 65).",
+        "Withdrawn 6–12 months: theory test to restore. 12 months or more: theory and driving test.",
+        "Radar detectors and odometer tampering are prohibited."
+      ],
+      "tip": "Less than a year off = theory only; a year or more = theory + driving."
+    }
+  ],
+  "commonMistakes": [
+    "Leaving dipped beam on while parked at night on a country road.",
+    "Thinking a headlamp flash gives someone the right of way.",
+    "Believing a novice badge is needed only once the plastic card arrives.",
+    "Confusing the 2-year companion rule (limited right to drive) with the 5-year supervisor rule (driving practice).",
+    "Thinking 'it's only a short trip' allows a passenger without a working seat belt.",
+    "Assuming the right to drive is still valid after the licence has expired."
+  ],
+  "numbers": [
+    { "label": "Rigid tow bar maximum length", "value": "5 m" },
+    { "label": "Driving lessons/practice for B from age", "value": "15.5 years" },
+    { "label": "Limited right to drive B (with companion)", "value": "16–17 years" },
+    { "label": "Companion of limited-right driver: B licence held", "value": "≥ 2 years" },
+    { "label": "Personal driving supervisor: licence held", "value": "≥ 5 years" },
+    { "label": "Medical examination, B driver up to 65", "value": "every 10 years" },
+    { "label": "B licence before riding A1 (plus training)", "value": "≥ 2 years" },
+    { "label": "Withdrawal needing only the theory test to restore", "value": "6–12 months" },
+    { "label": "Withdrawal needing theory + driving test", "value": "≥ 12 months" }
+  ]
+}
